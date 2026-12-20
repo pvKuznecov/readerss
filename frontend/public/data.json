@@ -64,7 +64,7 @@
                 "pubDate": "Thu, 18 Dec 2025 07:51:33 +0000"
             }
         ],
-        "updated": "2026-12-20T01:47:38+00:00"
+        "updated": "2026-12-20T07:53:12+00:00"
     },
     {
         "source": "https://cubiq.ru/news/feed/",
@@ -131,7 +131,7 @@
                 "pubDate": "Tue, 15 Dec 2026 14:52:54 +0000"
             }
         ],
-        "updated": "2026-12-20T01:47:39+00:00"
+        "updated": "2026-12-20T07:53:13+00:00"
     },
     {
         "source": "https://cubiq.ru/obzory/feed/",
@@ -198,7 +198,7 @@
                 "pubDate": "Mon, 23 Nov 2026 09:46:05 +0000"
             }
         ],
-        "updated": "2026-12-20T01:47:39+00:00"
+        "updated": "2026-12-20T07:53:13+00:00"
     },
     {
         "source": "https://github.blog/feed/",
@@ -265,7 +265,7 @@
                 "pubDate": "Mon, 07 Dec 2026 16:54:29 +0000"
             }
         ],
-        "updated": "2026-12-20T01:47:40+00:00"
+        "updated": "2026-12-20T07:53:13+00:00"
     },
     {
         "source": "https://stopgame.ru/rss/rss_news.xml",
@@ -332,7 +332,7 @@
                 "pubDate": "Fri, 18 Dec 2026 10:25:10 +0300"
             }
         ],
-        "updated": "2026-12-20T01:49:13+00:00"
+        "updated": "2026-12-20T07:54:46+00:00"
     },
     {
         "source": "https://www.drom.ru/export/xml/news.rss",
@@ -387,7 +387,7 @@
                 "pubDate": "Fri, 18 Dec 2026 08:11:26 +1100"
             }
         ],
-        "updated": "2026-12-20T01:49:14+00:00"
+        "updated": "2026-12-20T07:54:47+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/all-about",
@@ -454,7 +454,7 @@
                 "pubDate": "Mon, 14 Dec 26 09:00:00 +0000"
             }
         ],
-        "updated": "2026-12-20T01:49:15+00:00"
+        "updated": "2026-12-20T07:54:48+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/anime",
@@ -521,7 +521,7 @@
                 "pubDate": "Fri, 18 Dec 26 08:08:09 +0000"
             }
         ],
-        "updated": "2026-12-20T01:49:16+00:00"
+        "updated": "2026-12-20T07:54:49+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/articles",
@@ -582,18 +582,24 @@
                 "pubDate": "Sat, 12 Dec 26 12:37:11 +0000"
             },
             {
-                "title": "Что с собой принесло новое крупное обновление Warframe: Tau",
-                "link": "https://www.goha.ru/chto-s-soboj-prineslo-novoe-krupnoe-obnovlenie-warframe-tau-x1DBDO",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Bv/gR/fx7MucBIY3.jpg\" alt=\"Что с собой принесло новое крупное обновление Warframe: Tau\"/><br /><br />9 декабря симулятор космических ниндзя Warframe получил новое крупное обновление под названием Tau, и в этом материале мы подробно разберем, что оно собой принесло.<br /><br /><a href=\"https://www.goha.ru/chto-s-soboj-prineslo-novoe-krupnoe-obnovlenie-warframe-tau-x1DBDO\">Читать дальше →</a>",
-                "pubDate": "Fri, 11 Dec 26 16:43:39 +0000"
+                "title": "Коллаборация с Zenless Zone Zero, персонажи 5.0 и другие новинки с презентации версии 4.8 Honkai: Star Rail",
+                "link": "https://www.goha.ru/kollaboraciya-s-zenless-zone-zero-personazhi-50-i-drugie-novinki-s-prezentacii-versii-48-honkai-star-rail-ln7Y70",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:N4/sJ/WpcCCtTW3P.jpg\" alt=\"Коллаборация с Zenless Zone Zero, персонажи 5.0 и другие новинки с презентации версии 4.8 Honkai: Star Rail\"/><br /><br />Компания HoYoverse провела презентацию версии 4.8 «Путешественник на кинопленке» игры Honkai: Star Rail, которая выйдет 23 декабря. В этом обновлении игроков ждет особое совместное событие с Zenless Zone Zero:<br /><br /><a href=\"https://www.goha.ru/kollaboraciya-s-zenless-zone-zero-personazhi-50-i-drugie-novinki-s-prezentacii-versii-48-honkai-star-rail-ln7Y70\">Читать дальше →</a>",
+                "pubDate": "Fri, 11 Dec 26 17:33:22 +0000"
             }
         ],
-        "updated": "2026-12-20T01:49:16+00:00"
+        "updated": "2026-12-20T07:54:49+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/hardware",
         "title": "Железная кухня - GoHa.Ru",
         "items": [
+            {
+                "title": "Раз Apple не чинит, то энтузиасты все сделают сами — HedgehogWSI снижает задержки вывода кадров на Mac на 72%",
+                "link": "https://www.goha.ru/raz-apple-ne-chinit-to-entuziasty-vse-sdelayut-sami-hedgehogwsi-snizhaet-zaderzhki-vyvoda-kadrov-na-mac-na-72-dm7BPG",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:CO/WK/MLooeu7ExB.jpg\" alt=\"Раз Apple не чинит, то энтузиасты все сделают сами — HedgehogWSI снижает задержки вывода кадров на Mac на 72%\"/><br /><br />Разработчик Александр Орешкин выложил в открытый доступ HedgehogWSI, инструмент и SDK для macOS на чипах Apple Silicon, который пытается убрать лишнюю очередь между рендером кадра и выводом на экран. <br /><br /><a href=\"https://www.goha.ru/raz-apple-ne-chinit-to-entuziasty-vse-sdelayut-sami-hedgehogwsi-snizhaet-zaderzhki-vyvoda-kadrov-na-mac-na-72-dm7BPG\">Читать дальше →</a>",
+                "pubDate": "Sun, 20 Dec 26 06:00:00 +0000"
+            },
             {
                 "title": "Копеечный ноутбук HP OmniBook 3 на Snapdragon C тянет эмуляцию GameCube, но задыхается от Windows 11",
                 "link": "https://www.goha.ru/kopeechnyj-noutbuk-hp-omnibook-3-na-snapdragon-c-tyanet-gamecube-no-zadyhaetsya-ot-windows-11-4w3Dg0",
@@ -647,15 +653,9 @@
                 "link": "https://www.goha.ru/nibbler-potomok-cuda-i-c-vyzhimaet-iz-rtx-spark-umopomrachitelnuyu-skorost-raboty-s-ii-v-1249-tokenov-v-sekundu-dlya-qwen4-xzBLeG",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:N1/q5/0XzLxUp1rC.jpg\" alt=\"Nibbler, потомок CUDA и C++, выжимает из RTX Spark умопомрачительную скорость работы с ИИ в 1249 токенов в секунду для Qwen4\"/><br /><br />Независимый разработчик Хельге Кек выпустил Nibbler 0.4.2 — крошечный движок инференса весом всего 8 МБ, написанный на чистом C++ и CUDA без зависимостей от Python и сторонних библиотек. <br /><br /><a href=\"https://www.goha.ru/nibbler-potomok-cuda-i-c-vyzhimaet-iz-rtx-spark-umopomrachitelnuyu-skorost-raboty-s-ii-v-1249-tokenov-v-sekundu-dlya-qwen4-xzBLeG\">Читать дальше →</a>",
                 "pubDate": "Sat, 19 Dec 26 09:00:00 +0000"
-            },
-            {
-                "title": "AMD сломали воспроизведение видео в свежем драйвере Adrenalin 26.12.1 для множества пользователей",
-                "link": "https://www.goha.ru/amd-slomali-vosproizvedenie-video-v-svezhem-drajvere-adrenalin-26121-dlya-mnozhestva-polzovatelej-dXRp1q",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:D5/pN/sUsHYr7ovM.jpg\" alt=\"AMD сломали воспроизведение видео в свежем драйвере Adrenalin 26.12.1 для множества пользователей\"/><br /><br />Свежий пакет AMD Software: Adrenalin Edition 26.12.1 WHQL, вышедший 16 декабря 2026 года, вызвал волну жалоб на проблемы с аппаратным ускорением видео. <br /><br /><a href=\"https://www.goha.ru/amd-slomali-vosproizvedenie-video-v-svezhem-drajvere-adrenalin-26121-dlya-mnozhestva-polzovatelej-dXRp1q\">Читать дальше →</a>",
-                "pubDate": "Sat, 19 Dec 26 08:00:00 +0000"
             }
         ],
-        "updated": "2026-12-20T01:49:17+00:00"
+        "updated": "2026-12-20T07:54:50+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/industry",
@@ -722,7 +722,7 @@
                 "pubDate": "Fri, 18 Dec 26 14:00:00 +0000"
             }
         ],
-        "updated": "2026-12-20T01:49:18+00:00"
+        "updated": "2026-12-20T07:54:51+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/media",
@@ -789,7 +789,7 @@
                 "pubDate": "Thu, 03 Dec 26 13:08:34 +0000"
             }
         ],
-        "updated": "2026-12-20T01:49:19+00:00"
+        "updated": "2026-12-20T07:54:51+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/mmorpg",
@@ -856,7 +856,7 @@
                 "pubDate": "Fri, 18 Dec 26 13:30:03 +0000"
             }
         ],
-        "updated": "2026-12-20T01:49:19+00:00"
+        "updated": "2026-12-20T07:54:52+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/mobile-games",
@@ -923,7 +923,7 @@
                 "pubDate": "Sun, 13 Dec 26 16:00:00 +0000"
             }
         ],
-        "updated": "2026-12-20T01:49:20+00:00"
+        "updated": "2026-12-20T07:54:53+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/movies-tvshows",
@@ -990,12 +990,36 @@
                 "pubDate": "Fri, 18 Dec 26 08:47:01 +0000"
             }
         ],
-        "updated": "2026-12-20T01:49:21+00:00"
+        "updated": "2026-12-20T07:54:54+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/news",
         "title": "Новости - GoHa.Ru",
         "items": [
+            {
+                "title": "В The Witcher 4 спрячут тизеры сиквелов — но фанаты поймут их только в пятой и шестой частях",
+                "link": "https://www.goha.ru/v-the-witcher-4-spryachut-tizery-sikvelov-no-fanaty-pojmut-ih-tolko-v-pyatoj-i-shestoj-chastyah-ln7YQe",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BC/8U/ffvXe9sg5O.jpg\" alt=\"В The Witcher 4 спрячут тизеры сиквелов — но фанаты поймут их только в пятой и шестой частях\"/><br /><br />Нарративный директор The Witcher 4 из студии CD Projekt Red Филипп Вебер (Philipp Weber) в интервью Bloomberg рассказал о долгосрочных сюжетных планах команды. <br /><br /><a href=\"https://www.goha.ru/v-the-witcher-4-spryachut-tizery-sikvelov-no-fanaty-pojmut-ih-tolko-v-pyatoj-i-shestoj-chastyah-ln7YQe\">Читать дальше →</a>",
+                "pubDate": "Sun, 20 Dec 26 07:53:53 +0000"
+            },
+            {
+                "title": "Зельник начал рассылать досудебные претензии авторам фанатских ПК-портов GTA 6",
+                "link": "https://www.goha.ru/zelnik-nachal-rassylat-dosudebnye-pretenzii-avtoram-fanatskih-pk-portov-gta-6-dN0p8o",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Be/s1/DZT7tnSSKz.jpg\" alt=\"Зельник начал рассылать досудебные претензии авторам фанатских ПК-портов GTA 6\"/><br /><br />Компания Take-Two Interactive усилила борьбу с неофициальными ПК-портами GTA VI и, по сообщениям, начала рассылать персональные досудебные претензии (cease-and-desist) непосредственно разработчикам.<br /><br /><a href=\"https://www.goha.ru/zelnik-nachal-rassylat-dosudebnye-pretenzii-avtoram-fanatskih-pk-portov-gta-6-dN0p8o\">Читать дальше →</a>",
+                "pubDate": "Sun, 20 Dec 26 07:40:39 +0000"
+            },
+            {
+                "title": "Сколько отсылок вы хотите? ДА! — а вот и трейлер коллаборации Honkai: Star Rail и Zenless Zone Zero ",
+                "link": "https://www.goha.ru/skolko-otsylok-vy-hotite-da-a-vot-i-trejler-kollaboracii-honkai-star-rail-i-zenless-zone-zero-430roQ",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BS/wy/VhS6T7anQB.jpg\" alt=\"Сколько отсылок вы хотите? ДА! — а вот и трейлер коллаборации Honkai: Star Rail и Zenless Zone Zero \"/><br /><br />Компания HoYoverse опубликовала трейлер, посвященный коллаборации Honkai: Star Rail и Zenless Zone Zero<br /><br /><a href=\"https://www.goha.ru/skolko-otsylok-vy-hotite-da-a-vot-i-trejler-kollaboracii-honkai-star-rail-i-zenless-zone-zero-430roQ\">Читать дальше →</a>",
+                "pubDate": "Sun, 20 Dec 26 07:00:00 +0000"
+            },
+            {
+                "title": "Раз Apple не чинит, то энтузиасты все сделают сами — HedgehogWSI снижает задержки вывода кадров на Mac на 72%",
+                "link": "https://www.goha.ru/raz-apple-ne-chinit-to-entuziasty-vse-sdelayut-sami-hedgehogwsi-snizhaet-zaderzhki-vyvoda-kadrov-na-mac-na-72-dm7BPG",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:CO/WK/MLooeu7ExB.jpg\" alt=\"Раз Apple не чинит, то энтузиасты все сделают сами — HedgehogWSI снижает задержки вывода кадров на Mac на 72%\"/><br /><br />Разработчик Александр Орешкин выложил в открытый доступ HedgehogWSI, инструмент и SDK для macOS на чипах Apple Silicon, который пытается убрать лишнюю очередь между рендером кадра и выводом на экран. <br /><br /><a href=\"https://www.goha.ru/raz-apple-ne-chinit-to-entuziasty-vse-sdelayut-sami-hedgehogwsi-snizhaet-zaderzhki-vyvoda-kadrov-na-mac-na-72-dm7BPG\">Читать дальше →</a>",
+                "pubDate": "Sun, 20 Dec 26 06:00:00 +0000"
+            },
             {
                 "title": "Копеечный ноутбук HP OmniBook 3 на Snapdragon C тянет эмуляцию GameCube, но задыхается от Windows 11",
                 "link": "https://www.goha.ru/kopeechnyj-noutbuk-hp-omnibook-3-na-snapdragon-c-tyanet-gamecube-no-zadyhaetsya-ot-windows-11-4w3Dg0",
@@ -1031,38 +1055,32 @@
                 "link": "https://www.goha.ru/kodirovshhik-video-av2-oficialno-vyshel-apparatnyh-reshenij-s-ego-podderzhkoj-poka-ne-sushhestvuet-lKLp9V",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Mb/uA/rWdzMmvyms.jpg\" alt=\"Кодировщик видео AV2 официально вышел — аппаратных решений с его поддержкой пока не существует\"/><br /><br />Альянс AOMedia опубликовал на GitHub исходный код программного кодировщика SVT-AV2 (релиз-кандидат v0.1-rc2, лицензия BSD-3-Clause-Clear) для видеокодека AV2, финальная спецификация которого вышла в мае 2026 года. <br /><br /><a href=\"https://www.goha.ru/kodirovshhik-video-av2-oficialno-vyshel-apparatnyh-reshenij-s-ego-podderzhkoj-poka-ne-sushhestvuet-lKLp9V\">Читать дальше →</a>",
                 "pubDate": "Sat, 19 Dec 26 17:47:30 +0000"
-            },
-            {
-                "title": "AMD Radeon RX 9070 XT научили запускать NVIDIA DLSS Ray Reconstruction",
-                "link": "https://www.goha.ru/amd-radeon-rx-9070-xt-nauchili-zapuskat-nvidia-dlss-ray-reconstruction-xqZ2Kw",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:C7/XP/DNOBCJ5e4b.jpg\" alt=\"AMD Radeon RX 9070 XT научили запускать NVIDIA DLSS Ray Reconstruction\"/><br /><br />Канал Hardware Unboxed протестировал работу нейросетевого шумоподавления NVIDIA DLSS Ray Reconstruction на видеокарте AMD Radeon RX 9070 XT. <br /><br /><a href=\"https://www.goha.ru/amd-radeon-rx-9070-xt-nauchili-zapuskat-nvidia-dlss-ray-reconstruction-xqZ2Kw\">Читать дальше →</a>",
-                "pubDate": "Sat, 19 Dec 26 17:28:44 +0000"
-            },
-            {
-                "title": "Авторы Onimusha: Way of the Sword не хотят заставлять фанатов ждать следующую часть еще 20 — или даже 6 лет",
-                "link": "https://www.goha.ru/avtory-onimusha-way-of-the-sword-ne-hotyat-zastavlyat-fanatov-zhdat-sleduyushhuyu-chast-eshhe-20-ili-dazhe-6-let-dpP5JV",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Bs/v2/lGHsnYDeMl.jpg\" alt=\"Авторы Onimusha: Way of the Sword не хотят заставлять фанатов ждать следующую часть еще 20 — или даже 6 лет\"/><br /><br />Мрачный фэнтези-экшен Onimusha: Way of the Sword, вышедший 4 сентября 2026 года на ПК, PlayStation 5, Xbox Series и Nintendo Switch 2, стал для Capcom триумфальным возвращением серии спустя 20 лет после релиза Onimusha: Dawn of Dreams (2006).<br /><br /><a href=\"https://www.goha.ru/avtory-onimusha-way-of-the-sword-ne-hotyat-zastavlyat-fanatov-zhdat-sleduyushhuyu-chast-eshhe-20-ili-dazhe-6-let-dpP5JV\">Читать дальше →</a>",
-                "pubDate": "Sat, 19 Dec 26 17:00:00 +0000"
-            },
-            {
-                "title": "Тизер-трейлер «Обычного клуба легкой музыки» про старшеклассниц с гитарами",
-                "link": "https://www.goha.ru/tizer-trejler-obychnogo-kluba-legkoj-muzyki-pro-starsheklassnic-s-gitarami-4w3DO0",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NG/jy/pnAFAgk0gH.jpg\" alt=\"Тизер-трейлер «Обычного клуба легкой музыки» про старшеклассниц с гитарами\"/><br /><br />Анонсированное неделю назад аниме «Обычный клуб легкой музыки» (Futsuu no Keion-bu) обзавелось тизер-трейлером. A-1 Pictures и Psyde Kick Studio («Шоу для взрослых: Цирк \"Подсолнух\"») покажут его в июле 2027 года.<br /><br /><a href=\"https://www.goha.ru/tizer-trejler-obychnogo-kluba-legkoj-muzyki-pro-starsheklassnic-s-gitarami-4w3DO0\">Читать дальше →</a>",
-                "pubDate": "Sat, 19 Dec 26 16:07:00 +0000"
-            },
-            {
-                "title": "Ремейк BioShock собрал более 1 миллиона добавлений в список желаемого всего за неделю после анонса",
-                "link": "https://www.goha.ru/remejk-bioshock-sobral-bolee-1-milliona-dobavlenij-v-spisok-zhelaemogo-vsego-za-nedelyu-posle-anonsa-la5ZBe",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:D3/F2/Oz1nLQX64j.jpg\" alt=\"Ремейк BioShock собрал более 1 миллиона добавлений в список желаемого всего за неделю после анонса\"/><br /><br />Анонсированный на церемонии The Game Awards 2026 ремейк оригинальной BioShock от студии Lightkeeper стремительно набрал популярность: представленная 10 декабря игра всего за одну неделю — к 17 декабря — преодолела отметку в 1 миллион добавлений в список желаемого.<br /><br /><a href=\"https://www.goha.ru/remejk-bioshock-sobral-bolee-1-milliona-dobavlenij-v-spisok-zhelaemogo-vsego-za-nedelyu-posle-anonsa-la5ZBe\">Читать дальше →</a>",
-                "pubDate": "Sat, 19 Dec 26 16:00:00 +0000"
             }
         ],
-        "updated": "2026-12-20T01:49:22+00:00"
+        "updated": "2026-12-20T07:54:54+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/videogames",
         "title": "Видеоигры - GoHa.Ru",
         "items": [
+            {
+                "title": "В The Witcher 4 спрячут тизеры сиквелов — но фанаты поймут их только в пятой и шестой частях",
+                "link": "https://www.goha.ru/v-the-witcher-4-spryachut-tizery-sikvelov-no-fanaty-pojmut-ih-tolko-v-pyatoj-i-shestoj-chastyah-ln7YQe",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BC/8U/ffvXe9sg5O.jpg\" alt=\"В The Witcher 4 спрячут тизеры сиквелов — но фанаты поймут их только в пятой и шестой частях\"/><br /><br />Нарративный директор The Witcher 4 из студии CD Projekt Red Филипп Вебер (Philipp Weber) в интервью Bloomberg рассказал о долгосрочных сюжетных планах команды. <br /><br /><a href=\"https://www.goha.ru/v-the-witcher-4-spryachut-tizery-sikvelov-no-fanaty-pojmut-ih-tolko-v-pyatoj-i-shestoj-chastyah-ln7YQe\">Читать дальше →</a>",
+                "pubDate": "Sun, 20 Dec 26 07:53:53 +0000"
+            },
+            {
+                "title": "Зельник начал рассылать досудебные претензии авторам фанатских ПК-портов GTA 6",
+                "link": "https://www.goha.ru/zelnik-nachal-rassylat-dosudebnye-pretenzii-avtoram-fanatskih-pk-portov-gta-6-dN0p8o",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Be/s1/DZT7tnSSKz.jpg\" alt=\"Зельник начал рассылать досудебные претензии авторам фанатских ПК-портов GTA 6\"/><br /><br />Компания Take-Two Interactive усилила борьбу с неофициальными ПК-портами GTA VI и, по сообщениям, начала рассылать персональные досудебные претензии (cease-and-desist) непосредственно разработчикам.<br /><br /><a href=\"https://www.goha.ru/zelnik-nachal-rassylat-dosudebnye-pretenzii-avtoram-fanatskih-pk-portov-gta-6-dN0p8o\">Читать дальше →</a>",
+                "pubDate": "Sun, 20 Dec 26 07:40:39 +0000"
+            },
+            {
+                "title": "Сколько отсылок вы хотите? ДА! — а вот и трейлер коллаборации Honkai: Star Rail и Zenless Zone Zero ",
+                "link": "https://www.goha.ru/skolko-otsylok-vy-hotite-da-a-vot-i-trejler-kollaboracii-honkai-star-rail-i-zenless-zone-zero-430roQ",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BS/wy/VhS6T7anQB.jpg\" alt=\"Сколько отсылок вы хотите? ДА! — а вот и трейлер коллаборации Honkai: Star Rail и Zenless Zone Zero \"/><br /><br />Компания HoYoverse опубликовала трейлер, посвященный коллаборации Honkai: Star Rail и Zenless Zone Zero<br /><br /><a href=\"https://www.goha.ru/skolko-otsylok-vy-hotite-da-a-vot-i-trejler-kollaboracii-honkai-star-rail-i-zenless-zone-zero-430roQ\">Читать дальше →</a>",
+                "pubDate": "Sun, 20 Dec 26 07:00:00 +0000"
+            },
             {
                 "title": "Для 1666: Amsterdam вышло первое крупное обновление 0.3.0 — оно более чем вдвое увеличило игровой мир",
                 "link": "https://www.goha.ru/dlya-1666-amsterdam-vyshlo-pervoe-krupnoe-obnovlenie-030-ono-bolee-chem-vdvoe-uvelichilo-igrovoj-mir-lKLpGV",
@@ -1104,32 +1122,44 @@
                 "link": "https://www.goha.ru/v-gryadushhej-rpg-vedmak-4-poyavyatsya-novye-monstry-a-staryh-chudovishh-zhdyot-masshtabnoe-obnovlenie-dB0GDY",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BQ/aY/7orqRhZqd2.jpg\" alt=\"В грядущей RPG &quot;Ведьмак 4&quot; появятся новые монстры, а старых чудовищ ждёт масштабное обновление\"/><br /><br />CD Projekt намерена сделать охоту на чудовищ одной из главных составляющих The Witcher 4. Для этого разработчики не только пополнят бестиарий совершенно новыми существами, но и переработают знакомых противников, чтобы каждое столкновение ощущалось частью живого и опасного мира.<br /><br /><a href=\"https://www.goha.ru/v-gryadushhej-rpg-vedmak-4-poyavyatsya-novye-monstry-a-staryh-chudovishh-zhdyot-masshtabnoe-obnovlenie-dB0GDY\">Читать дальше →</a>",
                 "pubDate": "Sat, 19 Dec 26 12:38:52 +0000"
-            },
-            {
-                "title": "Игрок League of Legends получил бан за победу в матче с помощью ИИ",
-                "link": "https://www.goha.ru/igrok-league-of-legends-poluchil-ban-za-pobedu-v-matche-s-pomoshhyu-ii-l9qZwn",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Mq/TE/92USqaethw.jpg\" alt=\"Игрок League of Legends получил бан за победу в матче с помощью ИИ\"/><br /><br />Riot Games заблокировала аккаунт игрока League of Legends, который доверил искусственному интеллекту целиком провести рейтинговый матч. Необычный эксперимент он записал на видео и выложил в соцсети, однако разработчики быстро дали понять, что подобные развлечения запрещены.<br /><br /><a href=\"https://www.goha.ru/igrok-league-of-legends-poluchil-ban-za-pobedu-v-matche-s-pomoshhyu-ii-l9qZwn\">Читать дальше →</a>",
-                "pubDate": "Sat, 19 Dec 26 12:35:10 +0000"
-            },
-            {
-                "title": "Криминальный экшен ROB RUN получил новогоднее обновление с подарками, праздничными скинами и новыми опасностями",
-                "link": "https://www.goha.ru/kriminalnyj-ekshen-rob-run-poluchil-novogodnee-obnovlenie-s-podarkami-prazdnichnymi-skinami-i-novymi-opasnostyami-4Aw1VB",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Cc/yI/jAqnztAb5A.jpg\" alt=\"Криминальный экшен ROB RUN получил новогоднее обновление с подарками, праздничными скинами и новыми опасностями\"/><br /><br />Разработчики ROB RUN выпустили новогодний апдейт. Пока команда сосредоточена на стабильности и улучшении игры, обновление добавило на улицы праздничную атмосферу, новые награды и несколько изменений игровых механик.<br /><br /><a href=\"https://www.goha.ru/kriminalnyj-ekshen-rob-run-poluchil-novogodnee-obnovlenie-s-podarkami-prazdnichnymi-skinami-i-novymi-opasnostyami-4Aw1VB\">Читать дальше →</a>",
-                "pubDate": "Sat, 19 Dec 26 12:31:58 +0000"
-            },
-            {
-                "title": "Царский подгон от создателей Silver Palace: игрокам раздали 30 круток, одного 5-звездного героя на выбор и 5-звездный мотив",
-                "link": "https://www.goha.ru/carskij-podgon-ot-sozdatelej-silver-palace-igrokam-razdali-30-krutok-odnogo-5-zvezdnogo-geroya-na-vybor-i-5-zvezdnyj-motiv-x1DBoA",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:MZ/DW/mjTQd2xE44.jpg\" alt=\"Царский подгон от создателей Silver Palace: игрокам раздали 30 круток, одного 5-звездного героя на выбор и 5-звездный мотив\"/><br /><br />Студия Silver Studio обратилась к игрокам Silver Palace с открытым письмом, в котором извинилась за недостатки и проблемы со стабильностью после мультиплатформенного релиза. <br /><br /><a href=\"https://www.goha.ru/carskij-podgon-ot-sozdatelej-silver-palace-igrokam-razdali-30-krutok-odnogo-5-zvezdnogo-geroya-na-vybor-i-5-zvezdnyj-motiv-x1DBoA\">Читать дальше →</a>",
-                "pubDate": "Sat, 19 Dec 26 10:30:32 +0000"
             }
         ],
-        "updated": "2026-12-20T01:49:22+00:00"
+        "updated": "2026-12-20T07:54:55+00:00"
     },
     {
         "source": "https://www.igromania.ru/rss/news.rss",
         "title": "Kanobu.ru: пульс",
         "items": [
+            {
+                "title": "Фанаты ARC Raiders могут создать собственный дизайн для оружия",
+                "link": "https://www.igromania.ru/news/170835/fanatyi-arc-raiders-mogut-sozdat-sobstvennyij-dizajn-dlya-oruzhiya/",
+                "description": "Разработчики ARC Raiders запустили конкурс, победители которого увидят свою работу в игре. Embark предложила фанатам разработать собственный дизайн для оружия.",
+                "pubDate": "Sun, 20 Dec 2026 10:36:17 +0300"
+            },
+            {
+                "title": "Уходящий год стал самым успешным в истории Warframe, заявили разработчики",
+                "link": "https://www.igromania.ru/news/170834/uhodyaschij-god-stal-samyim-uspeshnyim-v-istorii-warframe-zayavili-razrabotchiki/",
+                "description": "Креативный директор Warframe Ребекка Форд подвела итоги 2026 года и заявила, что он стал самым успешным в истории игры.",
+                "pubDate": "Sun, 20 Dec 2026 10:06:58 +0300"
+            },
+            {
+                "title": "Геймдиректор «Ведьмака 4» назвал закрытие BioWare потерей для игровой индустрии",
+                "link": "https://www.igromania.ru/news/170833/gejmdirektor-vedmaka-4-nazval-zakryitie-bioware-poterej-dlya-igrovoj-industrii/",
+                "description": "Геймдиректор «Ведьмак 4»» Себастьян Калемба поделился мнением о закрытии студии BioWare. «BioWare создавала игры, которые сформировали меня как личность.",
+                "pubDate": "Sun, 20 Dec 2026 09:45:12 +0300"
+            },
+            {
+                "title": "Приключение 1000xRESIST можно бесплатно забрать в Epic Games Store",
+                "link": "https://www.igromania.ru/news/170832/priklyuchenie-1000xresist-mozhno-besplatno-zabrat-v-epic-games-store/",
+                "description": "В рамках бесплатной раздачи в Epic Games Store геймеры могут забрать приключение 1000xRESIST. Сделать это можно сегодня до 19:00 по московскому времени.",
+                "pubDate": "Sun, 20 Dec 2026 09:17:04 +0300"
+            },
+            {
+                "title": "Фильм «Мстители: Доктор Дум» собрал 180 млн долларов за первые сутки проката в Северной Америке",
+                "link": "https://www.igromania.ru/news/170831/film-mstiteli-doktor-dum-sobral-180-mln-dollarov-za-pervyie-sutki-prokata-v-severnoj-amerike/",
+                "description": "Фильм «Мстители: Доктор Дум» за первые сутки проката (плюс предварительные показы) заработал 180 млн долларов в Северной Америке, установив абсолютный рекорд.",
+                "pubDate": "Sun, 20 Dec 2026 08:46:00 +0300"
+            },
             {
                 "title": "Capcom надеется, что после Onimusha: Way of the Sword фанатам не придётся ждать ещё 20 лет",
                 "link": "https://www.igromania.ru/news/170830/capcom-nadeetsya-chto-posle-onimusha-way-of-the-sword-fanatam-ne-pridyotsya-zhdat-eschyo-20-let/",
@@ -1159,44 +1189,50 @@
                 "link": "https://www.igromania.ru/news/170826/valve-otkazala-meropriyatiyam-kotoryie-hoteli-zanyat-mesto-otmenyonnogo-festivalya-igram-byit-v-steam/",
                 "description": "После отмены фестиваля «Играм быть» в Steam, который должен был пройти в феврале 2027 года, его место быстро попытались занять мероприятия сторонних организаторов. Но Valve говорит им: «нет».",
                 "pubDate": "Sat, 19 Dec 2026 10:49:58 +0300"
-            },
-            {
-                "title": "Astartes II во вселенной Warhammer 40000 порадовал фанатов терминаторами — продолжение 24 декабря",
-                "link": "https://www.igromania.ru/news/170825/astartes-ii-vo-vselennoj-warhammer-40000-poradoval-fanatov-terminatorami-prodolzhenie-24-dekabrya/",
-                "description": "Состоялась премьера продолжения анимационной истории «Астартес»/Astartes во вселенной Warhammer 40 , 000. Первая часть доступна на Warhammer+.",
-                "pubDate": "Sat, 19 Dec 2026 10:09:00 +0300"
-            },
-            {
-                "title": "Соседство ​GTA 6 с Fortnite и большой интерес к God of War Laufey — аналитики подводят итоги года",
-                "link": "https://www.igromania.ru/news/170824/sosedstvo-gta-6-s-fortnite-i-bolshoj-interes-k-god-of-war-laufey-analitiki-podvodyat-itogi-goda/",
-                "description": "Аналитики из Alinea Analytics вернулись с новой аналитикой, в этот раз итоговой за уходящий 2026 год. Среди рассматриваемых игр — новинки на PC, PlayStation 5 и Xbox Series.",
-                "pubDate": "Sat, 19 Dec 2026 09:28:00 +0300"
-            },
-            {
-                "title": "Для Control Resonant﻿ уже записывают русскую озвучку GamesVoice, а Remedy продолжает что-то тизерить",
-                "link": "https://www.igromania.ru/news/170823/dlya-control-resonant-uzhe-zapisyivayut-russkuyu-ozvuchku-gamesvoice-a-remedy-prodolzhaet-chto-to-tizerit/",
-                "description": "Студия GamesVoice сообщила, что для Control Resonant уже стартовали полноценные записи русской озвучки. И даже показала небольшой ролик с Джесси.",
-                "pubDate": "Sat, 19 Dec 2026 08:36:00 +0300"
-            },
-            {
-                "title": "Упитанный Спайро за предзаказ — свежий ролик Spyro: A Realm Beyond посвятили облику Chonky Spyro",
-                "link": "https://www.igromania.ru/news/170822/upitannyij-spajro-za-predzakaz-svezhij-rolik-spyro-a-realm-beyond-posvyatili-obliku-chonky-spyro/",
-                "description": "Приключенческий экшен Spyro: A Realm Beyond получил небольшой трейлер, демонстрирующий облик Chonky Spyro («Упитанный Спайро»).",
-                "pubDate": "Sat, 19 Dec 2026 08:03:00 +0300"
-            },
-            {
-                "title": "Создавшая Vampire Survivors студия выпустила пати-игру, в которой надо кидаться камнями",
-                "link": "https://www.igromania.ru/news/170821/sozdavshaya-vampire-survivors-studiya-vyipustila-pati-igru-v-kotoroj-nado-kidatsya-kamnyami/",
-                "description": "Студия poncle, известная по Vampire Survivors, анонсировала и уже выпустила свою новинку — Vampire Party.",
-                "pubDate": "Sat, 19 Dec 2026 07:29:00 +0300"
             }
         ],
-        "updated": "2026-12-20T01:49:23+00:00"
+        "updated": "2026-12-20T07:54:56+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/football/se/",
         "title": "Спорт-Экспресс. Футбол",
         "items": [
+            {
+                "title": "Агент Жиго: «Мы готовы рассматривать предложения от российских клубов»",
+                "link": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-my-gotovy-rassmatrivat-predlozheniya-ot-rossiyskih-klubov-2488233/",
+                "description": "Мохаммед Беншенафи, агент бывшего защитника «Спартака» Самюэля Жиго, в разговоре с «СЭ» рассказал о возможном возвращении футболиста в Россию.",
+                "pubDate": "Sun, 20 Dec 2026 10:42:00 +0300"
+            },
+            {
+                "title": "В махачкалинском «Динамо» рассказали о планах на зимнее трансферное окно",
+                "link": "https://www.sport-express.ru/football/rfpl/news/v-mahachkalinskom-dinamo-rasskazali-o-planah-na-zimnee-transfernoe-okno-2488229/",
+                "description": "Генеральный директор махачкалинского «Динамо» Шамиль Газизов в разговоре с «СЭ» рассказал, сколько новых игроков клуб планирует приобрести в зимнее трансферное окно.",
+                "pubDate": "Sun, 20 Dec 2026 10:32:00 +0300"
+            },
+            {
+                "title": "Тренер «Барселоны» Флик сообщил, что Гарсии понадобится маска после перелома носа",
+                "link": "https://www.sport-express.ru/football/spain/news/trener-barselony-flik-soobschil-chto-garsii-ponadobitsya-maska-posle-pereloma-nosa-2488218/",
+                "description": "Главный тренер «Барселоны» Ханс-Дитер Флик рассказал о состоянии вратаря Жоана Гарсии, получившего травму в матче 17-го тура Ла лиги против «Реал Сосьедад».",
+                "pubDate": "Sun, 20 Dec 2026 09:34:00 +0300"
+            },
+            {
+                "title": "Calciomercato: «Бавария» рассматривает Зиркзе как замену травмированному Кейну",
+                "link": "https://www.sport-express.ru/football/germany/news/calciomercato-bavariya-rassmatrivaet-zirkze-kak-zamenu-travmirovannomu-keynu-2488215/",
+                "description": "«Бавария» рассматривает нападающего «Манчестер Юнайтед» Джошуа Зиркзе в качестве усиления атаки на время отсутствия Харри Кейна.",
+                "pubDate": "Sun, 20 Dec 2026 09:21:00 +0300"
+            },
+            {
+                "title": "У защитника «Милана» Хилы выявили вывих коленной чашечки и разрыв связки надколенника",
+                "link": "https://www.sport-express.ru/football/italy/news/u-zaschitnika-milana-hily-vyyavili-vyvih-kolennoy-chashechki-i-razryv-svyazki-nadkolennika-2488176/",
+                "description": "У защитника «Милана» Марио Хилы диагностированы вывих коленной чашечки и полный разрыв связки надколенника, сообщили в клубе.",
+                "pubDate": "Sun, 20 Dec 2026 05:32:00 +0300"
+            },
+            {
+                "title": "Тренер «Ромы» Гритти: «Мы утратили надежность в обороне»",
+                "link": "https://www.sport-express.ru/football/italy/news/trener-romy-gritti-my-utratili-nadezhnost-v-oborone-2488173/",
+                "description": "Ассистент главного тренера «Ромы» Туллио Гритти прокомментировал поражение от «Ювентуса» (0:3) в домашнем матче 16-го тура чемпионата Италии.",
+                "pubDate": "Sun, 20 Dec 2026 05:17:00 +0300"
+            },
             {
                 "title": "Спаллетти после победы «Ювентуса» над «Ромой»: «Нам не хватает стабильности на протяжении всего матча»",
                 "link": "https://www.sport-express.ru/football/italy/news/trener-luchano-spalletti-posle-pobedy-yuventusa-nad-romoy-nam-ne-hvataet-stabilnosti-na-protyazhenii-vsego-matcha-2488167/",
@@ -1220,45 +1256,9 @@
                 "link": "https://www.sport-express.ru/football/england/news/trener-roberto-de-dzerbi-tottenhemu-nuzhno-pribavit-v-deystviyah-na-posledney-treti-polya-2488161/",
                 "description": "Главный тренер «Тоттенхэма» Роберто Де Дзерби прокомментировал поражение от «Ливерпуля» (1:2) в гостевом матче 16-го тура чемпионата Англии.",
                 "pubDate": "Sun, 20 Dec 2026 02:51:00 +0300"
-            },
-            {
-                "title": "Мартин стал первым игроком «Барселоны» с сентября 2018 года, удаленным в первом тайме домашнего матча Ла лиги",
-                "link": "https://www.sport-express.ru/football/spain/news/martin-stal-pervym-igrokom-barselony-s-sentyabrya-2018-goda-udalennym-v-pervom-tayme-domashnego-matcha-la-ligi-2488158/",
-                "description": "Защитник «Барселоны» Жерар Мартин был удален на 38-й минуте домашнего матча 17-го тура чемпионата Испании с «Реал Сосьедад» (3:0).",
-                "pubDate": "Sun, 20 Dec 2026 02:02:00 +0300"
-            },
-            {
-                "title": "«Барселона» в меньшинстве разгромила «Реал Сосьедад», Захарян вышел на замену",
-                "link": "https://www.sport-express.ru/football/spain/news/barselona-real-sosedad-schet-3-0-rezultat-matcha-la-ligi-19-dekabrya-2026-2488154/",
-                "description": "«Барселона» победила «Реал Сосьедад» в домашнем матче 17-го тура чемпионата Испании — 3:0.",
-                "pubDate": "Sun, 20 Dec 2026 01:03:00 +0300"
-            },
-            {
-                "title": "«ПСЖ» разгромил «Сен-Пьер-де-Милизак» в Кубке Франции, Сафонов остался в запасе",
-                "link": "https://www.sport-express.ru/football/france/news/sen-per-de-milizak-pszh-schet-i-rezultat-matcha-3-raunda-kubka-francii-19-dekabrya-2026-2488153/",
-                "description": "«ПСЖ» разгромил «Сен-Пьер-де-Милизак» в выездном матче 3-го раунда Кубка Франции — 6:0.",
-                "pubDate": "Sun, 20 Dec 2026 00:47:00 +0300"
-            },
-            {
-                "title": "Захарян вышел на замену в матче «Барселона» — «Реал Сосьедад»",
-                "link": "https://www.sport-express.ru/football/spain/news/barselona-real-sosedad-poluzaschitnik-gostey-arsen-zaharyan-vyshel-na-zamenu-v-matche-ligi-1-19-dekabrya-2026-2488152/",
-                "description": "Российский полузащитник «Реал Сосьедад» Арсен Захарян вышел на замену в гостевом матче 17-го тура чемпионата Испании с «Барселоной».",
-                "pubDate": "Sun, 20 Dec 2026 00:42:00 +0300"
-            },
-            {
-                "title": "«Ювентус» нанес «Роме» третье поражение подряд в Серии А",
-                "link": "https://www.sport-express.ru/football/italy/news/roma-yuventus-schet-i-rezultat-matcha-16-tura-serii-a-19-dekabrya-2026-2488150/",
-                "description": "«Ювентус» на выезде разгромил «Рому» в матче 16-го тура чемпионата Италии — 3:0.",
-                "pubDate": "Sun, 20 Dec 2026 00:38:00 +0300"
-            },
-            {
-                "title": "«Барселона» — «Реал Сосьедад»: Жоау Канселу забил третий гол в ворота гостей",
-                "link": "https://www.sport-express.ru/football/spain/news/barselona-real-sosedad-zhoau-kanselu-zabil-tretiy-gol-v-vorota-gostey-v-matche-ligi-1-19-dekabrya-2026-2488148/",
-                "description": "Защитник «Барселоны» Жоау Канселу забил гол в ворота «Реал Сосьедад» в домашнем матче 17-го тура чемпионата Испании.",
-                "pubDate": "Sun, 20 Dec 2026 00:22:00 +0300"
             }
         ],
-        "updated": "2026-12-20T01:52:59+00:00"
+        "updated": "2026-12-20T07:58:33+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/formula1/se/",
@@ -1299,154 +1299,160 @@
                 "link": "https://www.sport-express.ru/autosport/formula1/news/rukovoditel-podrazdeleniya-gonochnyh-inzhenerov-ferrari-matteo-toninalli-pokinul-komandu-2487716/",
                 "description": "Руководитель подразделения гоночных инженеров «Феррари» Маттео Тоньиналли покинул команду.",
                 "pubDate": "Fri, 18 Dec 2026 13:36:00 +0300"
-            },
-            {
-                "title": "Винья заявил о необходимости наладить отношения между Хэмилтоном и Леклером в «Феррари»",
-                "link": "https://www.sport-express.ru/autosport/formula1/news/gendirektor-ferrari-benedetto-vinya-zayavil-o-neobhodimosti-naladit-otnosheniya-lyuisa-hemiltona-i-sharlya-leklera-2487690/",
-                "description": "Генеральный директор «Феррари» Бенедетто Винья, временно исполняющий обязанности руководителя команды «Формулы-1», высказался о соперничестве Льюиса Хэмилтона и Шарля Леклера.",
-                "pubDate": "Fri, 18 Dec 2026 07:48:00 +0300"
             }
         ],
-        "updated": "2026-12-20T01:52:59+00:00"
+        "updated": "2026-12-20T07:58:33+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/hockey/se/",
         "title": "Спорт-Экспресс. Хоккей",
         "items": [
             {
-                "title": "Капризов реализовал большинство в матче с «Монреалем»",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/minnesota-monreal-kirill-kaprizov-zabil-22-y-gol-v-sezone-nhl-video-shayby-20-dekabrya-2026-2488169/",
-                "description": "Российский нападающий «Миннесоты» Кирилл Капризов забросил шайбу в ворота «Монреаля» в домашнем матче регулярного чемпионата НХЛ.",
-                "pubDate": "Sun, 20 Dec 2026 04:49:00 +0300"
+                "title": "«Торонто» — «Тампа»: видеообзор матча НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/toronto-tampa-videoobzor-matcha-nhl-20-dekabrya-2026-2488237/",
+                "description": "«Тампа» обыграл «Торонто» в матче регулярного чемпионата НХЛ — 5:1.",
+                "pubDate": "Sun, 20 Dec 2026 10:55:00 +0300"
             },
             {
-                "title": "Тренер «Нью-Джерси» Киф: «Грицюк целиком и полностью сосредоточен на партнерах, на интересах команды»",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/trener-nyu-dzhersi-sheldon-kif-arseniy-gricyuk-celikom-i-polnostyu-sosredotochen-na-partnerah-na-interesah-komandy-2488168/",
-                "description": "Главный тренер «Нью-Джерси» Шелдон Киф оценил игру российского нападающего Арсения Грицюка после победы над «Бостоном» (5:2) в домашнем матче регулярного чемпионата НХЛ.",
-                "pubDate": "Sun, 20 Dec 2026 04:33:00 +0300"
+                "title": "«Нью-Джерси» — «Бостон»: видеообзор матча НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/nyu-dzhersi-boston-videoobzor-matcha-nhl-20-dekabrya-2026-2488227/",
+                "description": "«Нью-Джерси» обыграл «Бостон» в матче регулярного чемпионата НХЛ — 5:2.",
+                "pubDate": "Sun, 20 Dec 2026 10:35:01 +0300"
             },
             {
-                "title": "Грицюк: «У нас хорошее звено с Хиширом и Евангелистой»",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-nyu-dzhersi-arseniy-gricyuk-u-nas-horoshee-zveno-s-niko-hishirom-i-lyukom-evangelistoy-2488166/",
-                "description": "Российский нападающий «Нью-Джерси» Арсений Грицюк поделился мнением о своих партнерах по команде после победы над «Бостоном» (5:2) в домашнем матче регулярного чемпионаа НХЛ.",
-                "pubDate": "Sun, 20 Dec 2026 03:57:00 +0300"
+                "title": "Ничушкин признан первой звездой игрового дня в НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/nichushkin-makdevid-i-hedman-tri-zvezdy-igrovogo-dnya-nhl-20-dekabrya-2026-2488225/",
+                "description": "Российский нападающий «Коламбуса» Валерий Ничушкин признан первой звездой игрового дня в НХЛ.",
+                "pubDate": "Sun, 20 Dec 2026 10:17:00 +0300"
             },
             {
-                "title": "НХЛ, расписание и результаты 19-20 декабря: «Вашингтон» — «Сент-Луис», «Торонто» — «Тампа». Все матчи",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/nhl-raspisanie-rezultaty-i-video-golov-19-20-dekabrya-2026-vashington-sent-luis-minnesota-monreal-toronto-tampa-2487801/",
-                "description": "Матчи регулярного чемпионата НХЛ.",
-                "pubDate": "Sun, 20 Dec 2026 03:47:00 +0300"
+                "title": "«Виннипег» — «Даллас»: видеообзор матча НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/vinnipeg-dallas-videoobzor-matcha-nhl-20-dekabrya-2026-2488224/",
+                "description": "«Виннипег» обыграл «Даллас» в матче регулярного чемпионата НХЛ — 4:2.",
+                "pubDate": "Sun, 20 Dec 2026 10:15:00 +0300"
             },
             {
-                "title": "Капризов вернулся на лед в матче НХЛ после 3 пропущенных игр",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-minnesoty-kirill-kaprizov-vernulsya-na-led-v-matche-nhl-posle-3-propuschennyh-igr-2488164/",
-                "description": "Российский нападающий «Миннесоты» Кирилл Капризов вернулся на лед в домашнем матче регулярного чемпионата НХЛ с «Монреалем».",
-                "pubDate": "Sun, 20 Dec 2026 03:38:00 +0300"
+                "title": "КХЛ, расписание и результаты 20 декабря: «Металлург» — «Автомобилист», «Северсталь» — СКА. Все матчи",
+                "link": "https://www.sport-express.ru/hockey/khl/news/khl-raspisanie-rezultaty-i-video-golov-20-dekabrya-2026-metallurg-avtomobilist-lada-neftehimik-severstal-ska-2488110/",
+                "description": "Матчи ФОНБЕТ чемпионата КХЛ.",
+                "pubDate": "Sun, 20 Dec 2026 10:00:03 +0300"
             },
             {
-                "title": "Защитник «Калгари» Кузнецов после поражения от «Флориды»: «Мы недостаточно хорошо отработали перед своими воротами»",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/zaschitnik-kalgari-kuznecov-posle-porazheniya-ot-floridy-my-nedostatochno-horosho-otrabotali-pered-svoimi-vorotami-2488159/",
-                "description": "Российский защитник «Калгари» Ян Кузнецов прокомментировал поражение от «Флориды» (1:4) в гостевом матче регулярного чемпионата НХЛ.",
-                "pubDate": "Sun, 20 Dec 2026 02:29:00 +0300"
+                "title": "«Миннесота» — «Монреаль»: видеообзор матча НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/minnesota-monreal-videoobzor-matcha-nhl-20-dekabrya-2026-2488219/",
+                "description": "«Монреаль» обыграл «Миннесоту» в матче регулярного чемпионата НХЛ — 4:3 ОТ.",
+                "pubDate": "Sun, 20 Dec 2026 09:55:00 +0300"
             },
             {
-                "title": "«Эдмонтон» переиграл «Юту» в овертайме",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/edmonton-yuta-schet-3-2-ot-rezultat-matcha-nhl-19-dekabrya-2026-2488160/",
-                "description": "«Эдмонтон» победил «Юту» в домашнем матче регулярного чемпионата НХЛ — 3:2 ОТ.",
-                "pubDate": "Sun, 20 Dec 2026 02:17:00 +0300"
+                "title": "Лучшие снайперы НХЛ на 20 декабря: Драйзайтль лидирует, Капризов занимает пятое место",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/luchshie-snaypery-nhl-20-dekabrya-2026-top-10-regulyarnogo-chempionata-lidery-po-golam-drayzaytl-gote-kaprizov-2488221/",
+                "description": "Нападающий «Эдмонтона» Леон Драйзайтль возглавляет снайперскую гонку регулярного чемпионата НХЛ-2026/27. На счету немецкого форварда 31 гол в 38 матчах.",
+                "pubDate": "Sun, 20 Dec 2026 09:50:00 +0300"
             },
             {
-                "title": "Грицюк стал 4-м игроком «Нью-Джерси» в сезоне-2026/27 с результативной серией из 8 матчей",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-arseniy-gricyuk-stal-4-m-igrokom-nyu-dzhersi-v-sezone-2026-27-s-rezultativnoy-seriey-iz-8-matchey-2488155/",
-                "description": "Российский нападающий «Нью-Джерси» Арсений Грицюк забил гол и отдал 2 результативные передачи в домашнем матче регулярного чемпионата НХЛ с «Бостоном» (5:2).",
-                "pubDate": "Sun, 20 Dec 2026 01:17:00 +0300"
+                "title": "Лучшие бомбардиры НХЛ на 20 декабря: Макдэвид лидирует, Капризов — четвертый",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/luchshie-bombardiry-nhl-20-dekabrya-2026-top-10-lidery-po-ochkam-makdevid-drayzaytl-kaprizov-2488220/",
+                "description": "Нападающий «Эдмонтона» Коннор Макдэвид набрал 2 (1+1) очка в матче регулярного чемпионата НХЛ с «Ютой» (3:2 ОТ) и продолжает лидировать в гонке бомбардиров.",
+                "pubDate": "Sun, 20 Dec 2026 09:42:00 +0300"
             },
             {
-                "title": "Джек Хьюз вышел на восьмое место по очкам в истории «Нью-Джерси»",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/dzhek-hyuz-vyshel-na-vosmoe-mesto-po-ochkam-v-istorii-nyu-dzhersi-2488146/",
-                "description": "Нападающий «Нью-Джерси» Джек Хьюз отметился двумя статистическими достижениями в матче регулярного чемпионата НХЛ против «Бостона» (5:2).",
-                "pubDate": "Sun, 20 Dec 2026 00:11:00 +0300"
+                "title": "«Коламбус» — «Лос-Анджелес»: видеообзор матча НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/kolambus-los-andzheles-videoobzor-matcha-nhl-20-dekabrya-2026-2488216/",
+                "description": "«Коламбус» обыграл «Лос-Анджелес» в матче регулярного чемпионата НХЛ — 6:5 ОТ.",
+                "pubDate": "Sun, 20 Dec 2026 09:35:00 +0300"
             },
             {
-                "title": "«Флорида» одержала победу над «Калгари», Гридин забил гол",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/florida-kalgari-schet-i-rezultat-matcha-nhl-19-dekabrya-2026-2488143/",
-                "description": "«Флорида» на своем льду победила «Калгари» в матче регулярного чемпионата НХЛ — 4:1.",
-                "pubDate": "Sat, 19 Dec 2026 23:38:01 +0300"
+                "title": "«Флорида» — «Калгари»: видеообзор матча НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/florida-kalgari-videoobzor-matcha-nhl-20-dekabrya-2026-2488212/",
+                "description": "«Флорида» обыграла «Калгари» в матче регулярного чемпионата НХЛ — 4:1.",
+                "pubDate": "Sun, 20 Dec 2026 09:15:00 +0300"
             }
         ],
-        "updated": "2026-12-20T01:53:00+00:00"
+        "updated": "2026-12-20T07:58:34+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/se/",
         "title": "Спорт-Экспресс. Все новости",
         "items": [
             {
-                "title": "Капризов реализовал большинство в матче с «Монреалем»",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/minnesota-monreal-kirill-kaprizov-zabil-22-y-gol-v-sezone-nhl-video-shayby-20-dekabrya-2026-2488169/",
-                "description": "Российский нападающий «Миннесоты» Кирилл Капризов забросил шайбу в ворота «Монреаля» в домашнем матче регулярного чемпионата НХЛ.",
-                "pubDate": "Sun, 20 Dec 2026 04:49:00 +0300"
+                "title": "«Торонто» — «Тампа»: видеообзор матча НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/toronto-tampa-videoobzor-matcha-nhl-20-dekabrya-2026-2488237/",
+                "description": "«Тампа» обыграл «Торонто» в матче регулярного чемпионата НХЛ — 5:1.",
+                "pubDate": "Sun, 20 Dec 2026 10:55:00 +0300"
             },
             {
-                "title": "Тренер «Нью-Джерси» Киф: «Грицюк целиком и полностью сосредоточен на партнерах, на интересах команды»",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/trener-nyu-dzhersi-sheldon-kif-arseniy-gricyuk-celikom-i-polnostyu-sosredotochen-na-partnerah-na-interesah-komandy-2488168/",
-                "description": "Главный тренер «Нью-Джерси» Шелдон Киф оценил игру российского нападающего Арсения Грицюка после победы над «Бостоном» (5:2) в домашнем матче регулярного чемпионата НХЛ.",
-                "pubDate": "Sun, 20 Dec 2026 04:33:00 +0300"
+                "title": "Глейхенгауз о победе Трусовой на чемпионате России: «Просто браво!»",
+                "link": "https://www.sport-express.ru/figure-skating/chempionat-rossii/news/gleyhengauz-o-pobede-trusovoy-na-chempionate-rossii-prosto-bravo-2488235/",
+                "description": "Хореограф группы Этери Тутберидзе Даниил Глейхенгауз поздравил Александру Трусову с победой на чемпионате России в Челябинске.",
+                "pubDate": "Sun, 20 Dec 2026 10:50:00 +0300"
             },
             {
-                "title": "Спаллетти после победы «Ювентуса» над «Ромой»: «Нам не хватает стабильности на протяжении всего матча»",
-                "link": "https://www.sport-express.ru/football/italy/news/trener-luchano-spalletti-posle-pobedy-yuventusa-nad-romoy-nam-ne-hvataet-stabilnosti-na-protyazhenii-vsego-matcha-2488167/",
-                "description": "Главный тренер «Ювентуса» Лучано Спаллетти прокомментировал победу над «Ромой» (3:0) в гостевом матче 16-го тура чемпионата Италии.",
-                "pubDate": "Sun, 20 Dec 2026 04:13:00 +0300"
+                "title": "Агент Жиго: «Мы готовы рассматривать предложения от российских клубов»",
+                "link": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-my-gotovy-rassmatrivat-predlozheniya-ot-rossiyskih-klubov-2488233/",
+                "description": "Мохаммед Беншенафи, агент бывшего защитника «Спартака» Самюэля Жиго, в разговоре с «СЭ» рассказал о возможном возвращении футболиста в Россию.",
+                "pubDate": "Sun, 20 Dec 2026 10:42:00 +0300"
             },
             {
-                "title": "Грицюк: «У нас хорошее звено с Хиширом и Евангелистой»",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-nyu-dzhersi-arseniy-gricyuk-u-nas-horoshee-zveno-s-niko-hishirom-i-lyukom-evangelistoy-2488166/",
-                "description": "Российский нападающий «Нью-Джерси» Арсений Грицюк поделился мнением о своих партнерах по команде после победы над «Бостоном» (5:2) в домашнем матче регулярного чемпионаа НХЛ.",
-                "pubDate": "Sun, 20 Dec 2026 03:57:00 +0300"
+                "title": "Тренерский совет рекомендовал отправить Захарову и Нелюбову на Универсиаду-2027",
+                "link": "https://www.sport-express.ru/universiade/news/trenerskiy-sovet-rekomendoval-otpravit-zaharovu-i-nelyubovu-na-universiadu-2027-2488232/",
+                "description": "Тренерский совет рекомендовал включить фигуристок Марию Захарову и Камиллу Нелюбову в состав участников зимней Универсиады 2027 года, сообщает ТАСС.",
+                "pubDate": "Sun, 20 Dec 2026 10:40:00 +0300"
             },
             {
-                "title": "НХЛ, расписание и результаты 19-20 декабря: «Вашингтон» — «Сент-Луис», «Торонто» — «Тампа». Все матчи",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/nhl-raspisanie-rezultaty-i-video-golov-19-20-dekabrya-2026-vashington-sent-luis-minnesota-monreal-toronto-tampa-2487801/",
-                "description": "Матчи регулярного чемпионата НХЛ.",
-                "pubDate": "Sun, 20 Dec 2026 03:47:00 +0300"
+                "title": "Рудковская о победе Трусовой на чемпионате России: «Теперь осталось взять чемпионат Европы»",
+                "link": "https://www.sport-express.ru/figure-skating/chempionat-rossii/news/rudkovskaya-o-pobede-trusovoy-na-chempionate-rossii-teper-ostalos-vzyat-chempionat-evropy-2488231/",
+                "description": "Продюсер Яна Рудковская поздравила фигуристку Александру Трусову с победой на чемпионате России в Челябинске.",
+                "pubDate": "Sun, 20 Dec 2026 10:37:00 +0300"
             },
             {
-                "title": "Вратарю «Барселоны» Гарсии сломали нос в матче с «Реал Сосьедад»",
-                "link": "https://www.sport-express.ru/football/spain/news/barselona-real-sosedad-vrataryu-garsii-slomali-nos-v-matche-la-ligi-19-dekabrya-2026-2488165/",
-                "description": "Вратарь «Барселоны» Хоан Гарсия получил травму в домашнем матче 17-го тура чемпионата Испании с «Реал Сосьедад» (3:0).",
-                "pubDate": "Sun, 20 Dec 2026 03:44:00 +0300"
+                "title": "«Нью-Джерси» — «Бостон»: видеообзор матча НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/nyu-dzhersi-boston-videoobzor-matcha-nhl-20-dekabrya-2026-2488227/",
+                "description": "«Нью-Джерси» обыграл «Бостон» в матче регулярного чемпионата НХЛ — 5:2.",
+                "pubDate": "Sun, 20 Dec 2026 10:35:01 +0300"
             },
             {
-                "title": "Капризов вернулся на лед в матче НХЛ после 3 пропущенных игр",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-minnesoty-kirill-kaprizov-vernulsya-na-led-v-matche-nhl-posle-3-propuschennyh-igr-2488164/",
-                "description": "Российский нападающий «Миннесоты» Кирилл Капризов вернулся на лед в домашнем матче регулярного чемпионата НХЛ с «Монреалем».",
-                "pubDate": "Sun, 20 Dec 2026 03:38:00 +0300"
+                "title": "В махачкалинском «Динамо» рассказали о планах на зимнее трансферное окно",
+                "link": "https://www.sport-express.ru/football/rfpl/news/v-mahachkalinskom-dinamo-rasskazali-o-planah-na-zimnee-transfernoe-okno-2488229/",
+                "description": "Генеральный директор махачкалинского «Динамо» Шамиль Газизов в разговоре с «СЭ» рассказал, сколько новых игроков клуб планирует приобрести в зимнее трансферное окно.",
+                "pubDate": "Sun, 20 Dec 2026 10:32:00 +0300"
             },
             {
-                "title": "«Ювентус» победил «Рому» в гостевом матче Серии с разницей 3+ мяча в 3-й раз за последние 40 лет",
-                "link": "https://www.sport-express.ru/football/italy/news/yuventus-pobedil-romu-v-gostevom-matche-serii-s-raznicey-3-myacha-v-3-y-raz-za-poslednie-40-let-2488162/",
-                "description": "«Ювентус» разгромил «Рому» (3:0) в гостевом матче 16-го тура чемпионата Италии.",
-                "pubDate": "Sun, 20 Dec 2026 03:19:00 +0300"
+                "title": "Садулаев победил американца Хидли на турнире RAF",
+                "link": "https://www.sport-express.ru/martial/wrestling/freestyle/news/sadulaev-pobedil-amerikanca-hidli-na-turnire-raf-2488228/",
+                "description": "Двукратный олимпийский чемпион по вольной борьбе Абдулрашид Садулаев одержал победу над американцем Трентом Хидли на турнире RAF в Юниондейле (США).",
+                "pubDate": "Sun, 20 Dec 2026 10:26:00 +0300"
             },
             {
-                "title": "Де Дзерби: «Тоттенхэму» нужно прибавить в действиях на последней трети поля»",
-                "link": "https://www.sport-express.ru/football/england/news/trener-roberto-de-dzerbi-tottenhemu-nuzhno-pribavit-v-deystviyah-na-posledney-treti-polya-2488161/",
-                "description": "Главный тренер «Тоттенхэма» Роберто Де Дзерби прокомментировал поражение от «Ливерпуля» (1:2) в гостевом матче 16-го тура чемпионата Англии.",
-                "pubDate": "Sun, 20 Dec 2026 02:51:00 +0300"
+                "title": "Ничушкин признан первой звездой игрового дня в НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/nichushkin-makdevid-i-hedman-tri-zvezdy-igrovogo-dnya-nhl-20-dekabrya-2026-2488225/",
+                "description": "Российский нападающий «Коламбуса» Валерий Ничушкин признан первой звездой игрового дня в НХЛ.",
+                "pubDate": "Sun, 20 Dec 2026 10:17:00 +0300"
             },
             {
-                "title": "Защитник «Калгари» Кузнецов после поражения от «Флориды»: «Мы недостаточно хорошо отработали перед своими воротами»",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/zaschitnik-kalgari-kuznecov-posle-porazheniya-ot-floridy-my-nedostatochno-horosho-otrabotali-pered-svoimi-vorotami-2488159/",
-                "description": "Российский защитник «Калгари» Ян Кузнецов прокомментировал поражение от «Флориды» (1:4) в гостевом матче регулярного чемпионата НХЛ.",
-                "pubDate": "Sun, 20 Dec 2026 02:29:00 +0300"
+                "title": "Чемпионат России по фигурному катанию-2027: расписание и результаты произвольного танца в танцах на льду",
+                "link": "https://www.sport-express.ru/figure-skating/chempionat-rossii/news/chempionat-rossii-po-figurnomu-kataniyu-2027-v-chelyabinske-raspisanie-i-rezultaty-proizvolnogo-tanca-v-tancah-na-ldu-20-dekabrya-2488226/",
+                "description": "В воскресенье, 20 декабря, на чемпионате России по фигурному катанию-2027 в Челябинске состоится произвольный танец.",
+                "pubDate": "Sun, 20 Dec 2026 10:15:01 +0300"
             }
         ],
-        "updated": "2026-12-20T01:53:00+00:00"
+        "updated": "2026-12-20T07:58:34+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/press/yandex-zen_zozh/",
         "title": "Спорт-Экспресс - ПУБЛИКАЦИИ",
         "items": [
+            {
+                "title": "Самые значимые зарубежные фильмы 2026 года: 15 главных премьер мирового кино",
+                "link": "https://www.sport-express.ru/zozh/movies/filmi/reviews/luchshie-zarubezhnye-filmy-2026-goda-15-samyh-interesnyh-filmov-znachimye-kinopremery-goda-2481989/",
+                "description": "От «Одиссеи» Кристофера Нолана до «Проекта «Конец света» и «Майкла»: вспоминаем 15 самых значимых фильмов 2026 года.",
+                "pubDate": "Sun, 20 Dec 2026 09:00:01 +0300"
+            },
+            {
+                "title": "Лыжные палки могут портить технику. Как подобрать инвентарь, чтобы не терять скорость",
+                "link": "https://www.sport-express.ru/trops/equip/reviews/kak-vybrat-dlinu-lyzhnyh-palok-dlya-klassiki-i-konka-raschet-i-proverka-na-praktike-2487222/",
+                "description": "Разбираемся, что нужно учитывать при подборе инвентаря и в каких случаях стоит укоротить палки.",
+                "pubDate": "Sun, 20 Dec 2026 09:00:00 +0300"
+            },
             {
                 "title": "В начале была доброта: каким получился сериал «Седьмой игрок»",
                 "link": "https://www.sport-express.ru/zozh/movies/serials/reviews/serial-sedmoy-igrok-2026-obzor-finala-i-syuzhet-aktery-i-budet-li-vtoroy-sezon-2487868/",
@@ -1494,20 +1500,8 @@
                 "link": "https://www.sport-express.ru/zozh/movies/serials/reviews/serialy-pro-byvshih-i-vtoroy-shans-v-lyubvi-romanticheskie-istorii-o-vozvraschenii-chuvstv-2487555/",
                 "description": "Первая любовь, болезненные расставания и неожиданные встречи спустя годы.",
                 "pubDate": "Fri, 18 Dec 2026 15:00:02 +0300"
-            },
-            {
-                "title": "«Доктор Дум»: кто такой главный злодей новых «Мстителей» и почему его сыграет Роберт Дауни-младший",
-                "link": "https://www.sport-express.ru/zozh/movies/filmi/reviews/doktor-dum-kto-takoy-viktor-fon-dum-sposobnosti-istoriya-v-marvel-i-rol-roberta-dauni-mladshego-2487066/",
-                "description": "Его главным противником долгие годы остается Мистер Фантастик.",
-                "pubDate": "Fri, 18 Dec 2026 09:00:00 +0300"
-            },
-            {
-                "title": "5 признаков того, что вам пора менять лыжные ботинки. Советы тренера",
-                "link": "https://www.sport-express.ru/trops/equip/reviews/kogda-menyat-lyzhnye-botinki-5-priznakov-iznosa-i-sovety-trenera-2486909/",
-                "description": "Разбираемся, в каких случаях лыжные ботинки еще можно починить, а когда ремонт уже не поможет.",
-                "pubDate": "Fri, 18 Dec 2026 06:00:00 +0300"
             }
         ],
-        "updated": "2026-12-20T01:53:01+00:00"
+        "updated": "2026-12-20T07:58:35+00:00"
     }
 ]
