@@ -64,7 +64,7 @@
                 "pubDate": "Thu, 18 Dec 2025 07:51:33 +0000"
             }
         ],
-        "updated": "2026-12-24T22:42:59+00:00"
+        "updated": "2026-12-25T02:58:07+00:00"
     },
     {
         "source": "https://cubiq.ru/news/feed/",
@@ -131,7 +131,7 @@
                 "pubDate": "Sun, 20 Dec 2026 08:24:23 +0000"
             }
         ],
-        "updated": "2026-12-24T22:43:00+00:00"
+        "updated": "2026-12-25T02:58:08+00:00"
     },
     {
         "source": "https://cubiq.ru/obzory/feed/",
@@ -198,7 +198,7 @@
                 "pubDate": "Tue, 01 Dec 2026 14:43:32 +0000"
             }
         ],
-        "updated": "2026-12-24T22:43:00+00:00"
+        "updated": "2026-12-25T02:58:10+00:00"
     },
     {
         "source": "https://github.blog/feed/",
@@ -265,12 +265,219 @@
                 "pubDate": "Wed, 09 Dec 2026 18:29:37 +0000"
             }
         ],
-        "updated": "2026-12-24T22:43:00+00:00"
+        "updated": "2026-12-25T02:58:10+00:00"
+    },
+    {
+        "source": "https://lenta.ru/rss/news",
+        "title": "Lenta.ru : Новости",
+        "items": [
+            {
+                "title": "Постпред России при ООН призвал подключить к переговорам по ядерному оружию две страны",
+                "link": "https://lenta.ru/news/2026/12/25/postpred-rossii-pri-oon-prizval-podklyuchit-k-peregovoram-po-yadernomu-oruzhiyu-dve-strany/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:51:04 +0300"
+            },
+            {
+                "title": "«Хватайте оружие!» Европейский политик призвал журналиста и его детей поехать в Донбасс. Они поспорили об условиях мира на Украине",
+                "link": "https://lenta.ru/news/2026/12/25/long-hvatayte-oruzhie-evropeyskiy-politik-prizval-zhurnalista-i-ego-detey-poehat-v-donbass-oni-posporili-ob-usloviyah-mira-na-ukraine/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:44:30 +0300"
+            },
+            {
+                "title": "Хуснуллин рассказал об открытии автодороги на Крымском мосту",
+                "link": "https://lenta.ru/news/2026/12/25/husnullin-rasskazal-ob-otkrytii-avtodorogi-na-krymskom-mostu/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:44:25 +0300"
+            },
+            {
+                "title": "Ученые зафиксировали серию слабых землетрясений внутри вулкана на Камчатке",
+                "link": "https://lenta.ru/news/2026/12/25/uchenye-zafiksirovali-seriyu-slabyh-zemletryaseniy-vnutri-vulkana-na-kamchatke/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:44:21 +0300"
+            },
+            {
+                "title": "Россиянам назвали способы сохранить деньги в новогодние праздники",
+                "link": "https://lenta.ru/news/2026/12/25/rossiyanam-nazvali-sposoby-sohranit-dengi-v-novogodnie-prazdniki/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:36:41 +0300"
+            },
+            {
+                "title": "Россиянин побывал на сафари в Кении и раскрыл реальные траты на поездку",
+                "link": "https://lenta.ru/news/2026/12/25/rossiyanin-pobyval-na-safari-v-kenii-i-raskryl-realnye-traty-na-poezdku/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:36:30 +0300"
+            },
+            {
+                "title": "В США оценили состояние ВСУ",
+                "link": "https://lenta.ru/news/2026/12/25/v-ssha-otsenili-sostoyanie-vsu/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:22:17 +0300"
+            },
+            {
+                "title": "Стало известно о тайных переговорах Уиткоффа",
+                "link": "https://lenta.ru/news/2026/12/25/stalo-izvestno-o-taynyh-peregovorah-uitkoffa/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:03:00 +0300"
+            },
+            {
+                "title": "Автомобилистам дали совет по обжалованию штрафа за разворот без запрещающего знака",
+                "link": "https://lenta.ru/news/2026/12/25/avtomobilistam-dali-sovet-po-obzhalovaniyu-shtrafa-za-razvorot-bez-zapreschayuschego-znaka/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:01:25 +0300"
+            },
+            {
+                "title": "Стоматолог рассказала о распространенной ошибке россиян перед новогодним застольем",
+                "link": "https://lenta.ru/news/2026/12/25/stomatolog-rasskazala-o-rasprostranennoy-oshibke-rossiyan-pered-novogodnim-zastoliem/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:01:15 +0300"
+            }
+        ],
+        "updated": "2026-12-25T02:58:12+00:00"
+    },
+    {
+        "source": "https://lenta.ru/rss/news/russia",
+        "title": "Lenta.ru : Новости : Россия",
+        "items": [
+            {
+                "title": "Хуснуллин рассказал об открытии автодороги на Крымском мосту",
+                "link": "https://lenta.ru/news/2026/12/25/husnullin-rasskazal-ob-otkrytii-avtodorogi-na-krymskom-mostu/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:44:25 +0300"
+            },
+            {
+                "title": "Ученые зафиксировали серию слабых землетрясений внутри вулкана на Камчатке",
+                "link": "https://lenta.ru/news/2026/12/25/uchenye-zafiksirovali-seriyu-slabyh-zemletryaseniy-vnutri-vulkana-na-kamchatke/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:44:21 +0300"
+            },
+            {
+                "title": "Составлен рейтинг регионов с самым доступным жильем в новостройках",
+                "link": "https://lenta.ru/news/2026/12/25/sostavlen-reyting-regionov-s-samym-dostupnym-zhiliem-v-novostroykah/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 05:01:01 +0300"
+            },
+            {
+                "title": "Губернатор Камчатки внезапно предпочел красной икре совсем другой сорт",
+                "link": "https://lenta.ru/news/2026/12/25/gubernator-kamchatki-vnezapno-predpochel-krasnoy-ikre-sovsem-drugoy-sort/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 04:27:16 +0300"
+            },
+            {
+                "title": "Тысячи жителей еще одного российского региона остались без отопления",
+                "link": "https://lenta.ru/news/2026/12/25/tysyachi-zhiteley-rossiyskogo-regiona-ostalis-bez-otopleniya/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 04:26:02 +0300"
+            },
+            {
+                "title": "Появились подробности о новогодней ели в кабинете Путина",
+                "link": "https://lenta.ru/news/2026/12/25/poyavilis-podrobnosti-o-novogodney-eli-v-kabinete-putina/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 01:33:00 +0300"
+            },
+            {
+                "title": "Россиянам напомнили о приближающейся трехдневной рабочей неделе",
+                "link": "https://lenta.ru/news/2026/12/25/rossiyanam-napomnili-o-priblizhayuscheysya-trehdnevnoy-rabochey-nedele/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 00:46:00 +0300"
+            },
+            {
+                "title": "Почти 90-летнее здание школы обрушилось в Тульской области. Заявления местных властей и что известно о происшествии",
+                "link": "https://lenta.ru/news/2026/12/24/long-pochti-90-letnee-zdanie-shkoly-obrushilos-v-tulskoy-oblasti-zayavleniya-mestnyh-vlastey-i-chto-izvestno-o-proisshestvii/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 25 Dec 2026 00:20:58 +0300"
+            },
+            {
+                "title": "Католическое Рождество в 2026 году: дата, история и традиции праздника",
+                "link": "https://lenta.ru/news/2026/12/25/long-katolicheskoe-rozhdestvo/",
+                "description": "\n    В мире более 1,4 миллиарда католиков — это 17,8 процента всего населения Земли. В России католическое Рождество будут праздновать около миллиона христиан. «Лента.ру» называет дату празднования в 2026 году, а также рассказывает об истории и традициях торжества, предлагает идеи для подарка.\n  ",
+                "pubDate": "Fri, 25 Dec 2026 00:15:00 +0300"
+            },
+            {
+                "title": "25 декабря: какой праздник отмечают в России и мире",
+                "link": "https://lenta.ru/news/2026/12/25/25-dekabrya-kakoy-prazdnik-otmechayut-v-rossii-i-mire/",
+                "description": "\n    25 декабря в России отмечают Нардуган, а в мире — католическое Рождество. Православные верующие вспоминают святого Спиридона Тримифунтского. Свой день рождения празднует Константин Кинчев. Подробнее о торжествах, приметах и знаменитых именинниках 25 декабря — в материале «Ленты.ру».\n  ",
+                "pubDate": "Fri, 25 Dec 2026 00:05:26 +0300"
+            }
+        ],
+        "updated": "2026-12-25T02:58:14+00:00"
+    },
+    {
+        "source": "https://lenta.ru/rss/photo",
+        "title": "Lenta.ru",
+        "items": [
+            {
+                "title": "Зеленский прокомментировал массированный удар по Украине",
+                "link": "https://lenta.ru/news/2026/12/23/zelenskiy-prokommentiroval-massirovannyy-udar-po-ukraine/",
+                "description": "\n    \n  ",
+                "pubDate": ""
+            },
+            {
+                "title": "Раскрыта цель массированной ракетной атаки на Украину",
+                "link": "https://lenta.ru/news/2026/12/23/stalo-izvestno-o-raketnoy-atake-na-kievskuyu-ges/",
+                "description": "\n    \n  ",
+                "pubDate": ""
+            },
+            {
+                "title": "В Германии пришли в ярость из-за слов Зеленского о деньгах",
+                "link": "https://lenta.ru/news/2026/12/22/v-germanii-prishli-v-yarost-iz-za-slov-zelenskogo-o-dengah/",
+                "description": "\n    \n  ",
+                "pubDate": ""
+            },
+            {
+                "title": "Отважный бельчонок, неприличный орангутан и моржи-братки. Дикая природа и самые забавные звери года — на снимках лучших фотографов",
+                "link": "https://lenta.ru/articles/2026/12/21/nikon/",
+                "description": "\n    \n  ",
+                "pubDate": ""
+            },
+            {
+                "title": "Отпуск в Третьем рейхе. Найден уникальный фотоархив путешествия австрийской семьи. Как выглядела Германия накануне Второй мировой?",
+                "link": "https://lenta.ru/articles/2026/12/20/trip-nazi/",
+                "description": "\n    \n  ",
+                "pubDate": ""
+            },
+            {
+                "title": "МИД России обратился к Франции с предупреждением",
+                "link": "https://lenta.ru/news/2026/12/18/mid-rossii-obratilsya-k-frantsii/",
+                "description": "\n    \n  ",
+                "pubDate": ""
+            },
+            {
+                "title": "В Минобороны заявили об ударе по связанным с атаками на Россию объектам на Украине",
+                "link": "https://lenta.ru/news/2026/12/14/v-minoborony-zayavili-ob-udare-po-svyazannym-s-atakami-na-rossiyu-ob-ektam-na-ukraine/",
+                "description": "\n    \n  ",
+                "pubDate": ""
+            },
+            {
+                "title": "Природные катастрофы, кризисы и последствия человеческой злобы. Главные события 2026 года — на снимках лучших фотографов мира",
+                "link": "https://lenta.ru/articles/2026/12/12/getty/",
+                "description": "\n    \n  ",
+                "pubDate": ""
+            },
+            {
+                "title": "Путин и Трамп обсудили скандальную стенограмму разговора Макрона и Бернема",
+                "link": "https://lenta.ru/news/2026/12/11/putin-i-tramp-obsudili-skandalnuyu-stenogrammu-razgovora-makrona-i-bernema/",
+                "description": "\n    \n  ",
+                "pubDate": ""
+            },
+            {
+                "title": "«Эти кадры в один миг стали антисоветскими» Яркая и невероятная: жизнь СССР в объективе Владимира Соколаева",
+                "link": "https://lenta.ru/articles/2026/12/06/photo-sokolaev/",
+                "description": "\n    Фотограф Владимир Соколаев и его товарищи из новокузнецкой фотогруппы «Трива» запечатлели и сохранили для истории повседневную жизнь обычных людей — такой, какой она была в СССР в 70-80 годах XX века. В материале использованы фотографии, многие из которых публикуются впервые.  \n  ",
+                "pubDate": ""
+            }
+        ],
+        "updated": "2026-12-25T02:58:16+00:00"
     },
     {
         "source": "https://stopgame.ru/rss/rss_news.xml",
         "title": "Игровые новости от StopGame",
         "items": [
+            {
+                "title": "Создатели ILL поздравили игроков с наступающими праздниками в новом трейлере",
+                "link": "https://stopgame.ru/newsdata/74009/sozdateli_ill_pozdravili_igrokov_s_nastupayuschimi_prazdnikami_v_novom_trailere",
+                "description": "В преддверие новогодних праздников всё больше игровых студий публикуют поздравительные сообщения, арты и не только. В стороне не остались и сотрудники Team Clout, подготовившие атмосферный трейлер своего хоррор-боевика ILL.… […]",
+                "pubDate": "Fri, 25 Dec 2026 04:49:52 +0300"
+            },
             {
                 "title": "Симулятор лавочника Probably Stolen получил рождественский апдейт",
                 "link": "https://stopgame.ru/newsdata/74008/simulyator_lavochnika_probably_stolen_poluchil_rozhdestvenskiy_apdeyt",
@@ -324,15 +531,9 @@
                 "link": "https://stopgame.ru/newsdata/74000/avtory_piratskogo_vyzhivacha_windrose_pokazali_screenshots_novogo_bioma",
                 "description": "[…]",
                 "pubDate": "Thu, 24 Dec 2026 17:40:23 +0300"
-            },
-            {
-                "title": "В Fable нет ограничений по числу супругов, но развод влетит в копеечку",
-                "link": "https://stopgame.ru/newsdata/73999/v_fable_net_ogranicheniy_po_chislu_suprugov_no_razvod_vletit_v_kopeechku",
-                "description": "В готовящейся Fable игроки могут попробовать завести столько отношений, сколько пожелают — ограничений нет. Однако в Playground Games предупреждают, что у этой затеи есть свои опасности.… […]",
-                "pubDate": "Thu, 24 Dec 2026 17:05:23 +0300"
             }
         ],
-        "updated": "2026-12-24T22:44:33+00:00"
+        "updated": "2026-12-25T02:58:18+00:00"
     },
     {
         "source": "https://www.drom.ru/export/xml/news.rss",
@@ -387,7 +588,7 @@
                 "pubDate": "Thu, 24 Dec 2026 18:01:19 +1100"
             }
         ],
-        "updated": "2026-12-24T22:44:34+00:00"
+        "updated": "2026-12-25T02:58:19+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/all-about",
@@ -454,7 +655,7 @@
                 "pubDate": "Sat, 19 Dec 26 08:29:52 +0000"
             }
         ],
-        "updated": "2026-12-24T22:44:35+00:00"
+        "updated": "2026-12-25T02:58:21+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/anime",
@@ -521,7 +722,7 @@
                 "pubDate": "Sat, 19 Dec 26 18:07:00 +0000"
             }
         ],
-        "updated": "2026-12-24T22:44:35+00:00"
+        "updated": "2026-12-25T02:58:23+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/articles",
@@ -588,7 +789,7 @@
                 "pubDate": "Fri, 18 Dec 26 06:00:00 +0000"
             }
         ],
-        "updated": "2026-12-24T22:44:36+00:00"
+        "updated": "2026-12-25T02:58:24+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/hardware",
@@ -655,7 +856,7 @@
                 "pubDate": "Wed, 23 Dec 26 09:00:00 +0000"
             }
         ],
-        "updated": "2026-12-24T22:44:37+00:00"
+        "updated": "2026-12-25T02:58:26+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/industry",
@@ -722,7 +923,7 @@
                 "pubDate": "Wed, 23 Dec 26 08:59:02 +0000"
             }
         ],
-        "updated": "2026-12-24T22:44:38+00:00"
+        "updated": "2026-12-25T02:58:27+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/media",
@@ -789,7 +990,7 @@
                 "pubDate": "Tue, 08 Dec 26 13:03:43 +0000"
             }
         ],
-        "updated": "2026-12-24T22:44:38+00:00"
+        "updated": "2026-12-25T02:58:28+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/mmorpg",
@@ -856,7 +1057,7 @@
                 "pubDate": "Thu, 24 Dec 26 08:19:16 +0000"
             }
         ],
-        "updated": "2026-12-24T22:44:39+00:00"
+        "updated": "2026-12-25T02:58:30+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/mobile-games",
@@ -923,7 +1124,7 @@
                 "pubDate": "Tue, 15 Dec 26 13:16:30 +0000"
             }
         ],
-        "updated": "2026-12-24T22:44:40+00:00"
+        "updated": "2026-12-25T02:58:31+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/movies-tvshows",
@@ -990,7 +1191,7 @@
                 "pubDate": "Sun, 20 Dec 26 17:24:01 +0000"
             }
         ],
-        "updated": "2026-12-24T22:44:40+00:00"
+        "updated": "2026-12-25T02:58:32+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/news",
@@ -1057,7 +1258,7 @@
                 "pubDate": "Thu, 24 Dec 26 18:00:00 +0000"
             }
         ],
-        "updated": "2026-12-24T22:44:41+00:00"
+        "updated": "2026-12-25T02:58:34+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/videogames",
@@ -1124,12 +1325,24 @@
                 "pubDate": "Thu, 24 Dec 26 13:10:00 +0000"
             }
         ],
-        "updated": "2026-12-24T22:44:42+00:00"
+        "updated": "2026-12-25T02:58:35+00:00"
     },
     {
         "source": "https://www.igromania.ru/rss/news.rss",
         "title": "Kanobu.ru: пульс",
         "items": [
+            {
+                "title": "В Fortnite завезли зимние новинки по «Юным Титанам» из DC и вернули любимые многими облики",
+                "link": "https://www.igromania.ru/news/170966/v-fortnite-zavezli-zimnie-novinki-po-yunyim-titanam-iz-dc-i-vernuli-lyubimyie-mnogimi-obliki/",
+                "description": "В магазине Fortnite стали доступны новые зимние облики по «Юным Титанам» из вселенной DC.",
+                "pubDate": "Fri, 25 Dec 2026 05:53:55 +0300"
+            },
+            {
+                "title": "Пугающий шутер ILL дарит праздничное настроение в новом трейлере",
+                "link": "https://www.igromania.ru/news/170965/pugayuschij-shuter-ill-darit-prazdnichnoe-nastroenie-v-novom-trejlere/",
+                "description": "Team Clout поздравляет всех с праздниками и дарит новый трейлер ILL. Он не только поможет создать настроение, но и порадует кадрами пугающего мира игры.",
+                "pubDate": "Fri, 25 Dec 2026 05:23:07 +0300"
+            },
             {
                 "title": "В мастерской Steam появился рассадник вирусов — публикацию модов для Brotato ограничили",
                 "link": "https://www.igromania.ru/news/170963/v-masterskoj-steam-poyavilsya-rassadnik-virusov-publikatsiyu-modov-dlya-brotato-ogranichili/",
@@ -1177,88 +1390,545 @@
                 "link": "https://www.igromania.ru/news/170956/v-warhammer-40000-space-marine-2-startovalo-sobyitie-s-novogodnimi-ubijstvami-i-prizami/",
                 "description": "В Warhammer 40,000: Space Marine 2 стартовало очередное событие сообщества, в этот раз посвящённое наступающему 2027 году.",
                 "pubDate": "Thu, 24 Dec 2026 16:33:20 +0300"
-            },
-            {
-                "title": "Популярный PC‑порт GTA 6 под названием Vodka закрыли",
-                "link": "https://www.igromania.ru/news/170955/populyarnyij-pcport-gta-6-pod-nazvaniem-vodka-zakryili/",
-                "description": "Разработчик одного из самых популярных неофициальных PC‑портов Grand Theft Auto VI под названием Vodka объявил о закрытии проекта. «VODKA прекращает существование.",
-                "pubDate": "Thu, 24 Dec 2026 15:47:40 +0300"
-            },
-            {
-                "title": "Шутер Crossfire ветеранов Naughty Dog появился на обложке журнала EDGE",
-                "link": "https://www.igromania.ru/news/170954/shuter-crossfire-ot-veteranov-naughty-dog-poyavilsya-na-oblozhke-zhurnala-edge/",
-                "description": "Новый выпуск журнала EDGE посвятили шутеру Crossfire (2027) от ветеранов Naughty Dog.",
-                "pubDate": "Thu, 24 Dec 2026 15:30:00 +0300"
             }
         ],
-        "updated": "2026-12-24T22:44:43+00:00"
+        "updated": "2026-12-25T02:58:38+00:00"
+    },
+    {
+        "source": "https://www.mk.ru/rss/culture/index.xml",
+        "title": "Все Культура - Московский Комсомолец",
+        "items": [
+            {
+                "title": "«Губка Боб» покидает Россию",
+                "link": "https://www.mk.ru/social/2026/12/25/gubka-bob-pokidaet-rossiyu.html",
+                "description": "Российский телеканал 2x2 прекратит трансляцию культового американского мультсериала «Губка Боб Квадратные Штаны»",
+                "pubDate": "Fri, 25 Dec 2026 03:46:50 +0300"
+            },
+            {
+                "title": "Мэттью МакКонахи сыграет американского президента",
+                "link": "https://www.mk.ru/culture/2026/12/24/mettyu-makkonakhi-sygraet-amerikanskogo-prezidenta.html",
+                "description": "Мэттью МакКонахи окажется в списке актеров, которые играли американского президента",
+                "pubDate": "Thu, 24 Dec 2026 21:34:50 +0300"
+            },
+            {
+                "title": "Независимые молодые киноэксперты оценили «новых диких»",
+                "link": "https://www.mk.ru/culture/2026/12/24/nezavisimye-molodye-kinoeksperty-ocenili-novykh-dikikh.html",
+                "description": "Во Всероссийском музее декоративного искусства в третий раз вручили премию независимых кинокритиков России «Киноглаз»",
+                "pubDate": "Thu, 24 Dec 2026 19:21:22 +0300"
+            },
+            {
+                "title": "В Москве почтили память Леонида Филатова",
+                "link": "https://www.mk.ru/culture/2026/12/24/v-moskve-pochtili-pamyat-leonida-filatova.html",
+                "description": "24 декабря, в день ненаступившего 80-летия Леонида Филатова, в Москве почтили его память",
+                "pubDate": "Thu, 24 Dec 2026 18:16:02 +0300"
+            },
+            {
+                "title": "Стали известны время и место проведения памятного мероприятия к 80-летию Леонида Филатова",
+                "link": "https://www.mk.ru/culture/2026/12/24/stali-izvestny-vremya-i-mesto-provedeniya-pamyatnogo-meropriyatiya-k-80-letiyu-leonida-filatova.html",
+                "description": "24 декабря, в день ненаступившего 80-летия Леонида Филатова, в Москве состоится памятное мероприятие в его честь",
+                "pubDate": "Thu, 24 Dec 2026 17:44:17 +0300"
+            },
+            {
+                "title": "Федор Конюхов рисует айсберги и дружит с пингвином Васей",
+                "link": "https://www.mk.ru/culture/2026/12/24/fedor-konyukhov-risuet-aysbergi-i-druzhit-s-pingvinom-vasey.html",
+                "description": "12 декабря знаменитый путешественник, ученый, священник и к тому же художник Федор Конюхов отметил 75-летие",
+                "pubDate": "Thu, 24 Dec 2026 16:58:03 +0300"
+            },
+            {
+                "title": "«Ревизор»: перенастройка",
+                "link": "https://www.mk.ru/culture/2026/12/24/revizor-perenastroyka.html",
+                "description": "В Театре им",
+                "pubDate": "Thu, 24 Dec 2026 15:02:56 +0300"
+            },
+            {
+                "title": "Путин высказался за поддержку инициатив по культурному наследию",
+                "link": "https://www.mk.ru/culture/2026/12/24/putin-vyskazalsya-za-podderzhku-iniciativ-po-kulturnomu-naslediyu.html",
+                "description": "Многие объекты культурного наследия находятся в плохом состоянии, и об этих проблемах сообщают сами российские граждане",
+                "pubDate": "Thu, 24 Dec 2026 14:59:05 +0300"
+            },
+            {
+                "title": "Пермь прощается с главным режиссёром ТЮЗа",
+                "link": "https://www.mk.ru/culture/2026/12/24/perm-proshhaetsya-s-glavnym-rezhissyorom-tyuza.html",
+                "description": "Народный артист России, художественный руководитель Пермского театра юного зрителя (ТЮЗ) Михаил Скоморохов умер в возрасте 77 лет",
+                "pubDate": "Thu, 24 Dec 2026 13:20:07 +0300"
+            },
+            {
+                "title": "На «Евровидении» опять расплевались из-за Израиля",
+                "link": "https://www.mk.ru/culture/2026/12/24/na-evrovidenii-opyat-rasplevalis-iz-za-izrailya.html",
+                "description": "«Евровидение» опять оказалось «в капкане антиизраильской истерии», обуявшей не только левацкий сектор западного общественного спектра, но и часть истеблишмента некоторых «приличных», как казалось, стран",
+                "pubDate": "Thu, 24 Dec 2026 09:44:27 +0300"
+            }
+        ],
+        "updated": "2026-12-25T02:58:40+00:00"
+    },
+    {
+        "source": "https://www.mk.ru/rss/economics/index.xml",
+        "title": "Экономика - Московский Комсомолец",
+        "items": [
+            {
+                "title": "Эксперт Абакумов призвал не преувеличивать роль сезонного фактора в подорожании овощей",
+                "link": "https://www.mk.ru/economics/2026/12/24/ekspert-abakumov-prizval-ne-preuvelichivat-rol-sezonnogo-faktora-v-podorozhanii-ovoshhey.html",
+                "description": "Ценники в овощных отделах под Новый год снова заставляют покупателей вздрагивать: огурцы за неделю с 15 по 21 декабря подорожали на 7,5%, неделей ранее — на 11,4%",
+                "pubDate": "Thu, 24 Dec 2026 16:37:05 +0300"
+            },
+            {
+                "title": "Доходы разошлись по полюсам: где живут самые богатые и самые бедные россияне",
+                "link": "https://www.mk.ru/economics/2026/12/24/dokhody-razoshlis-po-polyusam-gde-zhivut-samye-bogatye-i-samye-bednye-rossiyane.html",
+                "description": "Разница в среднедушевых доходах между самым обеспеченным и самым бедным регионами России достигла 237,3 тыс. рублей",
+                "pubDate": "Thu, 24 Dec 2026 15:46:05 +0300"
+            },
+            {
+                "title": "Россияне разошлись в прогнозах своего материального положения на 2027 год",
+                "link": "https://www.mk.ru/economics/2026/12/24/rossiyane-razoshlis-v-prognozakh-svoego-materialnogo-polozheniya-na-2027-god.html",
+                "description": "Каждый пятый россиянин (20%) ожидает ухудшения материального положения в 2027 году, 29%, напротив, рассчитывают на улучшение, а 19% затрудняются дать какой-либо прогноз",
+                "pubDate": "Thu, 24 Dec 2026 13:53:05 +0300"
+            },
+            {
+                "title": "Девелоперы раздвигают стены: московские студии стали просторнее",
+                "link": "https://www.mk.ru/realestate/2026/12/24/developery-razdvigayut-steny-moskovskie-studii-stali-prostornee.html",
+                "description": "Мировые тренды говорят о том, что жилье становится всё компактнее",
+                "pubDate": "Thu, 24 Dec 2026 09:49:31 +0300"
+            },
+            {
+                "title": "Российскому вину готовят большую полку: квоту для магазинов и ресторанов могут увеличить до 70%",
+                "link": "https://www.mk.ru/economics/2026/12/23/rossiyskomu-vinu-gotovyat-bolshuyu-polku-kvotu-dlya-magazinov-i-restoranov-mogut-uvelichit-do-70.html",
+                "description": "С 1 марта 2027 года магазины и предприятия общепита должны будут соблюдать обязательную долю российского вина в ассортименте",
+                "pubDate": "Wed, 23 Dec 2026 19:01:55 +0300"
+            },
+            {
+                "title": "Владимир Чистюхин покидает пост первого зампреда ЦБ",
+                "link": "https://www.mk.ru/economics/2026/12/23/vladimir-chistyukhin-pokidaet-post-pervogo-zampreda-cb.html",
+                "description": "Первый зампред ЦБ РФ Владимир Чистюхин уходит со своего поста 25 января 2027 года",
+                "pubDate": "Wed, 23 Dec 2026 14:37:12 +0300"
+            },
+            {
+                "title": "Четверть россиян планирует сменить профессию в 2027 году: кто и куда сможет трудоустроиться",
+                "link": "https://www.mk.ru/economics/2026/12/23/chetvert-rossiyan-planiruet-smenit-professiyu-v-2027-godu-kto-i-kuda-smozhet-trudoustroitsya.html",
+                "description": "Более четверти россиян (26%) планирует сменить профессию в 2027 году, свидетельствуют данные опроса, проведенного одной из компаний в сфере управления персоналом",
+                "pubDate": "Wed, 23 Dec 2026 13:58:07 +0300"
+            },
+            {
+                "title": "Эксперты рассказали, как грамотно распорядиться новогодней премией",
+                "link": "https://www.mk.ru/economics/2026/12/23/eksperty-rasskazali-kak-gramotno-rasporyaditsya-novogodney-premiey.html",
+                "description": "В конце года у россиян появляется шанс распорядиться новогодней премией, которую многие руководители дают лучшим сотрудникам. Эксперты советуют относиться к ней не как к бонусу, а как к ресурсу, который может заметно улучшить финансовое положение: сократить долги и увеличить накопления. Однако перед праздниками велик соблазн потратить эти деньги на подарки, развлечения и крупные покупки.",
+                "pubDate": "Wed, 23 Dec 2026 10:19:40 +0300"
+            },
+            {
+                "title": "Продажи новостроек в Москве рухнули в два раза",
+                "link": "https://www.mk.ru/realestate/2026/12/23/prodazhi-novostroek-v-moskve-rukhnuli-v-dva-raza.html",
+                "description": "Спрос на покупку квартир в новых домах Москвы за год сократился более чем вдвое, а ипотечные сделки — на 76%. Более-менее устойчивым остался интерес россиян к премиум-классу: минус 8% при доле ипотеки всего 15%. Впрочем, жилье высокого сегмента всегда продается по особым законам.",
+                "pubDate": "Wed, 23 Dec 2026 08:52:05 +0300"
+            },
+            {
+                "title": "Икра подорожала на 92%, лук — на 27%: кто разогнал новогоднюю корзину",
+                "link": "https://www.mk.ru/economics/2026/12/22/ikra-podorozhala-na-92-luk-na-27-kto-razognal-novogodnyuyu-korzinu.html",
+                "description": "Кажется, продовольственная инфляция научилась вежливости: в среднем еда за год прибавила 6,85%, что меньше общей инфляции",
+                "pubDate": "Tue, 22 Dec 2026 18:54:14 +0300"
+            }
+        ],
+        "updated": "2026-12-25T02:58:41+00:00"
+    },
+    {
+        "source": "https://www.mk.ru/rss/incident/index.xml",
+        "title": "Все Проишествия - Московский Комсомолец",
+        "items": [
+            {
+                "title": "Турист получил перелом черепа во время отдыха мечты",
+                "link": "https://www.mk.ru/incident/2026/12/25/turist-poluchil-perelom-cherepa-vo-vremya-otdykha-mechty.html",
+                "description": "Шотландский фитнес-тренер Киран Дункан получил тяжелую черепно-мозговую травму во время отдыха мечты в Таиланде",
+                "pubDate": "Fri, 25 Dec 2026 03:34:55 +0300"
+            },
+            {
+                "title": "Пять человек погибли во время атаки боевиков",
+                "link": "https://www.mk.ru/incident/2026/12/25/pyat-chelovek-pogibli-vo-vremya-ataki-boevikov.html",
+                "description": "Пять человек погибли в четверг, 24 декабря, в результате инцидента с транспортными средствами группировки «Катаиб Хезболла» к югу от Багдада. Об этом сообщает Reuters со ссылкой на два источника в службах безопасности.",
+                "pubDate": "Fri, 25 Dec 2026 01:58:55 +0300"
+            },
+            {
+                "title": "Число погибших от оползня возросло",
+                "link": "https://www.mk.ru/incident/2026/12/25/chislo-pogibshikh-ot-opolznya-vozroslo.html",
+                "description": "На юге Перу в результате схода оползня погибли по меньшей мере 64 человека. Об этом сообщает Reuters со ссылкой на данные местной прокуратуры.",
+                "pubDate": "Fri, 25 Dec 2026 01:50:39 +0300"
+            },
+            {
+                "title": "ВСУ уничтожили монастырь в российском регионе",
+                "link": "https://www.mk.ru/incident/2026/12/25/vsu-unichtozhili-monastyr-v-rossiyskom-regione.html",
+                "description": "Горнальский Свято-Николаевский мужской монастырь XVI века в Суджанском районе Курской области полностью уничтожен. Об этом сообщил губернатор региона Александр Хинштейн.",
+                "pubDate": "Fri, 25 Dec 2026 01:26:10 +0300"
+            },
+            {
+                "title": "Суд арестовал высокопоставленного чиновника, за взятку оставившего энергообъекты без защиты",
+                "link": "https://www.mk.ru/social/2026/12/25/sud-arestoval-vysokopostavlennogo-chinovnika-za-vzyatku-ostavivshego-energoobekty-bez-zashhity.html",
+                "description": "Украинский суд отправил под стражу на два месяца бывшего заместителя министра восстановления, инфраструктуры и транспорта Руслана Олейника",
+                "pubDate": "Fri, 25 Dec 2026 01:13:48 +0300"
+            },
+            {
+                "title": "Пьяного Санта-Клауса задержали по неожиданной причине",
+                "link": "https://www.mk.ru/incident/2026/12/25/pyanogo-santa-klausa-zaderzhali-po-neozhidannoy-prichine.html",
+                "description": "В американском городе Норт-Бенд штата Вашингтон полицейские задержали мужчину в костюме Санта-Клауса по подозрению в нетрезвом вождении",
+                "pubDate": "Fri, 25 Dec 2026 01:04:57 +0300"
+            },
+            {
+                "title": "Полиция европейской страны подверглась атаке",
+                "link": "https://www.mk.ru/incident/2026/12/25/policiya-evropeyskoy-strany-podverglas-atake.html",
+                "description": "Министерство внутренних дел Франции сообщило о выявлении признаков кибератаки на ведомственную инфраструктуру",
+                "pubDate": "Fri, 25 Dec 2026 00:50:28 +0300"
+            },
+            {
+                "title": "Жители столицы остались без света в ночь на 25 декабря",
+                "link": "https://www.mk.ru/incident/2026/12/25/zhiteli-stolicy-ostalis-bez-sveta-v-noch-na-25-dekabrya.html",
+                "description": "В Киеве более двух тысяч многоквартирных домов остаются без теплоснабжения. Об этом сообщает Киевская городская государственная администрация в своем Telegram-канале.",
+                "pubDate": "Fri, 25 Dec 2026 00:27:36 +0300"
+            },
+            {
+                "title": "Стало известно о жалобах на обрушившуюся в российском городе школу",
+                "link": "https://www.mk.ru/incident/2026/12/25/stalo-izvestno-o-zhalobakh-na-obrushivshuyusya-v-rossiyskom-gorode-shkolu.html",
+                "description": "Родители учащихся школы № 18 в Новомосковске Тульской области пытались привлечь внимание министерства образования к неудовлетворительному состоянию здания еще за два года до обрушения",
+                "pubDate": "Fri, 25 Dec 2026 00:10:29 +0300"
+            },
+            {
+                "title": "Врачей заподозрили в убийстве 89-летнего миллиардера",
+                "link": "https://www.mk.ru/incident/2026/12/25/vrachey-zapodozrili-v-ubiystve-89-letnego-milliardera.html",
+                "description": "В Южной Корее медицинских работников заподозрили в причастности к смерти миллиардера Чо Сок Рэ, ранее возглавлявшего крупный промышленный конгломерат Hyosung Group",
+                "pubDate": "Fri, 25 Dec 2026 00:02:47 +0300"
+            }
+        ],
+        "updated": "2026-12-25T02:58:43+00:00"
+    },
+    {
+        "source": "https://www.mk.ru/rss/politics/index.xml",
+        "title": "Вся Политика - Московский Комсомолец",
+        "items": [
+            {
+                "title": "Собака родила сразу 17 щенков",
+                "link": "https://www.mk.ru/social/2026/12/25/sobaka-rodila-srazu-17-shhenkov.html",
+                "description": "Двухлетняя собака по кличке Кики в США впервые стала матерью и принесла сразу 17 щенков",
+                "pubDate": "Fri, 25 Dec 2026 05:49:36 +0300"
+            },
+            {
+                "title": "Школьный учитель попался на съемках в видео для взрослых и пожалел об этом",
+                "link": "https://www.mk.ru/social/2026/12/25/shkolnyy-uchitel-popalsya-na-semkakh-v-video-dlya-vzroslykh-i-pozhalel-ob-etom.html",
+                "description": "В японской префектуре Сага разгорелся скандал вокруг 40-летнего школьного учителя, который снимался в откровенных роликах для сайта с платной подпиской",
+                "pubDate": "Fri, 25 Dec 2026 05:26:01 +0300"
+            },
+            {
+                "title": "Профессор придумал аналог Нобелевской премии и торжественно наградил сам себя ради продвижения по карьере",
+                "link": "https://www.mk.ru/social/2026/12/25/professor-pridumal-analog-nobelevskoy-premii-i-torzhestvenno-nagradil-sam-sebya-radi-prodvizheniya-po-karere.html",
+                "description": "Во Франции предстанет перед судом 56-летний профессор Флоран Монтеклер, который придумал престижную научную награду и торжественно вручил ее самому себе ради карьерного роста",
+                "pubDate": "Fri, 25 Dec 2026 05:10:22 +0300"
+            },
+            {
+                "title": "В Японии обеспокоились сближением России, США и Китая",
+                "link": "https://www.mk.ru/politics/2026/12/25/v-yaponii-obespokoilis-sblizheniem-rossii-ssha-i-kitaya.html",
+                "description": "Японские власти с обеспокоенностью воспринимают сближение Соединенных Штатов с Россией и Китаем после трехсторонней встречи лидеров этих государств",
+                "pubDate": "Fri, 25 Dec 2026 05:08:55 +0300"
+            },
+            {
+                "title": "«ВСУ могли запустить баллистику»: выяснилось, что летело на Санкт-Петербург",
+                "link": "https://www.mk.ru/politics/2026/12/25/vsu-mogli-zapustit-ballistiku-vyyasnilos-chto-letelo-na-sankt-peterburg.html",
+                "description": "ВСУ могли опробовать свои новые баллистические ракеты во время атаки на Санкт-Петербург 23 декабря",
+                "pubDate": "Fri, 25 Dec 2026 05:00:00 +0300"
+            },
+            {
+                "title": "В США заявили о переломном моменте в зоне СВО",
+                "link": "https://www.mk.ru/politics/2026/12/25/v-ssha-zayavili-o-perelomnom-momente-v-zone-svo.html",
+                "description": "Вооруженные силы Украины утратили способность эффективно удерживать оборону из-за нехватки ресурсов, считает бывший офицер разведки Корпуса морской пехоты США Скотт Риттер",
+                "pubDate": "Fri, 25 Dec 2026 04:59:37 +0300"
+            },
+            {
+                "title": "Представители еврейской общины начали эвакуацию из Запорожья после заявления Путина",
+                "link": "https://www.mk.ru/politics/2026/12/25/predstaviteli-evreyskoy-obshhiny-nachali-evakuaciyu-iz-zaporozhya-posle-zayavleniya-putina.html",
+                "description": "Представители еврейской общины Запорожья начали подготовку к срочному выезду из города на фоне опасений оказаться в блокаде",
+                "pubDate": "Fri, 25 Dec 2026 04:55:17 +0300"
+            },
+            {
+                "title": "Трамп отреагировал на обвинения в адрес России из-за взрыва в сербском Бариче",
+                "link": "https://www.mk.ru/politics/2026/12/25/tramp-otreagiroval-na-obvineniya-v-adres-rossii-iz-za-vzryva-v-serbskom-bariche.html",
+                "description": "Президент США Дональд Трамп поставил под сомнение предположения о причастности России к взрывам на предприятии в сербском поселке Барич",
+                "pubDate": "Fri, 25 Dec 2026 04:52:07 +0300"
+            },
+            {
+                "title": "Сестры-близнецы раскрыли, как делят одного мужчину на двоих",
+                "link": "https://www.mk.ru/social/2026/12/25/sestry-bliznecy-raskryli-kak-delyat-odnogo-muzhchinu-na-dvoikh.html",
+                "description": "23-летние американки Айви и Мэдди Мора уже около двух с половиной лет делят одного возлюбленного — 27-летнего Фетти Роулингса",
+                "pubDate": "Fri, 25 Dec 2026 04:40:23 +0300"
+            },
+            {
+                "title": "«Не хотим сеять панику»: жителей европейской страны призвали запастись бензином и наличкой",
+                "link": "https://www.mk.ru/economics/2026/12/25/ne-khotim-seyat-paniku-zhiteley-evropeyskoy-strany-prizvali-zapastis-benzinom-i-nalichkoy.html",
+                "description": "Заместитель министра энергетики Польши Петр Масловский рекомендовал жителям страны заранее подготовиться к возможным перебоям в работе критической инфраструктуры",
+                "pubDate": "Fri, 25 Dec 2026 04:24:35 +0300"
+            }
+        ],
+        "updated": "2026-12-25T02:58:44+00:00"
+    },
+    {
+        "source": "https://www.mk.ru/rss/science/index.xml",
+        "title": "Все Наука - Московский Комсомолец",
+        "items": [
+            {
+                "title": "Викинги могли побывать на Кубе за 500 лет до Колумба",
+                "link": "https://www.mk.ru/social/2026/12/25/vikingi-mogli-pobyvat-na-kube-za-500-let-do-kolumba.html",
+                "description": "Археологи допустили, что скандинавские мореходы могли добраться до Карибского бассейна за несколько столетий до экспедиции Христофора Колумба",
+                "pubDate": "Fri, 25 Dec 2026 01:43:23 +0300"
+            },
+            {
+                "title": "Россиянам назвали даты затмений в 2027 году",
+                "link": "https://www.mk.ru/science/2026/12/25/rossiyanam-nazvali-daty-zatmeniy-v-2027-godu.html",
+                "description": "В 2027 году жители России смогут наблюдать два затмения",
+                "pubDate": "Fri, 25 Dec 2026 00:34:05 +0300"
+            },
+            {
+                "title": "В Новой Гвинее нашли двух необычных зверьков",
+                "link": "https://www.mk.ru/science/2026/12/24/v-novoy-gvinee-nashli-dvukh-neobychnykh-zverkov.html",
+                "description": "Сенсационное открытие было сделано в тропических лесах индонезийской Новой Гвинеи",
+                "pubDate": "Thu, 24 Dec 2026 20:32:56 +0300"
+            },
+            {
+                "title": "Учёные научили бактерии делать из пластика витамины",
+                "link": "https://www.mk.ru/science/2026/12/24/uchyonye-nauchili-bakterii-delat-iz-plastika-vitaminy.html",
+                "description": "Инженеры Массачусетского технологического института изменили геном почвенных бактерий. Микроорганизмы научили перерабатывать соединения из пластиковых отходов в витамины и пищевой белок. Пресс-служба MIT сообщила об этом, а результаты работы появились в Nature Chemical Engineering.",
+                "pubDate": "Thu, 24 Dec 2026 20:09:41 +0300"
+            },
+            {
+                "title": "В Китае зажгли рентген ярче Солнца в триллион раз",
+                "link": "https://www.mk.ru/science/2026/12/24/v-kitae-zazhgli-rentgen-yarche-solnca-v-trillion-raz.html",
+                "description": "В Китае ввели в эксплуатацию установку High Energy Photon Source (HEPS). Китайская академия наук сообщила, что 23 объект прошёл финальную государственную приёмку. ",
+                "pubDate": "Thu, 24 Dec 2026 18:20:55 +0300"
+            },
+            {
+                "title": "Ученые выяснили, чем можно подменять грудное молоко",
+                "link": "https://www.mk.ru/science/2026/12/24/uchenye-vyyasnili-chem-mozhno-podmenyat-grudnoe-moloko.html",
+                "description": "Группа исследователей из нескольких государств исследовала свойства десятков растительных масел для того, чтобы установить, какие из них можно использовать для питательного и полезного купажа для кормления детей",
+                "pubDate": "Thu, 24 Dec 2026 18:00:00 +0300"
+            },
+            {
+                "title": "Учёные выяснили необычный факт о фотосинтезе",
+                "link": "https://www.mk.ru/science/2026/12/24/uchyonye-vyyasnili-neobychnyy-fakt-o-fotosinteze.html",
+                "description": "Данные спутниковых наблюдений на протяжении многих лет свидетельствуют о расширении листовой поверхности растений, увеличившейся примерно на одну восьмую с момента начала заметного глобального потепления в 1980-х годах",
+                "pubDate": "Thu, 24 Dec 2026 17:46:47 +0300"
+            },
+            {
+                "title": "Крупные взрывы класса Х на Солнце могут вызвать геомагнитную бурю и ударить по BepiColombo",
+                "link": "https://www.mk.ru/science/2026/12/24/krupnye-vzryvy-klassa-kh-na-solnce-mogut-vyzvat-geomagnitnuyu-buryu-i-udarit-po-bepicolombo.html",
+                "description": "Второй день подряд, начиная с 23 декабря, астрономы фиксируют крупные вспышки на обратной стороне Солнца",
+                "pubDate": "Thu, 24 Dec 2026 16:56:35 +0300"
+            },
+            {
+                "title": "Солнце прервало длительный период спокойствия",
+                "link": "https://www.mk.ru/science/2026/12/24/solnce-prervalo-dlitelnyy-period-spokoystviya.html",
+                "description": "Солнечная вспышка прервала период низкой активности",
+                "pubDate": "Thu, 24 Dec 2026 16:46:44 +0300"
+            },
+            {
+                "title": "Учёные опровергли теорию десятилетней давности о зрачках у кошек",
+                "link": "https://www.mk.ru/science/2026/12/24/uchyonye-oprovergli-teoriyu-desyatiletney-davnosti-o-zrachkakh-u-koshek.html",
+                "description": "Исследование наземных млекопитающих не нашло подтверждения двум господствовавшим десятилетиями теориям о том, почему у кошек щелевидные зрачки",
+                "pubDate": "Thu, 24 Dec 2026 14:09:58 +0300"
+            }
+        ],
+        "updated": "2026-12-25T02:58:46+00:00"
+    },
+    {
+        "source": "https://www.mk.ru/rss/social/index.xml",
+        "title": "Все Общество - Московский Комсомолец",
+        "items": [
+            {
+                "title": "Собака родила сразу 17 щенков",
+                "link": "https://www.mk.ru/social/2026/12/25/sobaka-rodila-srazu-17-shhenkov.html",
+                "description": "Двухлетняя собака по кличке Кики в США впервые стала матерью и принесла сразу 17 щенков",
+                "pubDate": "Fri, 25 Dec 2026 05:49:36 +0300"
+            },
+            {
+                "title": "Россиян предупредили о температурной аномалии в новогоднюю ночь",
+                "link": "https://www.mk.ru/social/2026/12/25/rossiyan-predupredili-o-temperaturnoy-anomalii-v-novogodnyuyu-noch.html",
+                "description": "В большинстве российских регионов новогодняя ночь будет аномально теплой, а на европейской территории страны температура воздуха окажется близкой к нулевой отметке",
+                "pubDate": "Fri, 25 Dec 2026 05:33:18 +0300"
+            },
+            {
+                "title": "Школьный учитель попался на съемках в видео для взрослых и пожалел об этом",
+                "link": "https://www.mk.ru/social/2026/12/25/shkolnyy-uchitel-popalsya-na-semkakh-v-video-dlya-vzroslykh-i-pozhalel-ob-etom.html",
+                "description": "В японской префектуре Сага разгорелся скандал вокруг 40-летнего школьного учителя, который снимался в откровенных роликах для сайта с платной подпиской",
+                "pubDate": "Fri, 25 Dec 2026 05:26:01 +0300"
+            },
+            {
+                "title": "Россиянам рассказали о погоде в регионах России 25 декабря",
+                "link": "https://www.mk.ru/social/2026/12/25/rossiyanam-rasskazali-o-pogode-v-regionakh-rossii-25-dekabrya.html",
+                "description": "В ряде российских регионов 25 декабря ожидаются сильные снегопады и метели. Об этом синоптик Алексей Сафонов сообщил во время разговора с МК.",
+                "pubDate": "Fri, 25 Dec 2026 05:24:43 +0300"
+            },
+            {
+                "title": "Профессор придумал аналог Нобелевской премии и торжественно наградил сам себя ради продвижения по карьере",
+                "link": "https://www.mk.ru/social/2026/12/25/professor-pridumal-analog-nobelevskoy-premii-i-torzhestvenno-nagradil-sam-sebya-radi-prodvizheniya-po-karere.html",
+                "description": "Во Франции предстанет перед судом 56-летний профессор Флоран Монтеклер, который придумал престижную научную награду и торжественно вручил ее самому себе ради карьерного роста",
+                "pubDate": "Fri, 25 Dec 2026 05:10:22 +0300"
+            },
+            {
+                "title": "Снег с ветром: чего ждать от погоды в Сибири 25 декабря",
+                "link": "https://www.mk.ru/social/2026/12/25/sneg-s-vetrom-chego-zhdat-ot-pogody-v-sibiri-25-dekabrya.html",
+                "description": "В Новосибирске и Новосибирской области 25 декабря ожидается облачная погода с прояснениями. Об этом в беседе с МК сообщает синоптик Алексей Сафонов.",
+                "pubDate": "Fri, 25 Dec 2026 04:58:43 +0300"
+            },
+            {
+                "title": "Представители еврейской общины начали эвакуацию из Запорожья после заявления Путина",
+                "link": "https://www.mk.ru/politics/2026/12/25/predstaviteli-evreyskoy-obshhiny-nachali-evakuaciyu-iz-zaporozhya-posle-zayavleniya-putina.html",
+                "description": "Представители еврейской общины Запорожья начали подготовку к срочному выезду из города на фоне опасений оказаться в блокаде",
+                "pubDate": "Fri, 25 Dec 2026 04:55:17 +0300"
+            },
+            {
+                "title": "Погода в Петербурге 25 декабря: оттепель и небольшие осадки",
+                "link": "https://www.mk.ru/social/2026/12/25/pogoda-v-peterburge-25-dekabrya-ottepel-i-nebolshie-osadki.html",
+                "description": "В Санкт-Петербурге и Ленинградской области в пятницу, 25 декабря 2026 года, ожидается облачная оттепельная погода с небольшими осадками и гололедицей на дорогах региона. Об этом «Московскому комсомольцу» заявил синоптик Алексей Сафонов.",
+                "pubDate": "Fri, 25 Dec 2026 04:54:21 +0300"
+            },
+            {
+                "title": "Сестры-близнецы раскрыли, как делят одного мужчину на двоих",
+                "link": "https://www.mk.ru/social/2026/12/25/sestry-bliznecy-raskryli-kak-delyat-odnogo-muzhchinu-na-dvoikh.html",
+                "description": "23-летние американки Айви и Мэдди Мора уже около двух с половиной лет делят одного возлюбленного — 27-летнего Фетти Роулингса",
+                "pubDate": "Fri, 25 Dec 2026 04:40:23 +0300"
+            },
+            {
+                "title": "Погода в Москве 25 декабря: мокрый снег и гололед",
+                "link": "https://www.mk.ru/social/2026/12/25/pogoda-v-moskve-25-dekabrya-mokryy-sneg-i-gololed.html",
+                "description": "Синоптик Алексей Сафонов рассказал о погоде в Москве и Московской области 25 декабря. Об этом он сообщил в беседе с МК,",
+                "pubDate": "Fri, 25 Dec 2026 04:29:22 +0300"
+            }
+        ],
+        "updated": "2026-12-25T02:58:47+00:00"
+    },
+    {
+        "source": "https://www.mk.ru/rss/sport/index.xml",
+        "title": "Все Спорт - Московский Комсомолец",
+        "items": [
+            {
+                "title": "«Локомотив» уступил команде Игоря Никитина",
+                "link": "https://yar.mk.ru/sport/2026/12/25/lokomotiv-ustupil-komande-igorya-nikitina.html",
+                "description": "Команда ярославского хоккейного клуба «Локомотив» не смогла победить команду бывшего тренера, ЦСКА Игоря Никитина. «Локомотив» уступил в принципиальном поединке. Хоть и по буллитам.",
+                "pubDate": "Fri, 25 Dec 2026 03:07:06 +0300"
+            },
+            {
+                "title": "Идеальный подарок на великий юбилей: ЦСКА дожал «Локомотив» в Ярославле",
+                "link": "https://www.mk.ru/sport/2026/12/25/idealnyy-podarok-na-velikiy-yubiley-cska-dozhal-lokomotiv-v-yaroslavle.html",
+                "description": "Центральный матч игрового дня регулярного чемпионата Континентальной хоккейной лиги в Ярославле между действующим обладателем Кубка Гагарина «Локомотивом» и лидером Западной конференции ЦСКА завершился волевой победой столичных армейцев по буллитам со счетом 3:2. Поединок двадцать четвертого декабря стал особенным для наставника москвичей Игоря Никитина, проведшего свой восьмисотый матч.",
+                "pubDate": "Fri, 25 Dec 2026 02:02:10 +0300"
+            },
+            {
+                "title": "Минеральные Воды приняли краевой турнир по кудо",
+                "link": "https://kavkaz.mk.ru/sport/2026/12/25/mineralnye-vody-prinyali-kraevoy-turnir-po-kudo.html",
+                "description": "В Минеральных Водах состоялся краевой турнир по кудо, собравший спортсменов из разных уголков Ставропольского края и Республики Дагестан",
+                "pubDate": "Fri, 25 Dec 2026 01:32:07 +0300"
+            },
+            {
+                "title": "Император одолел Кобру: Володин забрал бильярдную Лигу чемпионов",
+                "link": "https://www.mk.ru/sport/2026/12/25/imperator-odolel-kobru-volodin-zabral-bilyardnuyu-ligu-chempionov.html",
+                "description": "Финальный матч Суперфинала международного турнира «Лига чемпионов» по русскому бильярду в дисциплине «свободная пирамида» между Иосифом Абрамовым, носящим прозвище Кобра, и петербургским Императором Никитой Володиным стал кульминацией всего сезона. Поединок поздно вечером двадцать четвертого декабря дошел до буллитов, где крепче нервы оказались у Володина, завоевавшего главный трофей.",
+                "pubDate": "Fri, 25 Dec 2026 01:19:03 +0300"
+            },
+            {
+                "title": "Сборная Бурятии заняла первое место в командном зачёте турнира по пауэрлифтингу",
+                "link": "https://ulan.mk.ru/sport/2026/12/25/sbornaya-buryatii-zanyala-pervoe-mesto-v-komandnom-zachyote-turnira-po-pauerliftingu.html",
+                "description": "Спортсмены из Бурятии завоевали ряд наград на соревнованиях по пауэрлифтингу «Содружество Наций», которые прошли с 22 по 24 декабря в Екатеринбурге",
+                "pubDate": "Fri, 25 Dec 2026 05:50:07 +0800"
+            },
+            {
+                "title": "«ЭкоНива-Бобров» уверенно переиграла «Белгород» в домашнем матче РХЛ",
+                "link": "https://vrn.mk.ru/sport/2026/12/24/ekoniva-bobrov-uverenno-pereigrala-belgorod-v-domashnem-matche-rkhl.html",
+                "description": "В Боброве прошла встреча регулярного чемпионата РХЛ",
+                "pubDate": "Thu, 24 Dec 2026 22:37:10 +0300"
+            },
+            {
+                "title": "Австралийский спортсмен дисквалифицирован на четыре года за допинг",
+                "link": "https://www.mk.ru/sport/2026/12/24/avstraliyskiy-sportsmen-diskvalificirovan-na-chetyre-goda-za-doping.html",
+                "description": "Международное агентство по обеспечению честности в теннисе (ITIA) отстранило австралийского спортсмена Дейна Келли от соревнований на четыре года",
+                "pubDate": "Thu, 24 Dec 2026 21:29:38 +0300"
+            },
+            {
+                "title": "«Сахалинские Акулы» сыграют с «Амурскими Тиграми» в последних матчах 2026 года",
+                "link": "https://www.mk-sakhalin.ru/sport/2026/12/25/sakhalinskie-akuly-sygrayut-s-amurskimi-tigrami-v-poslednikh-matchakh-2026-goda.html",
+                "description": "«Сахалинские Акулы» завершат 2026 год домашними матчами в Южно‑Сахалинске",
+                "pubDate": "Fri, 25 Dec 2026 05:22:56 +1100"
+            },
+            {
+                "title": "Олимпийский чемпион Кожевников призвал Разина не винить штаб Ларионова",
+                "link": "https://spb.mk.ru/sport/2026/12/24/olimpiyskiy-chempion-kozhevnikov-prizval-razina-ne-vinit-shtab-larionova.html",
+                "description": "Двукратный олимпийский чемпион Александр Кожевников высказался о работе главного тренера петербургского СКА Андрея Разина. После 37 матчей клуб набрал 37 очков и занимает восьмое место в Западной конференции, сообщает «Чемпионат».",
+                "pubDate": "Thu, 24 Dec 2026 20:35:58 +0300"
+            },
+            {
+                "title": "Волейболистки Пятигорского госуниверситета вошли в четвёрку сильнейших студенческих команд России",
+                "link": "https://kavkaz.mk.ru/sport/2026/12/24/voleybolistki-pyatigorskogo-gosuniversiteta-voshli-v-chetvyorku-silneyshikh-studencheskikh-komand-rossii.html",
+                "description": "Женская волейбольная сборная Пятигорского государственного университета (ПГУ) заняла четвёртое место в финале всероссийских соревнований «Кубок Студенческой волейбольной ассоциации» (Кубок СВА), который прошёл в Анапе",
+                "pubDate": "Thu, 24 Dec 2026 20:05:42 +0300"
+            }
+        ],
+        "updated": "2026-12-25T02:58:49+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/football/se/",
         "title": "Спорт-Экспресс. Футбол",
         "items": [
             {
+                "title": "The Athletic: «Эвертон» получил отказ от «Спортинга» по Суаресу",
+                "link": "https://www.sport-express.ru/football/transfers/news/the-athletic-everton-poluchil-otkaz-ot-sportinga-po-suaresu-2489694/",
+                "description": "«Эвертон» получил отказ от «Спортинга» по трансферу нападающего Луиса Суареса, сообщает The Athletic.",
+                "pubDate": "Fri, 25 Dec 2026 05:54:00 +0300"
+            },
+            {
+                "title": "TEAMtalk: «Манчестер Юнайтед» близок к подписанию 18-летнего Пейджа из «Лестера»",
+                "link": "https://www.sport-express.ru/football/transfers/news/teamtalk-manchester-yunayted-blizok-k-podpisaniyu-18-letnego-peydzha-iz-lestera-2489689/",
+                "description": "«Манчестер Юнайтед» готов завершить сделку по полузащитнику «Лестера» Луису Пейджу, сообщает TEAMtalk.",
+                "pubDate": "Fri, 25 Dec 2026 04:50:00 +0300"
+            },
+            {
+                "title": "Болельщики «Гремио» пристыдили новичка Родригеса за семейную фотографию в красной одежде",
+                "link": "https://www.sport-express.ru/football/braziliya/news/bolelschiki-gremio-pristydili-novichka-rodrigesa-za-semeynuyu-fotografiyu-v-krasnoy-odezhde-2489686/",
+                "description": "Нападающий Бруно Родригес, недавно пополнивший состав «Гремио», столкнулся с критикой новогодней семейной фотосессии со стороны фанатов, сообщает OneFootball.",
+                "pubDate": "Fri, 25 Dec 2026 04:17:00 +0300"
+            },
+            {
+                "title": "Романо: Харви Эллиотт готов прервать свою аренду в «Валенсии»",
+                "link": "https://www.sport-express.ru/football/transfers/news/romano-harvi-elliott-gotov-prervat-svoyu-arendu-v-valensii-2489685/",
+                "description": "Полузащитник Харви Эллиотт, играющий в «Валенсии» на правах аренды из «Ливерпуля», готов сменить команду в январское трансферное окно, сообщил инсайдер Фабрицио Романо.",
+                "pubDate": "Fri, 25 Dec 2026 03:51:00 +0300"
+            },
+            {
+                "title": "Моргана Роджерса и Джуда Беллингема признали почетными гражданами округа Дадли",
+                "link": "https://www.sport-express.ru/football/england/news/morgana-rodzhersa-i-dzhuda-bellingema-priznali-pochetnymi-grazhdanami-okruga-dadli-2489684/",
+                "description": "Полузащитник «Челси» Морган Роджерс и хавбек «Реала» Джуд Беллингем были удостоены званий почетных граждан своего родного округа, сообщает PA.",
+                "pubDate": "Fri, 25 Dec 2026 03:39:00 +0300"
+            },
+            {
+                "title": "Де Дзерби: «Уильямс-Барнетт очень молод, но у него есть характер»",
+                "link": "https://www.sport-express.ru/football/england/news/de-dzerbi-uilyams-barnett-ochen-molod-no-u-nego-est-harakter-2489683/",
+                "description": "Главный тренер «Тоттенхэма» Роберто Де Дзерби объяснил, какую роль в команде играет 17-летний полузащитник Лука Уильямс-Барнетт. По словам тренера, молодой футболист обладает универсальностью и может сыграть на нескольких позициях.",
+                "pubDate": "Fri, 25 Dec 2026 03:23:00 +0300"
+            },
+            {
+                "title": "La Gazzetta dello Sport: «Рома» хочет арендовать Гиттенса из «Челси»",
+                "link": "https://www.sport-express.ru/football/transfers/news/la-gazzetta-dello-sport-roma-hochet-arendovat-gittensa-iz-chelsi-2489682/",
+                "description": "«Рома» планирует усилиться в январе, несмотря на ограничения финансового фэйр-плей, сообщает La Gazzetta dello Sport.",
+                "pubDate": "Fri, 25 Dec 2026 02:58:00 +0300"
+            },
+            {
+                "title": "Источник: «Эвертон» намерен подписать Джона Стоунса",
+                "link": "https://www.sport-express.ru/football/transfers/news/istochnik-everton-nameren-podpisat-dzhona-stounsa-2489677/",
+                "description": "«Эвертон» входит в число клубов, проявляющих реальный интерес к подписанию защитника «Интера» Джона Стоунса, сообщил инсайдер Николо Скира.",
+                "pubDate": "Fri, 25 Dec 2026 01:54:00 +0300"
+            },
+            {
+                "title": "Нападающий «Кристал Пэлас» Матета пропустит несколько недель из-за травмы",
+                "link": "https://www.sport-express.ru/football/england/news/napadayuschiy-kristal-pelas-mateta-propustit-neskolko-nedel-iz-za-travmy-2489676/",
+                "description": "Нападающий «Кристал Пэлас» Жан-Филипп Матета выбыл из строя на несколько недель из-за травмы задней поверхности бедра, сообщил главный тренер команды Томас Франк.",
+                "pubDate": "Fri, 25 Dec 2026 01:47:00 +0300"
+            },
+            {
                 "title": "TEAMtalk: «Манчестер Юнайтед» и «Манчестер Сити» хотят подписать Гиббса-Уайта",
                 "link": "https://www.sport-express.ru/football/transfers/news/teamtalk-manchester-yunayted-i-manchester-siti-hotyat-podpisat-gibbsa-uayta-2489672/",
                 "description": "«Манчестер Юнайтед», «Манчестер Сити» и «Тоттенхэм» следят за полузащитником «Ноттингем Форест» Морганом Гиббсом-Уайтом на фоне зашедших в тупик переговоров по продлению контракта, сообщает TEAMtalk.",
                 "pubDate": "Fri, 25 Dec 2026 00:50:00 +0300"
-            },
-            {
-                "title": "Ламменс: «Мы в «МЮ» должны рассматривать матч с «Ноттингем Форест» как самый важный в нашей жизни»",
-                "link": "https://www.sport-express.ru/football/england/news/lammens-my-v-myu-dolzhny-rassmatrivat-match-s-nottingem-forest-kak-samyy-vazhnyy-v-nashey-zhizni-2489671/",
-                "description": "Вратарь «Манчестер Юнайтед» Сенне Ламменс призвал своих партнеров по команде отнестись к домашнему матчу 17-го тура чемпионата Англии с «Ноттингем Форест» как к самому важному в жизни.",
-                "pubDate": "Fri, 25 Dec 2026 00:42:00 +0300"
-            },
-            {
-                "title": "Энтони Барри отказался возглавить «Ипсвич» и останется в сборной Англии",
-                "link": "https://www.sport-express.ru/football/england/news/entoni-barri-otkazalsya-vozglavit-ipsvich-i-ostanetsya-v-sbornoy-anglii-2489670/",
-                "description": "«Ипсвич» не смог договориться с помощником главного тренера сборной Англии Энтони Барри о назначении на пост главного тренера. 40-летний специалист, считавшийся главным фаворитом на замену уволенному Гари О'Нилу, принял решение остаться в национальной команде, сообщает PA.",
-                "pubDate": "Fri, 25 Dec 2026 00:33:00 +0300"
-            },
-            {
-                "title": "Источник: «Динамо» обошло «Арсенал», «Барселону», «Интер» и «Милан» в борьбе за Костова",
-                "link": "https://www.sport-express.ru/football/rfpl/news/istochnik-dinamo-oboshlo-arsenal-barselonu-inter-i-milan-v-borbe-za-kostova-2489656/",
-                "description": "Московское «Динамо» опередило «Барселону», «Арсенал», «Милан» и «Интер» в борьбе за полузащитника «Црвены Звезды» Василие Костова, сообщает журналист Экрем Конур.",
-                "pubDate": "Thu, 24 Dec 2026 23:58:00 +0300"
-            },
-            {
-                "title": "«Спартак» и ЦСКА сыграют 4 января, финал — 10-го. Расписание WINLINE Зимнего кубка РПЛ",
-                "link": "https://www.sport-express.ru/football/friendly/news/spartak-i-cska-sygrayut-4-yanvarya-final-10-go-raspisanie-winline-zimnego-kubka-rpl-2488939/",
-                "description": "Стало известно расписание игр предстоящего WINLINE Зимнего кубка РПЛ, в котором примут участие «Зенит», «Краснодар», московские «Локомотив», «Динамо», «Спартак» и ЦСКА.",
-                "pubDate": "Thu, 24 Dec 2026 23:50:00 +0300"
-            },
-            {
-                "title": "Источник: «Бешикташ» интересуется защитником «Зенита» Нино",
-                "link": "https://www.sport-express.ru/football/rfpl/news/istochnik-beshiktash-interesuetsya-zaschitnikom-zenita-nino-2489646/",
-                "description": "«Бешикташ» рассматривает защитника «Зенита» Нино в качестве одного из кандидатов на усиление центра обороны, сообщает Takvim.",
-                "pubDate": "Thu, 24 Dec 2026 23:40:00 +0300"
-            },
-            {
-                "title": "В «Торино» опровергли слухи о возможном переходе Влашича в «Зенит»",
-                "link": "https://www.sport-express.ru/football/rfpl/news/v-torino-oprovergli-sluhi-o-vozmozhnom-perehode-vlashicha-v-zenit-2489642/",
-                "description": "Спортивный директор «Торино» Джанлука Петраки отреагировал на информацию о контактах с «Зенитом» по поводу возможного трансфера полузащитника Николы Влашича.",
-                "pubDate": "Thu, 24 Dec 2026 23:11:00 +0300"
-            },
-            {
-                "title": "Рафинья о рекорде Месси в Ла лиге: «Забить 50 голов за сезон — нечто экстраординарное»",
-                "link": "https://www.sport-express.ru/football/spain/news/rafinya-o-rekorde-messi-v-la-lige-zabit-50-golov-za-sezon-nechto-ekstraordinarnoe-2489637/",
-                "description": "Капитан «Барселоны» Рафинья оценил вероятность повторения рекорда Лионеля Месси по голам за сезон в Ла лиге.",
-                "pubDate": "Thu, 24 Dec 2026 22:40:00 +0300"
-            },
-            {
-                "title": "Добровинский о лидерстве «Динамо»: «Удивительный результат, Шварц все перевернул»",
-                "link": "https://www.sport-express.ru/football/rfpl/news/dobrovinskiy-o-liderstve-dinamo-udivitelnyy-rezultat-shvarc-vse-perevernul-2489635/",
-                "description": "Известный адвокат и болельщик «Динамо» Александр Добровинский в разговоре с «СЭ» поделился мнением о результатах бело-голубых в сезоне-2026/27.",
-                "pubDate": "Thu, 24 Dec 2026 22:10:00 +0300"
-            },
-            {
-                "title": "«Реал» может досрочно прекратить аренду Мастантуоно в «Фиорентине»",
-                "link": "https://www.sport-express.ru/football/transfers/news/real-mozhet-dosrochno-prekratit-arendu-mastantuono-v-fiorentine-2489628/",
-                "description": "«Реал» ведет переговоры с «Фиорентиной» о досрочном прекращении аренды нападающего Франко Мастантуоно, сообщает Sport.es.",
-                "pubDate": "Thu, 24 Dec 2026 21:33:00 +0300"
             }
         ],
-        "updated": "2026-12-24T22:48:19+00:00"
+        "updated": "2026-12-25T02:58:50+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/formula1/se/",
@@ -1277,12 +1947,18 @@
                 "pubDate": "Wed, 23 Dec 2026 13:14:00 +0300"
             }
         ],
-        "updated": "2026-12-24T22:48:19+00:00"
+        "updated": "2026-12-25T02:58:51+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/hockey/se/",
         "title": "Спорт-Экспресс. Хоккей",
         "items": [
+            {
+                "title": "Грицюк — об Овечкине: «Его все знают, все уважают»",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/arseniy-gricyuk-ob-aleksandre-ovechkine-ego-vse-znayut-vse-uvazhayut-2489692/",
+                "description": "Российский нападающий «Нью-Джерси» Арсений Грицюк поделился мнением о соотечественнике, форварде «Вашингтона» Александре Овечкине.",
+                "pubDate": "Fri, 25 Dec 2026 05:18:00 +0300"
+            },
             {
                 "title": "Форвард «Шанхай Дрэгонс» Александров: «Если бы мы как команда сыграли лучше, Митч Лав бы остался»",
                 "link": "https://www.sport-express.ru/hockey/khl/news/forvard-shanhay-dregons-nikita-aleksandrov-esli-by-my-kak-komanda-sygrali-luchshe-mitch-lav-by-ostalsya-2489673/",
@@ -1336,82 +2012,76 @@
                 "link": "https://www.sport-express.ru/hockey/world-u20/news/kamenskiy-ne-planiruet-smotret-mchm-2027-za-kem-tam-nablyudat-to-luchshe-zanimatsya-razvitiem-svoih-lig-2489629/",
                 "description": "Вице-президент КХЛ Валерий Каменский в разговоре с «СЭ» ответил на вопрос, планирует ли смотреть ближайший молодежный чемпионат мира по хоккею.",
                 "pubDate": "Thu, 24 Dec 2026 21:45:00 +0300"
-            },
-            {
-                "title": "Каменский: «Кузнецов все еще может играть в НХЛ и КХЛ — у него достаточно таланта и мастерства»",
-                "link": "https://www.sport-express.ru/hockey/khl/news/kamenskiy-kuznecov-vse-esche-mozhet-igrat-v-nhl-i-khl-u-nego-dostatochno-talanta-i-masterstva-2489627/",
-                "description": "Вице-президент КХЛ Валерий Каменский в разговоре с «СЭ» поделился мнением о будущем 34-летнего российского хоккеиста Евгения Кузнецова.",
-                "pubDate": "Thu, 24 Dec 2026 21:30:00 +0300"
             }
         ],
-        "updated": "2026-12-24T22:48:20+00:00"
+        "updated": "2026-12-25T02:58:52+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/se/",
         "title": "Спорт-Экспресс. Все новости",
         "items": [
             {
-                "title": "Дивинченцо вернется на паркет в матче НБА «Миннесота» — «Оклахома» после разрыва ахилла",
-                "link": "https://www.sport-express.ru/basketball/nba/news/divinchenco-vernetsya-na-parket-v-matche-nba-minnesota-oklahoma-posle-razryva-ahilla-2489674/",
-                "description": "Защитник «Миннесоты» Донте Дивинченцо впервые сыграет в сезоне-2025/26 в домашнем матче регулярного чемпионата НБА против «Оклахомы» 26 декабря, сообщает ESPN.",
-                "pubDate": "Fri, 25 Dec 2026 01:19:00 +0300"
+                "title": "The Athletic: «Эвертон» получил отказ от «Спортинга» по Суаресу",
+                "link": "https://www.sport-express.ru/football/transfers/news/the-athletic-everton-poluchil-otkaz-ot-sportinga-po-suaresu-2489694/",
+                "description": "«Эвертон» получил отказ от «Спортинга» по трансферу нападающего Луиса Суареса, сообщает The Athletic.",
+                "pubDate": "Fri, 25 Dec 2026 05:54:00 +0300"
             },
             {
-                "title": "Форвард «Шанхай Дрэгонс» Александров: «Если бы мы как команда сыграли лучше, Митч Лав бы остался»",
-                "link": "https://www.sport-express.ru/hockey/khl/news/forvard-shanhay-dregons-nikita-aleksandrov-esli-by-my-kak-komanda-sygrali-luchshe-mitch-lav-by-ostalsya-2489673/",
-                "description": "Нападающий «Шанхай Дрэгонс» Никита Александров в эксклюзивном интервью «СЭ» подвел итоги домашней серии и прокомментировал отставку Митча Лава.",
-                "pubDate": "Fri, 25 Dec 2026 01:04:00 +0300"
+                "title": "Суд разрешил Мейвезеру провести бой в Таиланде, чтобы расплатиться с долгами",
+                "link": "https://www.sport-express.ru/martial/boxing/professional/news/sud-razreshil-meyvezeru-provesti-boy-v-tailande-chtoby-rasplatitsya-s-dolgami-2489693/",
+                "description": "Суд по банкротству в Неваде вынес решение в пользу американского боксера Флойда Мейвезера-младшего, разрешив ему провести выставочный бой против австралийца Мэтти Флойда 2 января в Таиланде, сообщает SB Nation.",
+                "pubDate": "Fri, 25 Dec 2026 05:31:00 +0300"
             },
             {
-                "title": "TEAMtalk: «Манчестер Юнайтед» и «Манчестер Сити» хотят подписать Гиббса-Уайта",
-                "link": "https://www.sport-express.ru/football/transfers/news/teamtalk-manchester-yunayted-i-manchester-siti-hotyat-podpisat-gibbsa-uayta-2489672/",
-                "description": "«Манчестер Юнайтед», «Манчестер Сити» и «Тоттенхэм» следят за полузащитником «Ноттингем Форест» Морганом Гиббсом-Уайтом на фоне зашедших в тупик переговоров по продлению контракта, сообщает TEAMtalk.",
-                "pubDate": "Fri, 25 Dec 2026 00:50:00 +0300"
+                "title": "Грицюк — об Овечкине: «Его все знают, все уважают»",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/arseniy-gricyuk-ob-aleksandre-ovechkine-ego-vse-znayut-vse-uvazhayut-2489692/",
+                "description": "Российский нападающий «Нью-Джерси» Арсений Грицюк поделился мнением о соотечественнике, форварде «Вашингтона» Александре Овечкине.",
+                "pubDate": "Fri, 25 Dec 2026 05:18:00 +0300"
             },
             {
-                "title": "Ламменс: «Мы в «МЮ» должны рассматривать матч с «Ноттингем Форест» как самый важный в нашей жизни»",
-                "link": "https://www.sport-express.ru/football/england/news/lammens-my-v-myu-dolzhny-rassmatrivat-match-s-nottingem-forest-kak-samyy-vazhnyy-v-nashey-zhizni-2489671/",
-                "description": "Вратарь «Манчестер Юнайтед» Сенне Ламменс призвал своих партнеров по команде отнестись к домашнему матчу 17-го тура чемпионата Англии с «Ноттингем Форест» как к самому важному в жизни.",
-                "pubDate": "Fri, 25 Dec 2026 00:42:00 +0300"
+                "title": "TEAMtalk: «Манчестер Юнайтед» близок к подписанию 18-летнего Пейджа из «Лестера»",
+                "link": "https://www.sport-express.ru/football/transfers/news/teamtalk-manchester-yunayted-blizok-k-podpisaniyu-18-letnego-peydzha-iz-lestera-2489689/",
+                "description": "«Манчестер Юнайтед» готов завершить сделку по полузащитнику «Лестера» Луису Пейджу, сообщает TEAMtalk.",
+                "pubDate": "Fri, 25 Dec 2026 04:50:00 +0300"
             },
             {
-                "title": "Энтони Барри отказался возглавить «Ипсвич» и останется в сборной Англии",
-                "link": "https://www.sport-express.ru/football/england/news/entoni-barri-otkazalsya-vozglavit-ipsvich-i-ostanetsya-v-sbornoy-anglii-2489670/",
-                "description": "«Ипсвич» не смог договориться с помощником главного тренера сборной Англии Энтони Барри о назначении на пост главного тренера. 40-летний специалист, считавшийся главным фаворитом на замену уволенному Гари О'Нилу, принял решение остаться в национальной команде, сообщает PA.",
-                "pubDate": "Fri, 25 Dec 2026 00:33:00 +0300"
+                "title": "Пола увезли в больницу после боксерского поединка с Думбе",
+                "link": "https://www.sport-express.ru/martial/boxing/professional/news/dzheyka-pola-uvezli-v-bolnicu-posle-bokserskogo-poedinka-s-sedrikom-dumbe-2489687/",
+                "description": "Американского блогера и боксера Джейка Пола госпитализировали после поединка с французом Седриком Думбе в Дубае (ОАЭ).",
+                "pubDate": "Fri, 25 Dec 2026 04:37:00 +0300"
             },
             {
-                "title": "Стефен Карри играл с повреждением локтя в матче «Клипперс» — «Голден Стэйт»",
-                "link": "https://www.sport-express.ru/basketball/nba/news/stefen-karri-igral-s-povrezhdeniem-loktya-v-matche-klippers-golden-steyt-2489668/",
-                "description": "Защитник «Голден Стэйт» Стефен Карри вышел на паркет в гостевом матче регулярного чемпионата НБА с «Клипперс» (109:114) с воспалением правого локтя, сообщил главный тренер команды Стив Керр.",
-                "pubDate": "Fri, 25 Dec 2026 00:19:00 +0300"
+                "title": "Болельщики «Гремио» пристыдили новичка Родригеса за семейную фотографию в красной одежде",
+                "link": "https://www.sport-express.ru/football/braziliya/news/bolelschiki-gremio-pristydili-novichka-rodrigesa-za-semeynuyu-fotografiyu-v-krasnoy-odezhde-2489686/",
+                "description": "Нападающий Бруно Родригес, недавно пополнивший состав «Гремио», столкнулся с критикой новогодней семейной фотосессии со стороны фанатов, сообщает OneFootball.",
+                "pubDate": "Fri, 25 Dec 2026 04:17:00 +0300"
             },
             {
-                "title": "Корнев объяснил, за счет чего стал быстрее плавать: «Стираю лимиты»",
-                "link": "https://www.sport-express.ru/swimming/news/kornev-obyasnil-za-schet-chego-stal-bystree-plavat-stirayu-limity-2489647/",
-                "description": "Пловец Егор Корнев, признанный спортсменом года по версии «Спорт-Экспресса», в интервью нашему изданию рассказал о психологической составляющей своих успехов.",
-                "pubDate": "Fri, 25 Dec 2026 00:00:03 +0300"
+                "title": "Романо: Харви Эллиотт готов прервать свою аренду в «Валенсии»",
+                "link": "https://www.sport-express.ru/football/transfers/news/romano-harvi-elliott-gotov-prervat-svoyu-arendu-v-valensii-2489685/",
+                "description": "Полузащитник Харви Эллиотт, играющий в «Валенсии» на правах аренды из «Ливерпуля», готов сменить команду в январское трансферное окно, сообщил инсайдер Фабрицио Романо.",
+                "pubDate": "Fri, 25 Dec 2026 03:51:00 +0300"
             },
             {
-                "title": "Источник: «Динамо» обошло «Арсенал», «Барселону», «Интер» и «Милан» в борьбе за Костова",
-                "link": "https://www.sport-express.ru/football/rfpl/news/istochnik-dinamo-oboshlo-arsenal-barselonu-inter-i-milan-v-borbe-za-kostova-2489656/",
-                "description": "Московское «Динамо» опередило «Барселону», «Арсенал», «Милан» и «Интер» в борьбе за полузащитника «Црвены Звезды» Василие Костова, сообщает журналист Экрем Конур.",
-                "pubDate": "Thu, 24 Dec 2026 23:58:00 +0300"
+                "title": "Моргана Роджерса и Джуда Беллингема признали почетными гражданами округа Дадли",
+                "link": "https://www.sport-express.ru/football/england/news/morgana-rodzhersa-i-dzhuda-bellingema-priznali-pochetnymi-grazhdanami-okruga-dadli-2489684/",
+                "description": "Полузащитник «Челси» Морган Роджерс и хавбек «Реала» Джуд Беллингем были удостоены званий почетных граждан своего родного округа, сообщает PA.",
+                "pubDate": "Fri, 25 Dec 2026 03:39:00 +0300"
             },
             {
-                "title": "OLIMPBET вручил суперприз на 14 000 000 рублей победителю акции «Клуб 1946»",
-                "link": "https://www.sport-express.ru/hockey/news/olimpbet-vruchil-superpriz-na-14-000-000-rubley-pobeditelyu-akcii-klub-1946-2489546/",
-                "description": "22 декабря, в день 80-летия отечественного хоккея, на московской арене «Мегаспорт» состоялось награждение победителя масштабного хоккейного проекта OLIMPBET — «Клуб 1946».",
-                "pubDate": "Thu, 24 Dec 2026 23:55:00 +0300"
+                "title": "Де Дзерби: «Уильямс-Барнетт очень молод, но у него есть характер»",
+                "link": "https://www.sport-express.ru/football/england/news/de-dzerbi-uilyams-barnett-ochen-molod-no-u-nego-est-harakter-2489683/",
+                "description": "Главный тренер «Тоттенхэма» Роберто Де Дзерби объяснил, какую роль в команде играет 17-летний полузащитник Лука Уильямс-Барнетт. По словам тренера, молодой футболист обладает универсальностью и может сыграть на нескольких позициях.",
+                "pubDate": "Fri, 25 Dec 2026 03:23:00 +0300"
             },
             {
-                "title": "«Спартак» и ЦСКА сыграют 4 января, финал — 10-го. Расписание WINLINE Зимнего кубка РПЛ",
-                "link": "https://www.sport-express.ru/football/friendly/news/spartak-i-cska-sygrayut-4-yanvarya-final-10-go-raspisanie-winline-zimnego-kubka-rpl-2488939/",
-                "description": "Стало известно расписание игр предстоящего WINLINE Зимнего кубка РПЛ, в котором примут участие «Зенит», «Краснодар», московские «Локомотив», «Динамо», «Спартак» и ЦСКА.",
-                "pubDate": "Thu, 24 Dec 2026 23:50:00 +0300"
+                "title": "La Gazzetta dello Sport: «Рома» хочет арендовать Гиттенса из «Челси»",
+                "link": "https://www.sport-express.ru/football/transfers/news/la-gazzetta-dello-sport-roma-hochet-arendovat-gittensa-iz-chelsi-2489682/",
+                "description": "«Рома» планирует усилиться в январе, несмотря на ограничения финансового фэйр-плей, сообщает La Gazzetta dello Sport.",
+                "pubDate": "Fri, 25 Dec 2026 02:58:00 +0300"
             }
         ],
-        "updated": "2026-12-24T22:48:20+00:00"
+        "updated": "2026-12-25T02:58:54+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/press/yandex-zen_zozh/",
@@ -1478,6 +2148,6 @@
                 "pubDate": "Wed, 23 Dec 2026 10:30:00 +0300"
             }
         ],
-        "updated": "2026-12-24T22:48:21+00:00"
+        "updated": "2026-12-25T02:58:55+00:00"
     }
 ]
