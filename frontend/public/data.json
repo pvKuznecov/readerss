@@ -64,7 +64,7 @@
                 "pubDate": "Thu, 18 Dec 2025 07:51:33 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:36+00:00"
+        "updated": "2026-12-26T02:52:25+00:00"
     },
     {
         "source": "https://cubiq.ru/news/feed/",
@@ -131,7 +131,7 @@
                 "pubDate": "Sun, 20 Dec 2026 08:24:23 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:37+00:00"
+        "updated": "2026-12-26T02:52:26+00:00"
     },
     {
         "source": "https://cubiq.ru/obzory/feed/",
@@ -198,7 +198,7 @@
                 "pubDate": "Tue, 01 Dec 2026 14:43:32 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:38+00:00"
+        "updated": "2026-12-26T02:52:28+00:00"
     },
     {
         "source": "https://github.blog/feed/",
@@ -265,79 +265,97 @@
                 "pubDate": "Wed, 09 Dec 2026 18:29:37 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:39+00:00"
+        "updated": "2026-12-26T02:52:28+00:00"
     },
     {
         "source": "https://lenta.ru/rss/news",
         "title": "Lenta.ru : Новости",
         "items": [
             {
-                "title": "В Москве задержали грузинского криминального авторитета",
-                "link": "https://lenta.ru/news/2026/12/26/v-moskve-zaderzhali-gruzinskogo-kriminalnogo-avtoriteta/",
+                "title": "Россиянам указали на важные нюансы при покупке автомобиля с пробегом",
+                "link": "https://lenta.ru/news/2026/12/25/rossiyanam-ukazali-na-vazhnye-nyuansy-pri-pokupke-avtomobilya-s-probegom/",
                 "description": "\n    \n  ",
-                "pubDate": "Sat, 26 Dec 2026 01:40:53 +0300"
+                "pubDate": "Sat, 26 Dec 2026 05:45:50 +0300"
             },
             {
-                "title": "В Киеве частично пропало электричество после взрывов",
-                "link": "https://lenta.ru/news/2026/12/26/v-kieve-chastichno-propalo-elektrichestvo-posle-vzryvov/",
+                "title": "В России оценили обстановку в Калининграде на фоне заявлений Европы",
+                "link": "https://lenta.ru/news/2026/12/26/v-rossii-otsenili-obstanovku-v-kaliningrade-na-fone-zayavleniy-evropy/",
                 "description": "\n    \n  ",
-                "pubDate": "Sat, 26 Dec 2026 01:34:51 +0300"
+                "pubDate": "Sat, 26 Dec 2026 05:33:00 +0300"
             },
             {
-                "title": "Акробат упал с трехметровой высоты во время ледового шоу в Москве",
-                "link": "https://lenta.ru/news/2026/12/26/akrobat-upal-s-trehmetrovoy-vysoty-vo-vremya-ledovogo-shou-v-moskve/",
+                "title": "Бывший американский разведчик оценил талант Путина вести переговоры с Западом",
+                "link": "https://lenta.ru/news/2026/12/25/byvshiy-amerikanskiy-razvedchik-otsenil-talant-putina-vesti-peregovory-s-zapadom/",
                 "description": "\n    \n  ",
-                "pubDate": "Sat, 26 Dec 2026 01:26:45 +0300"
+                "pubDate": "Sat, 26 Dec 2026 05:10:10 +0300"
             },
             {
-                "title": "Названы сроки запуска российского аналога Starlink «по всему миру»",
-                "link": "https://lenta.ru/news/2026/12/26/nazvany-sroki-zapuska-rossiyskogo-analoga-starlink-po-vsemu-miru/",
+                "title": "Названы признаки необходимости заменить смеситель",
+                "link": "https://lenta.ru/news/2026/12/26/nazvany-priznaki-neobhodimosti-zamenit-smesitel/",
                 "description": "\n    \n  ",
-                "pubDate": "Sat, 26 Dec 2026 00:48:02 +0300"
+                "pubDate": "Sat, 26 Dec 2026 05:00:25 +0300"
             },
             {
-                "title": "Стала известна возможная причина массового ДТП под Воронежем",
-                "link": "https://lenta.ru/news/2026/12/26/stala-izvestna-vozmozhnaya-prichina-massovogo-dtp-pod-voronezhem/",
+                "title": "Раскрыта цель замены Зеленского на Залужного",
+                "link": "https://lenta.ru/news/2026/12/26/raskryta-tsel-zameny-zelenskogo-na-zaluzhnogo/",
                 "description": "\n    \n  ",
-                "pubDate": "Sat, 26 Dec 2026 00:44:00 +0300"
+                "pubDate": "Sat, 26 Dec 2026 04:45:00 +0300"
             },
             {
-                "title": "В африканской стране более 30 человек умерли от неизвестной болезни",
-                "link": "https://lenta.ru/news/2026/12/26/v-afrikanskoy-strane-bolee-30-chelovek-umerli-ot-neizvestnoy-bolezni/",
+                "title": "Украинцам предсказали банкротство из-за планов властей",
+                "link": "https://lenta.ru/news/2026/12/25/ukraintsam-predskazali-bankrotstvo-iz-za-planov-vlastey/",
                 "description": "\n    \n  ",
-                "pubDate": "Sat, 26 Dec 2026 00:40:26 +0300"
+                "pubDate": "Sat, 26 Dec 2026 04:30:00 +0300"
             },
             {
-                "title": "Стало известно о панике Евросоюза из-за плана Трампа по Украине",
-                "link": "https://lenta.ru/news/2026/12/26/stalo-izvestno-o-panike-evrosoyuza-iz-za-plana-trampa-po-ukraine/",
+                "title": "Академик оценил необходимость мыть мандарины перед едой",
+                "link": "https://lenta.ru/news/2026/12/26/akademik-otsenil-neobhodimost-myt-mandariny-pered-edoy/",
                 "description": "\n    \n  ",
-                "pubDate": "Sat, 26 Dec 2026 00:30:00 +0300"
+                "pubDate": "Sat, 26 Dec 2026 04:28:00 +0300"
             },
             {
-                "title": "Француженка потребовала компенсацию в десятки миллионов евро за царские облигации",
-                "link": "https://lenta.ru/news/2026/12/26/frantsuzhenka-potrebovala-kompensatsiyu-v-desyatki-millionov-evro-za-tsarskie-obligatsii/",
+                "title": "Удар по Курской области и более 3 тысяч нарушений. В зоне проведения СВО завершилось перемирие по случаю католического Рождества",
+                "link": "https://lenta.ru/news/2026/12/26/long-udar-po-kurskoy-oblasti-i-bolee-3-tysyach-narusheniy-v-zone-provedeniya-svo-zavershilos-peremirie-po-sluchayu-katolicheskogo-rozhdestva/",
                 "description": "\n    \n  ",
-                "pubDate": "Sat, 26 Dec 2026 00:29:00 +0300"
+                "pubDate": "Sat, 26 Dec 2026 04:15:43 +0300"
             },
             {
-                "title": "Режим прекращения огня между Россией и Украиной завершился",
-                "link": "https://lenta.ru/news/2026/12/26/rezhim-prekrascheniya-ognya-mezhdu-rossiey-i-ukrainoy-zavershilsya/",
+                "title": "Раскрыты намерения Каллас в отношении России",
+                "link": "https://lenta.ru/news/2026/12/26/raskryty-namereniya-kallas-v-otnoshenii-rossii/",
                 "description": "\n    \n  ",
-                "pubDate": "Sat, 26 Dec 2026 00:21:40 +0300"
+                "pubDate": "Sat, 26 Dec 2026 03:55:00 +0300"
             },
             {
-                "title": "Молдавия осознала, что Россия может ответить на присоединение к санкциям ЕС. Что собирается делать Кишинев?",
-                "link": "https://lenta.ru/news/2026/12/26/long-moldaviya-osoznala-chto-rossiya-mozhet-otvetit-na-prisoedinenie-k-sanktsiyam-es-chto-sobiraetsya-delat-kishinev/",
+                "title": "Стало известно о новом способе мобилизации украинцев под видом выезда из страны",
+                "link": "https://lenta.ru/news/2026/12/26/stalo-izvestno-o-novom-sposobe-mobilizatsii-ukraintsev-pod-vidom-vyezda-iz-strany/",
                 "description": "\n    \n  ",
-                "pubDate": "Sat, 26 Dec 2026 00:16:16 +0300"
+                "pubDate": "Sat, 26 Dec 2026 03:35:49 +0300"
             }
         ],
-        "updated": "2026-12-25T22:42:40+00:00"
+        "updated": "2026-12-26T02:52:29+00:00"
     },
     {
         "source": "https://lenta.ru/rss/news/russia",
         "title": "Lenta.ru : Новости : Россия",
         "items": [
+            {
+                "title": "В России оценили обстановку в Калининграде на фоне заявлений Европы",
+                "link": "https://lenta.ru/news/2026/12/26/v-rossii-otsenili-obstanovku-v-kaliningrade-na-fone-zayavleniy-evropy/",
+                "description": "\n    \n  ",
+                "pubDate": "Sat, 26 Dec 2026 05:33:00 +0300"
+            },
+            {
+                "title": "Названы признаки необходимости заменить смеситель",
+                "link": "https://lenta.ru/news/2026/12/26/nazvany-priznaki-neobhodimosti-zamenit-smesitel/",
+                "description": "\n    \n  ",
+                "pubDate": "Sat, 26 Dec 2026 05:00:25 +0300"
+            },
+            {
+                "title": "Синоптики пообещали россиянам янтарное лето",
+                "link": "https://lenta.ru/news/2026/12/26/sinoptiki-poobeschali-rossiyanam-yantarnoe-leto/",
+                "description": "\n    \n  ",
+                "pubDate": "Sat, 26 Dec 2026 01:51:00 +0300"
+            },
             {
                 "title": "Акробат упал с трехметровой высоты во время ледового шоу в Москве",
                 "link": "https://lenta.ru/news/2026/12/26/akrobat-upal-s-trehmetrovoy-vysoty-vo-vremya-ledovogo-shou-v-moskve/",
@@ -379,27 +397,9 @@
                 "link": "https://lenta.ru/news/2026/12/25/v-rossii-reshili-izmenit-pravila-oformleniya-bolnichnogo/",
                 "description": "\n    \n  ",
                 "pubDate": "Fri, 25 Dec 2026 20:27:52 +0300"
-            },
-            {
-                "title": "Жители замерзающей Дудинки рассказали о выживании в своих домах",
-                "link": "https://lenta.ru/news/2026/12/25/zhiteli-dudinki-rasskazali-ob-obstanovke-posle-masshtabnoy-kommunalnoy-avarii/",
-                "description": "\n    \n  ",
-                "pubDate": "Fri, 25 Dec 2026 20:02:00 +0300"
-            },
-            {
-                "title": "Друг Усольцевых сделал новое заявление о бесследно исчезнувшей семье",
-                "link": "https://lenta.ru/news/2026/12/25/drug-usoltsevyh-sdelal-novoe-zayavlenie-o-bessledno-ischeznuvshey-semie/",
-                "description": "\n    \n  ",
-                "pubDate": "Fri, 25 Dec 2026 19:44:10 +0300"
-            },
-            {
-                "title": "Канонизированный после Госсовета с Путиным Суворов помог участникам СВО",
-                "link": "https://lenta.ru/news/2026/12/25/kanonizirovannyy-posle-gossoveta-s-putinym-suvorov-pomog-uchastnikam-svo/",
-                "description": "\n    \n  ",
-                "pubDate": "Fri, 25 Dec 2026 19:01:00 +0300"
             }
         ],
-        "updated": "2026-12-25T22:42:41+00:00"
+        "updated": "2026-12-26T02:52:31+00:00"
     },
     {
         "source": "https://lenta.ru/rss/photo",
@@ -466,12 +466,18 @@
                 "pubDate": ""
             }
         ],
-        "updated": "2026-12-25T22:42:43+00:00"
+        "updated": "2026-12-26T02:52:33+00:00"
     },
     {
         "source": "https://stopgame.ru/rss/rss_news.xml",
         "title": "Игровые новости от StopGame",
         "items": [
+            {
+                "title": "Star Wars: Knights of the Old Republic получила русский дубляж спустя 16 лет с момента анонса",
+                "link": "https://stopgame.ru/newsdata/74017/star_wars_knights_of_the_old_republic_poluchila_russkiy_dublyazh_spustya_16_let_s_momenta_anonsa",
+                "description": "Пока игроки дожидаются раскрытия новых подробностей ремейка Star Wars: Knights of the Old Republic от Saber Interactive, команды KotOR Russian Project и Mechanics VoiceOver рады сообщить, что работа над полной русской локализацией для оригинальной KOTOR наконец-то подошла к концу.… […]",
+                "pubDate": "Sat, 26 Dec 2026 01:11:29 +0300"
+            },
             {
                 "title": "В Fortnite добавят героев из «Властелина колец»",
                 "link": "https://stopgame.ru/newsdata/74016/v_fortnite_dobavyat_geroev_iz_vlastelina_kolec",
@@ -525,20 +531,20 @@
                 "link": "https://stopgame.ru/newsdata/74008/simulyator_lavochnika_probably_stolen_poluchil_rozhdestvenskiy_apdeyt",
                 "description": "В преддверии новогодних праздников студия Questing Goose обновила киберпанковый симулятор Probably Stolen. Патч содержит всевозможные правки и капельку контента.… […]",
                 "pubDate": "Thu, 24 Dec 2026 21:18:50 +0300"
-            },
-            {
-                "title": "Больше миллиона матчей, частый бан «Некрополя» и другое — статистика HoMM: Olden Era за 2026-й",
-                "link": "https://stopgame.ru/newsdata/74007/bolshe_milliona_matchey_chastyy_ban_nekropolya_i_drugoe_statistika_homm_olden_era_za_2026_y",
-                "description": "Астрологи объявили неделю подведения итогов: студия Unfrozen поделилась статистикой игроков с момента запуска  […]",
-                "pubDate": "Thu, 24 Dec 2026 20:55:29 +0300"
             }
         ],
-        "updated": "2026-12-25T22:42:44+00:00"
+        "updated": "2026-12-26T02:52:35+00:00"
     },
     {
         "source": "https://www.drom.ru/export/xml/news.rss",
         "title": "Drom.ru: Новости",
         "items": [
+            {
+                "title": "Объявление дня: гражданский ГАЗ Тигр 2011 года за 6,5 млн рублей",
+                "link": "https://news.drom.ru/104544.html",
+                "description": "В Москве за 6,5 млн рублей продается ГАЗ-2330 Тигр 2011 года выпуска. Заявленный пробег составляет 4000 км.",
+                "pubDate": "Sat, 26 Dec 2026 00:59:33 +1100"
+            },
             {
                 "title": "В Саратове 16 человек осудили за масштабную мошенническую схему с порчей автомобилей и страховыми выплатами",
                 "link": "https://news.drom.ru/104545.html",
@@ -580,15 +586,9 @@
                 "link": "https://news.drom.ru/104537.html",
                 "description": "В Рубцовске полиция раскрыла мошенничество при продаже автомобиля в рассрочку.",
                 "pubDate": "Fri, 25 Dec 2026 17:26:24 +1100"
-            },
-            {
-                "title": "Пятничная подборка видео",
-                "link": "https://news.drom.ru/104536.html",
-                "description": "Каждую пятницу Дром публикует несколько интересных роликов, которые попали в поле зрения редакции на минувшей неделе.",
-                "pubDate": "Fri, 25 Dec 2026 14:52:28 +1100"
             }
         ],
-        "updated": "2026-12-25T22:42:46+00:00"
+        "updated": "2026-12-26T02:52:36+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/all-about",
@@ -655,7 +655,7 @@
                 "pubDate": "Sun, 20 Dec 26 19:02:55 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:47+00:00"
+        "updated": "2026-12-26T02:52:38+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/anime",
@@ -722,7 +722,7 @@
                 "pubDate": "Mon, 21 Dec 26 19:00:00 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:48+00:00"
+        "updated": "2026-12-26T02:52:39+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/articles",
@@ -789,7 +789,7 @@
                 "pubDate": "Sat, 19 Dec 26 10:08:40 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:49+00:00"
+        "updated": "2026-12-26T02:52:40+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/hardware",
@@ -856,7 +856,7 @@
                 "pubDate": "Thu, 24 Dec 26 12:00:00 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:50+00:00"
+        "updated": "2026-12-26T02:52:42+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/industry",
@@ -923,7 +923,7 @@
                 "pubDate": "Fri, 25 Dec 26 07:00:00 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:51+00:00"
+        "updated": "2026-12-26T02:52:43+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/media",
@@ -990,7 +990,7 @@
                 "pubDate": "Wed, 09 Dec 26 11:22:14 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:52+00:00"
+        "updated": "2026-12-26T02:52:45+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/mmorpg",
@@ -1057,7 +1057,7 @@
                 "pubDate": "Thu, 24 Dec 26 13:25:03 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:53+00:00"
+        "updated": "2026-12-26T02:52:46+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/mobile-games",
@@ -1124,7 +1124,7 @@
                 "pubDate": "Tue, 15 Dec 26 13:16:30 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:54+00:00"
+        "updated": "2026-12-26T02:52:47+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/movies-tvshows",
@@ -1191,7 +1191,7 @@
                 "pubDate": "Tue, 22 Dec 26 14:17:09 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:55+00:00"
+        "updated": "2026-12-26T02:52:48+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/news",
@@ -1258,7 +1258,7 @@
                 "pubDate": "Fri, 25 Dec 26 14:55:44 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:55+00:00"
+        "updated": "2026-12-26T02:52:49+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/videogames",
@@ -1325,12 +1325,18 @@
                 "pubDate": "Fri, 25 Dec 26 12:00:00 +0000"
             }
         ],
-        "updated": "2026-12-25T22:42:56+00:00"
+        "updated": "2026-12-26T02:52:50+00:00"
     },
     {
         "source": "https://www.igromania.ru/rss/news.rss",
         "title": "Kanobu.ru: пульс",
         "items": [
+            {
+                "title": "Для Star Wars: Knights of the Old Republic вышла русская локализация «Механиков» и KotOR Russian Project",
+                "link": "https://www.igromania.ru/news/170988/dlya-star-wars-knights-of-the-old-republic-vyishla-russkaya-lokalizatsiya-mehanikov-i-kotor-russian-project/",
+                "description": "Mechanics VoiceOver и KotOR Russian Project выпустили русскую локализацию для первой части Star Wars: Knights of the Old Republic.",
+                "pubDate": "Sat, 26 Dec 2026 05:50:15 +0300"
+            },
             {
                 "title": "В Fortnite прибудут герои «Властелина колец»",
                 "link": "https://www.igromania.ru/news/170987/v-fortnite-pribudut-geroi-vlastelina-kolets/",
@@ -1384,20 +1390,56 @@
                 "link": "https://www.igromania.ru/news/170980/seryoznaya-vyizhivalka-pro-zombi-s-miloj-vneshnostyu-zeverland-vyijdet-v-rannij-dostup-17-fevralya/",
                 "description": "Quantum Quirks объявила, что зомби-выживалка Zeverland выйдет в ранний доступ 17 февраля — на PC (страница Steam) и с текстовым переводом на русский язык.",
                 "pubDate": "Fri, 25 Dec 2026 11:36:00 +0300"
-            },
-            {
-                "title": "Книга «Поколение GTA» вышла в России — в ней рассказана философия и история серии",
-                "link": "https://www.igromania.ru/news/170964/kniga-pokolenie-gta-vyishla-v-rossii-v-nej-rasskazana-filosofiya-i-istoriya-serii/",
-                "description": "В России вышла книга «Поколение GTA», рассказывающая полную историю и философию культовой серии.",
-                "pubDate": "Fri, 25 Dec 2026 11:30:00 +0300"
             }
         ],
-        "updated": "2026-12-25T22:42:58+00:00"
+        "updated": "2026-12-26T02:52:52+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/football/se/",
         "title": "Спорт-Экспресс. Футбол",
         "items": [
+            {
+                "title": "УЕФА начал расследование в отношении «Галатасарая» из-за пропалестинских баннеров",
+                "link": "https://www.sport-express.ru/football/champions-league/news/uefa-nachal-rassledovanie-v-otnoshenii-galatasaraya-iz-za-propalestinskih-bannerov-2489958/",
+                "description": "Союз европейских футбольных ассоциаций (УЕФА) начал расследование в отношении «Галатасарая» после того, как болельщики вывесили пропалестинские баннеры во время домашнего матча общего этапа Лиги чемпионов против «Астон Виллы» (1:0).",
+                "pubDate": "Sat, 26 Dec 2026 05:41:00 +0300"
+            },
+            {
+                "title": "Александр-Арнолд отказался от новогодних каникул и продолжает тренировки",
+                "link": "https://www.sport-express.ru/football/spain/news/zaschitnik-reala-trent-aleksandr-arnold-otkazalsya-ot-novogodnih-kanikul-i-prodolzhaet-trenirovki-2489954/",
+                "description": "Защитник «Реала» Трент Александр-Арнолд был замечен на тренировке во время перерыва на новогодние каникулы, сообщает Marca.",
+                "pubDate": "Sat, 26 Dec 2026 05:21:00 +0300"
+            },
+            {
+                "title": "Sport.es: «Аякс» может не выкупить права на тер Штегена из-за финансовых проблем",
+                "link": "https://www.sport-express.ru/football/transfers/news/sport-es-ayaks-mozhet-ne-vykupit-prava-na-ter-shtegena-iz-za-finansovyh-problem-2489956/",
+                "description": "«Барселона» может столкнуться с проблемой при продаже спортивных прав на вратаря Марка-Андре тер Штегена следующим летом, сообщает Sport.es.",
+                "pubDate": "Sat, 26 Dec 2026 04:52:00 +0300"
+            },
+            {
+                "title": "Де Дзерби — о Соланке: «Мне хотелось бы передать ему свою уверенность, но людей не изменить»",
+                "link": "https://www.sport-express.ru/football/england/news/de-dzerbi-o-solanke-mne-hotelos-by-peredat-emu-svoyu-uverennost-no-lyudey-ne-izmenit-2489953/",
+                "description": "Главный тренер «Тоттенхэма» Роберто Де Дзерби признал, что нападающий Доминик Соланке испытывает проблемы с уверенностью в себе.",
+                "pubDate": "Sat, 26 Dec 2026 04:34:00 +0300"
+            },
+            {
+                "title": "Источник: «Галатасарай» хочет арендовать Абрахама у «Астон Виллы»",
+                "link": "https://www.sport-express.ru/football/transfers/news/istochnik-galatasaray-hochet-arendovat-abrahama-u-aston-villy-2489945/",
+                "description": "«Галатасарай» намерен взять в аренду нападающего «Астон Виллы» Тэмми Абрахама в январское трансферное окно, сообщает Turkiye Gazetesi.",
+                "pubDate": "Sat, 26 Dec 2026 03:39:00 +0300"
+            },
+            {
+                "title": "Sport Witness: «Фиорентина» может выкупить права на нападающего Ньонто",
+                "link": "https://www.sport-express.ru/football/transfers/news/sport-witness-fiorentina-mozhet-vykupit-prava-na-napadayuschego-nonto-2489942/",
+                "description": "«Фиорентина» рассматривает вариант выкупа спортивных прав на арендованного у «Лидса» нападающего Вильфреда Ньонто, сообщает Sport Witness.",
+                "pubDate": "Sat, 26 Dec 2026 02:39:00 +0300"
+            },
+            {
+                "title": "Источник: Роналду намерен продлить контракт с «Аль-Насром»",
+                "link": "https://www.sport-express.ru/football/saudovskaya-araviya/news/istochnik-krishtianu-ronaldu-nameren-prodlit-kontrakt-s-al-nasrom-2489941/",
+                "description": "Нападающий Криштиану Роналду намерен продлить свой контракт с «Аль-Насром», сообщил журналист Абдулазиз Аль-Мрисель.",
+                "pubDate": "Sat, 26 Dec 2026 02:23:00 +0300"
+            },
             {
                 "title": "«Аль-Наср» посвятил Роналду пост после победы в Суперкубке Саудовской Аравии: «Три золотые истории»",
                 "link": "https://www.sport-express.ru/football/saudovskaya-araviya/news/al-nasr-posvyatil-ronaldu-post-posle-pobedy-v-superkubke-saudovskoy-aravii-tri-zolotye-istorii-2489936/",
@@ -1415,51 +1457,9 @@
                 "link": "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-o-bitello-osenyu-raskrylsya-vo-vsey-krase-i-uzhe-stal-tem-igrokom-k-kotoromu-my-privykli-2489926/",
                 "description": "Экс-полузащитник сборной России, а сейчас тренер «Рубина» Олег Иванов в своей колонке для «СЭ» оценил игру бразильского полузащитника «Динамо» Бителло в первой половине сезона.",
                 "pubDate": "Sat, 26 Dec 2026 00:05:00 +0300"
-            },
-            {
-                "title": "Романо: Бонуччи отказался возглавить «Лечче» из-за работы в сборной Италии",
-                "link": "https://www.sport-express.ru/football/italy/news/romano-bonuchchi-otkazalsya-vozglavit-lechche-iz-za-raboty-v-sbornoy-italii-2489925/",
-                "description": "Бывший защитник «Ювентуса» и «Милана» Леонардо Бонуччи отклонил предложение «Лечче» стать главным тренером команды, сообщает Фабрицио Романо.",
-                "pubDate": "Fri, 25 Dec 2026 23:05:00 +0300"
-            },
-            {
-                "title": "Григорян возглавил костромской «Спартак»",
-                "link": "https://www.sport-express.ru/football/rus_d1/news/grigoryan-vozglavil-kostromskoy-spartak-2489924/",
-                "description": "Александр Григорян стал новым главным тренером костромского «Спартака», сообщает пресс-служба клуба.",
-                "pubDate": "Fri, 25 Dec 2026 22:50:00 +0300"
-            },
-            {
-                "title": "Футболист ЦСКА Кисляк посетил «Камп Ноу» и сделал фото с де Йонгом",
-                "link": "https://www.sport-express.ru/football/rfpl/news/futbolist-cska-kislyak-posetil-kamp-nou-i-sdelal-foto-s-de-yongom-2489912/",
-                "description": "Полузащитник ЦСКА Матвей Кисляк во время отпуска побывал на домашнем стадионе «Барселоны».",
-                "pubDate": "Fri, 25 Dec 2026 22:29:00 +0300"
-            },
-            {
-                "title": "Паскаль Янсен стал новым главным тренером «Фейеноорда»",
-                "link": "https://www.sport-express.ru/football/gollandiya/news/paskal-yansen-stal-novym-glavnym-trenerom-feyenoorda-2489911/",
-                "description": "«Фейеноорд» объявил о назначении Паскаля Янсена главным тренером команды.",
-                "pubDate": "Fri, 25 Dec 2026 22:10:00 +0300"
-            },
-            {
-                "title": "Батраков вошел в топ-50 лучших молодых футболистов мира по версии Foot Mercato",
-                "link": "https://www.sport-express.ru/football/turkey/news/batrakov-voshel-v-top-50-luchshih-molodyh-futbolistov-mira-po-versii-foot-mercato-2489908/",
-                "description": "Полузащитник «Галатасарая» Алексей Батраков включен в число 50 лучших молодых игроков мира по версии Foot Mercato.",
-                "pubDate": "Fri, 25 Dec 2026 21:58:00 +0300"
-            },
-            {
-                "title": "Tuttomercatoweb: ЦСКА заинтересован в нападающем «Венеции» Адамсе",
-                "link": "https://www.sport-express.ru/football/rfpl/news/tuttomercatoweb-cska-zainteresovan-v-napadayuschem-venecii-adamse-2489906/",
-                "description": "ЦСКА проявляет интерес к нападающему «Венеции» Акору Адамсу, сообщает Tuttomercatoweb.",
-                "pubDate": "Fri, 25 Dec 2026 21:40:00 +0300"
-            },
-            {
-                "title": "Романо: Шоу может покинуть «Манчестер Юнайтед» летом 2027 года",
-                "link": "https://www.sport-express.ru/football/england/news/romano-shou-mozhet-pokinut-manchester-yunayted-letom-2027-goda-2489895/",
-                "description": "Защитник «Манчестер Юнайтед» Люк Шоу может покинуть клуб по окончании сезона-2026/27, сообщает инсайдер Фабрицио Романо.",
-                "pubDate": "Fri, 25 Dec 2026 20:31:00 +0300"
             }
         ],
-        "updated": "2026-12-25T22:44:47+00:00"
+        "updated": "2026-12-26T02:54:43+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/formula1/se/",
@@ -1496,7 +1496,7 @@
                 "pubDate": "Fri, 25 Dec 2026 04:23:00 +0300"
             }
         ],
-        "updated": "2026-12-25T22:44:48+00:00"
+        "updated": "2026-12-26T02:54:44+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/hockey/se/",
@@ -1563,74 +1563,74 @@
                 "pubDate": "Fri, 25 Dec 2026 19:45:01 +0300"
             }
         ],
-        "updated": "2026-12-25T22:44:49+00:00"
+        "updated": "2026-12-26T02:54:45+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/se/",
         "title": "Спорт-Экспресс. Все новости",
         "items": [
             {
-                "title": "Туменов: «Вартанян был лучше подготовлен и заслуженно выиграл»",
-                "link": "https://www.sport-express.ru/martial/mma/aca/news/albert-tumenov-posle-poedinka-na-turnire-aca-211-vartanyan-byl-luchshe-podgotovlen-i-zasluzhenno-vyigral-2489939/",
-                "description": "Российский боец Альберт Туменов прокомментировал поражение от соотечественника Эдуарда Вартаняна в главном бою на турнире ACA 211 в Санкт-Петербурге.",
-                "pubDate": "Sat, 26 Dec 2026 01:41:00 +0300"
+                "title": "УЕФА начал расследование в отношении «Галатасарая» из-за пропалестинских баннеров",
+                "link": "https://www.sport-express.ru/football/champions-league/news/uefa-nachal-rassledovanie-v-otnoshenii-galatasaraya-iz-za-propalestinskih-bannerov-2489958/",
+                "description": "Союз европейских футбольных ассоциаций (УЕФА) начал расследование в отношении «Галатасарая» после того, как болельщики вывесили пропалестинские баннеры во время домашнего матча общего этапа Лиги чемпионов против «Астон Виллы» (1:0).",
+                "pubDate": "Sat, 26 Dec 2026 05:41:00 +0300"
             },
             {
-                "title": "«Аль-Наср» посвятил Роналду пост после победы в Суперкубке Саудовской Аравии: «Три золотые истории»",
-                "link": "https://www.sport-express.ru/football/saudovskaya-araviya/news/al-nasr-posvyatil-ronaldu-post-posle-pobedy-v-superkubke-saudovskoy-aravii-tri-zolotye-istorii-2489936/",
-                "description": "Пресс-служба «Аль-Насра» опубликовала в соцсети пост, посвященный победе команды в Суперкубке Саудовской Аравии.",
-                "pubDate": "Sat, 26 Dec 2026 01:17:00 +0300"
+                "title": "Александр-Арнолд отказался от новогодних каникул и продолжает тренировки",
+                "link": "https://www.sport-express.ru/football/spain/news/zaschitnik-reala-trent-aleksandr-arnold-otkazalsya-ot-novogodnih-kanikul-i-prodolzhaet-trenirovki-2489954/",
+                "description": "Защитник «Реала» Трент Александр-Арнолд был замечен на тренировке во время перерыва на новогодние каникулы, сообщает Marca.",
+                "pubDate": "Sat, 26 Dec 2026 05:21:00 +0300"
             },
             {
-                "title": "«Бостон» разгромил «Майами»",
-                "link": "https://www.sport-express.ru/basketball/nba/news/boston-mayami-schet-131-85-rezultat-matcha-nba-25-dekabrya-2026-2489938/",
-                "description": "«Бостон» победил «Майами» в домашнем матче регулярного чемпионата НБА — 131:85.",
-                "pubDate": "Sat, 26 Dec 2026 01:11:00 +0300"
+                "title": "Sport.es: «Аякс» может не выкупить права на тер Штегена из-за финансовых проблем",
+                "link": "https://www.sport-express.ru/football/transfers/news/sport-es-ayaks-mozhet-ne-vykupit-prava-na-ter-shtegena-iz-za-finansovyh-problem-2489956/",
+                "description": "«Барселона» может столкнуться с проблемой при продаже спортивных прав на вратаря Марка-Андре тер Штегена следующим летом, сообщает Sport.es.",
+                "pubDate": "Sat, 26 Dec 2026 04:52:00 +0300"
             },
             {
-                "title": "Вартанян после боя с Туменовым: «У меня, видимо, сломаны челюсть и орбитальная кость»",
-                "link": "https://www.sport-express.ru/martial/mma/aca/news/eduard-vartanyan-posle-boya-s-albertom-tumenovym-na-aca-211-u-menya-vidimo-slomany-chelyust-i-orbitalnaya-kost-2489937/",
-                "description": "Российский боец Эдуард Вартанян сообщил о травмах после боя с соотечественником Альбертом Туменовом на турнире ACA 211 в Санкт-Петербурге.",
-                "pubDate": "Sat, 26 Dec 2026 00:58:00 +0300"
+                "title": "Де Дзерби — о Соланке: «Мне хотелось бы передать ему свою уверенность, но людей не изменить»",
+                "link": "https://www.sport-express.ru/football/england/news/de-dzerbi-o-solanke-mne-hotelos-by-peredat-emu-svoyu-uverennost-no-lyudey-ne-izmenit-2489953/",
+                "description": "Главный тренер «Тоттенхэма» Роберто Де Дзерби признал, что нападающий Доминик Соланке испытывает проблемы с уверенностью в себе.",
+                "pubDate": "Sat, 26 Dec 2026 04:34:00 +0300"
             },
             {
-                "title": "Олег Иванов: «Динамо» и «Зенит» — главные претенденты на чемпионство»",
-                "link": "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-dinamo-i-zenit-glavnye-pretendenty-na-chempionstvo-2489927/",
-                "description": "Экс-полузащитник сборной России, а сейчас тренер «Рубина» Олег Иванов в своей колонке для «СЭ» оценил игру «Динамо» в первой части чемпионата.",
-                "pubDate": "Sat, 26 Dec 2026 00:26:00 +0300"
+                "title": "«Бостон» победил со второй по величине разницей в рождественском матче в истории НБА",
+                "link": "https://www.sport-express.ru/basketball/nba/news/boston-pobedil-so-vtoroy-po-velichine-raznicey-v-rozhdestvenskom-matche-v-istorii-nba-2489952/",
+                "description": "«Бостон» нанес поражение «Майами» (131:85) в домашнем матче регулярного чемпионата НБА. Игра прошла 25 декабря, в католическое Рождество.",
+                "pubDate": "Sat, 26 Dec 2026 04:15:00 +0300"
             },
             {
-                "title": "Вартанян победил Туменова и стал чемпионом ACA в полусредней весовой категории",
-                "link": "https://www.sport-express.ru/martial/mma/aca/news/albert-tumenov-eduard-vartanyan-rezultat-boya-na-turnire-aca-211-25-dekabrya-2026-2489933/",
-                "description": "Российский боец Эдуард Вартанян победил соотечественника Альберта Туменова в поединке на турнире ACA 211 в Санкт-Петербурге.",
-                "pubDate": "Sat, 26 Dec 2026 00:16:00 +0300"
+                "title": "«Филадельфия» обыграла «Лейкерс» в гостях",
+                "link": "https://www.sport-express.ru/basketball/nba/news/leykers-filadelfiya-schet-104-126-rezultat-matcha-nba-26-dekabrya-2026-2489951/",
+                "description": "«Филадельфия» победила «Лейкерс» в гостевом матче регулярного чемпионата НБА — 126:104.",
+                "pubDate": "Sat, 26 Dec 2026 03:57:00 +0300"
             },
             {
-                "title": "Олег Иванов — о Бителло: «Осенью раскрылся во всей красе и уже стал тем игроком, к которому мы привыкли»",
-                "link": "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-o-bitello-osenyu-raskrylsya-vo-vsey-krase-i-uzhe-stal-tem-igrokom-k-kotoromu-my-privykli-2489926/",
-                "description": "Экс-полузащитник сборной России, а сейчас тренер «Рубина» Олег Иванов в своей колонке для «СЭ» оценил игру бразильского полузащитника «Динамо» Бителло в первой половине сезона.",
-                "pubDate": "Sat, 26 Dec 2026 00:05:00 +0300"
+                "title": "Источник: «Галатасарай» хочет арендовать Абрахама у «Астон Виллы»",
+                "link": "https://www.sport-express.ru/football/transfers/news/istochnik-galatasaray-hochet-arendovat-abrahama-u-aston-villy-2489945/",
+                "description": "«Галатасарай» намерен взять в аренду нападающего «Астон Виллы» Тэмми Абрахама в январское трансферное окно, сообщает Turkiye Gazetesi.",
+                "pubDate": "Sat, 26 Dec 2026 03:39:00 +0300"
             },
             {
-                "title": "Тренер «Ак Барса» Гатиятулин — о матче с «Нефтехимиком»: «Хорошая командная победа»",
-                "link": "https://www.sport-express.ru/hockey/khl/news/trener-ak-barsa-gatiyatulin-o-matche-s-neftehimikom-horoshaya-komandnaya-pobeda-2489932/",
-                "description": "Главный тренер «Ак Барса» Анвар Гатиятулин оценил победу над «Нефтехимиком» в матче FONBET Чемпионата КХЛ.",
-                "pubDate": "Fri, 25 Dec 2026 23:55:00 +0300"
+                "title": "Take-Two подала заявки на регистрацию товарного знака SixM",
+                "link": "https://www.sport-express.ru/cybersport/videogames/news/take-two-podala-zayavki-na-registraciyu-tovarnogo-znaka-sixm-2489948/",
+                "description": "Название напоминает платформу FiveM для GTA 5.",
+                "pubDate": "Sat, 26 Dec 2026 03:38:02 +0300"
             },
             {
-                "title": "«Сан-Антонио» победил «Нью-Йорк», у Вембаньямы дабл-дабл",
-                "link": "https://www.sport-express.ru/basketball/nba/news/nyu-york-san-antonio-schet-i-rezultat-matcha-nba-25-dekabrya-2026-2489931/",
-                "description": "«Сан-Антонио» обыграл «Нью-Йорк» в гостевом матче регулярного чемпионата НБА — 93:91.",
-                "pubDate": "Fri, 25 Dec 2026 23:40:00 +0300"
+                "title": "«Милуоки» расторг контракт с Трентом-младшим",
+                "link": "https://www.sport-express.ru/basketball/nba/news/miluoki-rastorg-kontrakt-s-trentom-mladshim-2489943/",
+                "description": "«Милуоки» объявил о расторжении контракта с защитником Гэри Трентом-младшим спустя неделю после того, как НБА применила жесткие санкции к игроку и клубу по итогам расследования обхода правил потолка зарплат, сообщает ESPN.",
+                "pubDate": "Sat, 26 Dec 2026 02:54:00 +0300"
             },
             {
-                "title": "Шлеменко победил Эмеева и в 42 года стал чемпионом ACA",
-                "link": "https://www.sport-express.ru/martial/mma/aca/news/aleksandr-shlemenko-ramazan-emeev-rezultat-poedinka-na-turnire-asa-v-sankt-peterburge-25-dekabrya-2026-2489929/",
-                "description": "Российский боец Александр Шлеменко в 42 года завоевал титул чемпиона ACA в среднем весе.",
-                "pubDate": "Fri, 25 Dec 2026 23:37:00 +0300"
+                "title": "Sport Witness: «Фиорентина» может выкупить права на нападающего Ньонто",
+                "link": "https://www.sport-express.ru/football/transfers/news/sport-witness-fiorentina-mozhet-vykupit-prava-na-napadayuschego-nonto-2489942/",
+                "description": "«Фиорентина» рассматривает вариант выкупа спортивных прав на арендованного у «Лидса» нападающего Вильфреда Ньонто, сообщает Sport Witness.",
+                "pubDate": "Sat, 26 Dec 2026 02:39:00 +0300"
             }
         ],
-        "updated": "2026-12-25T22:44:50+00:00"
+        "updated": "2026-12-26T02:54:46+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/press/yandex-zen_zozh/",
@@ -1697,6 +1697,6 @@
                 "pubDate": "Wed, 23 Dec 2026 21:00:02 +0300"
             }
         ],
-        "updated": "2026-12-25T22:44:51+00:00"
+        "updated": "2026-12-26T02:54:48+00:00"
     }
 ]
