@@ -64,12 +64,30 @@
                 "pubDate": "Thu, 18 Dec 2025 07:51:33 +0000"
             }
         ],
-        "updated": "2026-12-26T09:41:31+00:00"
+        "updated": "2026-12-26T16:12:29+00:00"
     },
     {
         "source": "https://cubiq.ru/news/feed/",
         "title": "Новости игровой индустрии 2026: последние новости компьютерных игр",
         "items": [
+            {
+                "title": "В Dune: Awakening скоро появятся NPC-компаньоны",
+                "link": "https://cubiq.ru/v-dune-awakening-skoro-poyavyatsya-npc-kompanony/",
+                "description": "Они смогут присоединяться к игрокам в боях и исследованиях, набираясь опыта по пути и открывая новые черты и специализации по мере повышения уровня.",
+                "pubDate": "Sat, 26 Dec 2026 12:49:02 +0000"
+            },
+            {
+                "title": "ММО Vindictus: Defying Fate зовет игроков на открытый бета-тест",
+                "link": "https://cubiq.ru/mmo-vindictus-defying-fate-zovet-igrokov-na-otkrytyy-beta-test/",
+                "description": "Тестирование игры стартует 6 января 2027 года. ",
+                "pubDate": "Sat, 26 Dec 2026 12:34:19 +0000"
+            },
+            {
+                "title": "Хоррор They Are Here: Alien Abduction Horror обрел дату релиза",
+                "link": "https://cubiq.ru/horror-they-are-here-alien-abduction-horror-obrel-datu-reliza/",
+                "description": "Игра выйдет на РС и консолях 4 февраля 2027 года. ",
+                "pubDate": "Sat, 26 Dec 2026 12:30:42 +0000"
+            },
             {
                 "title": "Выживач Nested Lands покидает ранний доступ",
                 "link": "https://cubiq.ru/vyzhivach-nested-lands-pokidaet-ranniy-dostup/",
@@ -111,27 +129,9 @@
                 "link": "https://cubiq.ru/nazvany-hudshie-igry-2026-goda/",
                 "description": "Антирейтингом поделился портал Metacritic, основываясь на оценках проектов. ",
                 "pubDate": "Tue, 22 Dec 2026 09:48:21 +0000"
-            },
-            {
-                "title": "Новый трейлер балетного слэшера TSAREVNA. Age of Tales посвящен мирам, которые посетят игроки",
-                "link": "https://cubiq.ru/novyy-treyler-baletnogo-sleshera-tsarevna-age-of-tales-posvyaschen-miram-kotorye-posetyat-igroki/",
-                "description": "Видео демонстрирует три части вселенной: земной мир Буян, небесный Ирий и Подземное царство. Каждая из частей связана с древними представлениями о мире живых и загробном мире. Но привычный порядок нарушен: над тремя мирами нависла новая угроза, и Царевне предстоит сыграть особую роль в происходящем.",
-                "pubDate": "Sun, 20 Dec 2026 08:33:02 +0000"
-            },
-            {
-                "title": "Релизный трейлер шутера Armatus",
-                "link": "https://cubiq.ru/reliznyy-treyler-shutera-armatus/",
-                "description": "Игра выйдет на РС и консолях 7 января. ",
-                "pubDate": "Sun, 20 Dec 2026 08:30:34 +0000"
-            },
-            {
-                "title": "Хардкорная RPG Queen’s Domain хвастает успехами",
-                "link": "https://cubiq.ru/hardkornaya-rpg-queen-s-domain-hvastaet-uspehami/",
-                "description": "Игра разошлась тиражом в 500 тысяч копий по всему миру. ",
-                "pubDate": "Sun, 20 Dec 2026 08:24:23 +0000"
             }
         ],
-        "updated": "2026-12-26T09:41:32+00:00"
+        "updated": "2026-12-26T16:12:29+00:00"
     },
     {
         "source": "https://cubiq.ru/obzory/feed/",
@@ -198,7 +198,7 @@
                 "pubDate": "Tue, 01 Dec 2026 14:43:32 +0000"
             }
         ],
-        "updated": "2026-12-26T09:41:33+00:00"
+        "updated": "2026-12-26T16:12:30+00:00"
     },
     {
         "source": "https://github.blog/feed/",
@@ -265,12 +265,30 @@
                 "pubDate": "Wed, 09 Dec 2026 18:29:37 +0000"
             }
         ],
-        "updated": "2026-12-26T09:41:33+00:00"
+        "updated": "2026-12-26T16:12:30+00:00"
     },
     {
         "source": "https://stopgame.ru/rss/rss_news.xml",
         "title": "Игровые новости от StopGame",
         "items": [
+            {
+                "title": "Инсайд: Sea of Thieves переносят на Unreal Engine 5",
+                "link": "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5",
+                "description": "Инсайдер под ником R | SoT Leaks объявил, что авторы Sea of Thieves трудятся над переносом игры на движок Unreal Engine 5. Такую информацию он якобы получил от одного из сотрудников студии Rare.… […]",
+                "pubDate": "Sat, 26 Dec 2026 14:33:48 +0300"
+            },
+            {
+                "title": "Студия Liquid Swords прекратила своё существование",
+                "link": "https://stopgame.ru/newsdata/74022/studiya_liquid_swords_prekratila_svoe_suschestvovanie",
+                "description": "Ещё в октябре отец серии Just Cause Кристофер Сандберг (Christofer Sundberg) подтвердил слухи о банкротстве его независимой команды Liquid Swords в результате финансового провала Samson. Пару месяцев спустя разработчик  […]",
+                "pubDate": "Sat, 26 Dec 2026 13:39:16 +0300"
+            },
+            {
+                "title": "FromSoftware показала атмосферную локацию из The Duskbloods",
+                "link": "https://stopgame.ru/newsdata/74021/fromsoftware_pokazala_atmosfernuyu_lokaciyu_iz_the_duskbloods",
+                "description": "Сотрудники FromSoftware продолжают знакомить игроков с различными элементами своего PvPvE-экшена The Duskbloods. Недавно разработчики опубликовали новое промо-изображение одной из внутриигровых локаций.… […]",
+                "pubDate": "Sat, 26 Dec 2026 12:31:56 +0300"
+            },
             {
                 "title": "Ещё одна рекомпиляция — вышел фанатский ПК-порт Twisted Metal (2012)",
                 "link": "https://stopgame.ru/newsdata/74020/esche_odna_rekompilyaciya_vyshel_fanatskiy_pk_port_twisted_metal_2012",
@@ -312,27 +330,9 @@
                 "link": "https://stopgame.ru/newsdata/74014/novye_podrobnosti_crossfire_odinochnogo_shutera_ot_vyhodcev_iz_naughty_dog",
                 "description": "Если вы следили за церемонией награждения The Game Awards 2026, то должно быть подметили кинематографический трейлер сюжетно-ориентированного шутера Crossfire, разработкой которого занимаются ветераны Naught… […]",
                 "pubDate": "Fri, 25 Dec 2026 10:09:54 +0300"
-            },
-            {
-                "title": "Скоро авторы Parasite Mutant раскроют точную дату релиза",
-                "link": "https://stopgame.ru/newsdata/74013/skoro_avtory_parasite_mutant_raskroyut_tochnuyu_datu_reliza",
-                "description": "Более года тому назад независимая китайская студия IceSitruuna анонсировала свою «духовную наследницу» Parasite Eve в лице Parasite Mutant. С января геймерам стала доступна демоверсия, а сейчас разработчики  […]",
-                "pubDate": "Fri, 25 Dec 2026 09:04:41 +0300"
-            },
-            {
-                "title": "Persona 4 Revival добавили в желаемое 2 млн игроков",
-                "link": "https://stopgame.ru/newsdata/74012/persona_4_revival_dobavili_v_zhelaemoe_2_mln_igrokov",
-                "description": "За пару месяцев до релиза Persona 4 Revival компания Atlus сообщила, что ремейк поселился в списках желаемого более двух миллионов геймеров. В честь этого авторы подготовили простенький арт с изображением Маргарет.… […]",
-                "pubDate": "Fri, 25 Dec 2026 08:34:57 +0300"
-            },
-            {
-                "title": "«Возвращение контента в Destiny 2 служит не для спасения франшизы», заявили в Bungie",
-                "link": "https://stopgame.ru/newsdata/74011/vozvraschenie_kontenta_v_destiny_2_sluzhit_ne_dlya_spaseniya_franshizy_zayavili_v_bungie",
-                "description": "Ещё в сентябре разработчики из Bungie поделились планами на будущее Destiny. Для начала они намерены вернуть в Destiny 2 вырезанный контент, включая кампании и рейды. В связи с этим один из геймеров сравнил показатели онлайна Destiny 2 с Warframe и задался вопросом, «достаточно ли возвращения контента для спасения франшизы?» Короткий ответ сформулировал руководитель отдела коммуникаций Bungie Дилан Гафнер (Dylan Gafner).… […]",
-                "pubDate": "Fri, 25 Dec 2026 06:27:37 +0300"
             }
         ],
-        "updated": "2026-12-26T09:43:06+00:00"
+        "updated": "2026-12-26T16:14:03+00:00"
     },
     {
         "source": "https://www.drom.ru/export/xml/news.rss",
@@ -387,12 +387,18 @@
                 "pubDate": "Fri, 25 Dec 2026 17:26:24 +1100"
             }
         ],
-        "updated": "2026-12-26T09:43:07+00:00"
+        "updated": "2026-12-26T16:14:04+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/all-about",
         "title": "Обо всем - GoHa.Ru",
         "items": [
+            {
+                "title": "Шалость удалась: мем про «Госрасстрел» вызвал жжение у властей, а Мизулина предупредила о статье УК и сборе данных",
+                "link": "https://www.goha.ru/shalost-udalas-mem-pro-gosrasstrel-vyzval-zhzhenie-u-vlasej-a-mizulina-predupredila-o-state-uk-i-sbore-dannyh-dpP5rE",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NG/VL/9ruK0dzilX.jpg\" alt=\"Шалость удалась: мем про «Госрасстрел» вызвал жжение у властей, а Мизулина предупредила о статье УК и сборе данных\"/><br /><br />В российском сегменте сети завирусился пародийный мем о записи граждан на «расстрел» через электронный портал. <br /><br /><a href=\"https://www.goha.ru/shalost-udalas-mem-pro-gosrasstrel-vyzval-zhzhenie-u-vlasej-a-mizulina-predupredila-o-state-uk-i-sbore-dannyh-dpP5rE\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 12:50:49 +0000"
+            },
             {
                 "title": "Минцифры предложило обязательную предустановку российских ИИ-помощников на смартфоны",
                 "link": "https://www.goha.ru/mincifry-predlozhilo-obyazatelnuyu-predustanovku-rossijskih-ii-pomoshhnikov-na-smartfony-4VepBa",
@@ -400,9 +406,9 @@
                 "pubDate": "Sat, 26 Dec 26 07:52:48 +0000"
             },
             {
-                "title": "Samsung разблокировал 5G на своих смартфонах в России — подтверждение Минцифры",
+                "title": "Samsung разблокировала 5G на своих смартфонах в России — подтверждение Минцифры",
                 "link": "https://www.goha.ru/samsung-razblokiroval-5g-na-svoih-smartfonah-v-rossii-podtverzhdenie-mincifry-lrVWwD",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:MZ/Xn/qEN7xyRmjM.jpg\" alt=\"Samsung разблокировал 5G на своих смартфонах в России — подтверждение Минцифры\"/><br /><br />Компания Samsung сняла программные ограничения и разблокировала доступ к сетям пятого поколения (5G) для своих смартфонов в России. Об этом 25 декабря 2026 года на заседании общественного совета при ведомстве заявил глава Минцифры РФ Максут Шадаев.<br /><br /><a href=\"https://www.goha.ru/samsung-razblokiroval-5g-na-svoih-smartfonah-v-rossii-podtverzhdenie-mincifry-lrVWwD\">Читать дальше →</a>",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:MZ/Xn/qEN7xyRmjM.jpg\" alt=\"Samsung разблокировала 5G на своих смартфонах в России — подтверждение Минцифры\"/><br /><br />Компания Samsung сняла программные ограничения и разблокировала доступ к сетям пятого поколения (5G) для своих смартфонов в России. Об этом 25 декабря 2026 года на заседании общественного совета при ведомстве заявил глава Минцифры РФ Максут Шадаев.<br /><br /><a href=\"https://www.goha.ru/samsung-razblokiroval-5g-na-svoih-smartfonah-v-rossii-podtverzhdenie-mincifry-lrVWwD\">Читать дальше →</a>",
                 "pubDate": "Fri, 25 Dec 26 12:40:46 +0000"
             },
             {
@@ -446,15 +452,9 @@
                 "link": "https://www.goha.ru/ne-tolko-the-cube-atomic-heart-poluchit-nastolnuyu-igru-lWowww",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BE/Xr/SdoE2tgLf6.jpg\" alt=\"Не только The Cube: Atomic Heart получит настольную игру\"/><br /><br />Вселенная Atomic Heart расширится за счет официальной настольной версии, выход которой намечен на конец 2027 года.<br /><br /><a href=\"https://www.goha.ru/ne-tolko-the-cube-atomic-heart-poluchit-nastolnuyu-igru-lWowww\">Читать дальше →</a>",
                 "pubDate": "Wed, 23 Dec 26 09:00:39 +0000"
-            },
-            {
-                "title": "Мониторинг Сети от Роскомнадзора: под контроль хотят подвести любые сервисы с рекомендациями",
-                "link": "https://www.goha.ru/monitoring-seti-ot-roskomnadzora-pod-kontrol-hotyat-podvesti-lyubye-servisy-s-rekomendaciyami-dQYpwv",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Mn/iO/0F4hOCTc9m.jpg\" alt=\"Мониторинг Сети от Роскомнадзора: под контроль хотят подвести любые сервисы с рекомендациями\"/><br /><br />Ведомство подготовило проект приказа, который меняет правила слежения за трафиком и расширяет круг проверяемых площадок — в проекте документа прямо фигурирует Роскомнадзор. <br /><br /><a href=\"https://www.goha.ru/monitoring-seti-ot-roskomnadzora-pod-kontrol-hotyat-podvesti-lyubye-servisy-s-rekomendaciyami-dQYpwv\">Читать дальше →</a>",
-                "pubDate": "Tue, 22 Dec 26 11:54:11 +0000"
             }
         ],
-        "updated": "2026-12-26T09:43:08+00:00"
+        "updated": "2026-12-26T16:14:04+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/anime",
@@ -521,7 +521,7 @@
                 "pubDate": "Mon, 21 Dec 26 19:00:00 +0000"
             }
         ],
-        "updated": "2026-12-26T09:43:09+00:00"
+        "updated": "2026-12-26T16:14:05+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/articles",
@@ -588,12 +588,36 @@
                 "pubDate": "Sat, 19 Dec 26 10:08:40 +0000"
             }
         ],
-        "updated": "2026-12-26T09:43:10+00:00"
+        "updated": "2026-12-26T16:14:06+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/hardware",
         "title": "Железная кухня - GoHa.Ru",
         "items": [
+            {
+                "title": "Моддер снизил температуру RTX 5090 в ноутбуке Razer Blade 18 с 80°C до 50°C с помощью китайской СЖО",
+                "link": "https://www.goha.ru/modder-snizil-temperaturu-rtx-5090-v-noutbuke-razer-blade-18-s-80c-do-50c-s-pomoshhyu-kitajskoj-szho-xgoXLW",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Co/ws/7Ra7l20gvb.jpg\" alt=\"Моддер снизил температуру RTX 5090 в ноутбуке Razer Blade 18 с 80°C до 50°C с помощью китайской СЖО\"/><br /><br />Энтузиаст с Reddit под ником u/ernvm радикально решил проблему нагрева флагманского ноутбука Razer Blade 18 с видеокартой GeForce RTX 5090.<br /><br /><a href=\"https://www.goha.ru/modder-snizil-temperaturu-rtx-5090-v-noutbuke-razer-blade-18-s-80c-do-50c-s-pomoshhyu-kitajskoj-szho-xgoXLW\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 16:08:06 +0000"
+            },
+            {
+                "title": "Продажи Steam Deck в 2026 году обвалились в четыре раза — до 270 тысяч консолей",
+                "link": "https://www.goha.ru/prodazhi-steam-deck-v-2026-godu-obvalilis-v-chetyre-raza-do-270-tysyach-konsolej-xqZ250",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NJ/GA/l7ojdrPTpm.jpg\" alt=\"Продажи Steam Deck в 2026 году обвалились в четыре раза — до 270 тысяч консолей\"/><br /><br />Портал Boiling Steam опубликовал итоговый отчет о продажах Steam Deck за 2026 год, основанный на еженедельных чартах выручки Steam. <br /><br /><a href=\"https://www.goha.ru/prodazhi-steam-deck-v-2026-godu-obvalilis-v-chetyre-raza-do-270-tysyach-konsolej-xqZ250\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 15:54:42 +0000"
+            },
+            {
+                "title": "Придаток к PS5, PlayStation Portal, взломали, и теперь он чуть менее бесполезный",
+                "link": "https://www.goha.ru/pridatok-k-ps5-playstation-portal-vzlomali-i-teper-on-chut-menee-bespoleznyj-lWowYD",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Mb/uu/c2McC7ULSs.jpg\" alt=\"Придаток к PS5, PlayStation Portal, взломали, и теперь он чуть менее бесполезный\"/><br /><br />Разработчик Sy1ens выложил в открытый доступ проект qLiteOut — аппаратный джейлбрейк для PlayStation Portal, который дает временный root-доступ и беспроводное подключение через Android Debug Bridge (ADB).<br /><br /><a href=\"https://www.goha.ru/pridatok-k-ps5-playstation-portal-vzlomali-i-teper-on-chut-menee-bespoleznyj-lWowYD\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 11:00:00 +0000"
+            },
+            {
+                "title": "Самая легкая версия трассировки путей работает на RTX 4070 при 60 FPS за счет нейросети",
+                "link": "https://www.goha.ru/samaya-legkaya-versiya-trassirovki-putej-rabotaet-na-rtx-4070-pri-60-fps-za-schet-nejroseti-dvLV8j",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Bt/8t/IfIRZ8ZTGp.jpg\" alt=\"Самая легкая версия трассировки путей работает на RTX 4070 при 60 FPS за счет нейросети\"/><br /><br />Независимый разработчик FrostPunchGames продемонстрировал экспериментальный игровой движок Neushade, построенный с нуля вокруг сверхлегких нейросетей. <br /><br /><a href=\"https://www.goha.ru/samaya-legkaya-versiya-trassirovki-putej-rabotaet-na-rtx-4070-pri-60-fps-za-schet-nejroseti-dvLV8j\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 10:00:00 +0000"
+            },
             {
                 "title": "Моддер превратил Xbox Series S в портативную консоль с AMOLED-экраном",
                 "link": "https://www.goha.ru/modder-prevratil-xbox-series-s-v-portativnuyu-konsol-s-amoled-ekranom-lMo3b5",
@@ -629,38 +653,32 @@
                 "link": "https://www.goha.ru/gejmer-perepisal-proshivku-oled-monitora-gigabyte-s-pomoshhyu-ii-radi-komfortnoj-igry-v-path-of-exile-2-xgoXwW",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BC/BN/qMROTwafRi.jpg\" alt=\"Геймер переписал прошивку OLED-монитора GIGABYTE с помощью ИИ ради комфортной игры в Path of Exile 2\"/><br /><br />Модификация основана на прошивке F06. Ее автор предупреждает о рисках установки и не рекомендует использовать ее на других моделях.<br /><br /><a href=\"https://www.goha.ru/gejmer-perepisal-proshivku-oled-monitora-gigabyte-s-pomoshhyu-ii-radi-komfortnoj-igry-v-path-of-exile-2-xgoXwW\">Читать дальше →</a>",
                 "pubDate": "Fri, 25 Dec 26 13:33:19 +0000"
-            },
-            {
-                "title": "ИИ-компании оставят нас без оперативки и SSD еще на 7 лет — вскрылись подробности о контрактах с производителями",
-                "link": "https://www.goha.ru/ii-kompanii-ostavyat-nas-bez-operativki-i-ssd-eshhe-na-7-let-vskrylis-podrobnosti-o-kontraktah-s-proizvoditelyami-4808kK",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Bh/OK/kSV1tszkU0.jpg\" alt=\"ИИ-компании оставят нас без оперативки и SSD еще на 7 лет — вскрылись подробности о контрактах с производителями\"/><br /><br />На фоне острого дефицита чипов памяти, спровоцированного строительством дата-центров для ИИ, рынок переходит от спотовых и квартальных сделок к жестким долгосрочным контрактам.<br /><br /><a href=\"https://www.goha.ru/ii-kompanii-ostavyat-nas-bez-operativki-i-ssd-eshhe-na-7-let-vskrylis-podrobnosti-o-kontraktah-s-proizvoditelyami-4808kK\">Читать дальше →</a>",
-                "pubDate": "Fri, 25 Dec 26 09:00:00 +0000"
-            },
-            {
-                "title": "WinRust переписывает оболочку Windows 11 — заявлены -87,5% потребления ОЗУ и до 185x в поиске",
-                "link": "https://www.goha.ru/winrust-perepisyvaet-obolochku-windows-11-zayavleny-875-potrebleniya-ozu-i-do-185x-v-poiske-ln7Yy1",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:C7/Fy/JFYPKvBF7U.jpg\" alt=\"WinRust переписывает оболочку Windows 11 — заявлены -87,5% потребления ОЗУ и до 185x в поиске\"/><br /><br />Команда энтузиастов (Lemxy, HuhDept и Emin) выкатила на GitHub проект WinRust — неофициальную замену ключевых компонентов оболочки Windows 11 на Rust без .NET и Electron. <br /><br /><a href=\"https://www.goha.ru/winrust-perepisyvaet-obolochku-windows-11-zayavleny-875-potrebleniya-ozu-i-do-185x-v-poiske-ln7Yy1\">Читать дальше →</a>",
-                "pubDate": "Fri, 25 Dec 26 08:00:00 +0000"
-            },
-            {
-                "title": "Мошенники научились подделывать SSD WD_BLACK SN850X — обман раскрыли за две минуты",
-                "link": "https://www.goha.ru/moshenniki-nauchilis-poddelyvat-ssd-wdblack-sn850x-obman-raskryli-za-dve-minuty-d72nPP",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Be/oX/46VzPkFyVI.jpg\" alt=\"Мошенники научились подделывать SSD WD_BLACK SN850X — обман раскрыли за две минуты\"/><br /><br />Покупатель приобрел поддельный WD_BLACK SN850X на 4 ТБ за $221 и рассказал о трех способах выявления мошенничества при покупке SSD.<br /><br /><a href=\"https://www.goha.ru/moshenniki-nauchilis-poddelyvat-ssd-wdblack-sn850x-obman-raskryli-za-dve-minuty-d72nPP\">Читать дальше →</a>",
-                "pubDate": "Thu, 24 Dec 26 18:40:14 +0000"
-            },
-            {
-                "title": "ИИ SenseTime-Decision умеет играть в игры за вас, и этой модели не нужна дорогая видеокарта",
-                "link": "https://www.goha.ru/ii-sensetime-decision-umeet-igrat-v-igry-za-vas-i-etoj-modeli-ne-nuzhna-dorogaya-videokarta-dyYJA8",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:MZ/Ct/vsXgJmCTZf.jpg\" alt=\"ИИ SenseTime-Decision умеет играть в игры за вас, и этой модели не нужна дорогая видеокарта\"/><br /><br />Китайская компания SenseTime представила мультимодальную модель SenseNova-Decision-4B, построенную на базе Alibaba Qwen3.5-4B. <br /><br /><a href=\"https://www.goha.ru/ii-sensetime-decision-umeet-igrat-v-igry-za-vas-i-etoj-modeli-ne-nuzhna-dorogaya-videokarta-dyYJA8\">Читать дальше →</a>",
-                "pubDate": "Thu, 24 Dec 26 14:00:00 +0000"
             }
         ],
-        "updated": "2026-12-26T09:43:10+00:00"
+        "updated": "2026-12-26T16:14:07+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/industry",
         "title": "Индустрия - GoHa.Ru",
         "items": [
+            {
+                "title": "Очередная «студия одной игры» закрылась — Liquid Swords, автор Samson, всё",
+                "link": "https://www.goha.ru/ocherednaya-studiya-odnoj-igry-zakrylas-liquid-swords-avtor-samson-vsyo-lKLpVE",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:N4/kf/0gFE3Dj5LV.jpg\" alt=\"Очередная «студия одной игры» закрылась — Liquid Swords, автор Samson, всё\"/><br /><br />Шведская студия Liquid Swords, созданная сооснователем Avalanche Studios Кристофером Сундбергом, опубликовала праздничное прощание и подтвердила окончательное закрытие. <br /><br /><a href=\"https://www.goha.ru/ocherednaya-studiya-odnoj-igry-zakrylas-liquid-swords-avtor-samson-vsyo-lKLpVE\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 16:06:50 +0000"
+            },
+            {
+                "title": "Японские разработчики поделились планами на 2027 год",
+                "link": "https://www.goha.ru/yaponskie-razrabotchiki-podelilis-planami-na-2027-god-dDm9jV",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:D5/lF/sb3RA4cqbT.jpg\" alt=\"Японские разработчики поделились планами на 2027 год\"/><br /><br />Издание Famitsu спросило разнообразных японских разработчиков видеоигр о том, какие у них планы на 2027 год и опубликовало полученные результаты в виде большого материала<br /><br /><a href=\"https://www.goha.ru/yaponskie-razrabotchiki-podelilis-planami-na-2027-god-dDm9jV\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 15:00:00 +0000"
+            },
+            {
+                "title": "OpenAI показала, как ИИ помогает создавать игры",
+                "link": "https://www.goha.ru/openai-pokazala-kak-ii-pomogaet-sozdavat-igry-lrVW2D",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Bh/Vv/2a03sSLab6.jpg\" alt=\"OpenAI показала, как ИИ помогает создавать игры\"/><br /><br />OpenAI представила новый этап применения искусственного интеллекта в игровой разработке. Небольшая команда компании при помощи модели GPT-Ada создала два игровых проекта всего за две недели. Технология помогала создавать трёхмерные миры, персонажей, анимации, физику и игровые механики.<br /><br /><a href=\"https://www.goha.ru/openai-pokazala-kak-ii-pomogaet-sozdavat-igry-lrVW2D\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 11:14:50 +0000"
+            },
             {
                 "title": "Игрокам Fortnite выплатили еще более 48 миллионов долларов компенсаций",
                 "link": "https://www.goha.ru/igrokam-fortnite-vyplatili-eshhe-bolee-48-millionov-dollarov-kompensacij-ln7YwM",
@@ -668,9 +686,9 @@
                 "pubDate": "Fri, 25 Dec 26 18:00:00 +0000"
             },
             {
-                "title": "Вместо скупки студий Pearl Abyss сделает ставку на собственные команды",
+                "title": "Pearl Abyss сомневается в долгосрочной отдаче от покупки студий: глава компании хочет растить собственные команды на Blackspace Engine",
                 "link": "https://www.goha.ru/vmesto-skupki-studij-pearl-abyss-sdelaet-stavku-na-sobstvennye-komandy-xzBLXj",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:CO/Sp/V82oqHDnNC.jpg\" alt=\"Вместо скупки студий Pearl Abyss сделает ставку на собственные команды\"/><br /><br />Компания Pearl Abyss, известная по MMORPG Black Desert и приключенческому экшену Crimson Desert, намерена всерьез расширить собственное производство. <br /><br /><a href=\"https://www.goha.ru/vmesto-skupki-studij-pearl-abyss-sdelaet-stavku-na-sobstvennye-komandy-xzBLXj\">Читать дальше →</a>",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:CO/Sp/V82oqHDnNC.jpg\" alt=\"Pearl Abyss сомневается в долгосрочной отдаче от покупки студий: глава компании хочет растить собственные команды на Blackspace Engine\"/><br /><br />Компания Pearl Abyss, известная по MMORPG Black Desert и приключенческому экшену Crimson Desert, намерена всерьез расширить собственное производство. <br /><br /><a href=\"https://www.goha.ru/vmesto-skupki-studij-pearl-abyss-sdelaet-stavku-na-sobstvennye-komandy-xzBLXj\">Читать дальше →</a>",
                 "pubDate": "Fri, 25 Dec 26 15:00:00 +0000"
             },
             {
@@ -702,27 +720,9 @@
                 "link": "https://www.goha.ru/igrovoj-rynok-v-2026-godu-vyros-do-2169-milliarda-dollarov-itogi-gamesindustrybiz-l5Z2b3",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Co/tN/H4sYPrMTke.jpg\" alt=\"Игровой рынок в 2026 году вырос до 216,9 миллиарда долларов — итоги GamesIndustry.biz\"/><br /><br />Портал GamesIndustry.biz представил ежегодный отчет Year in Numbers 2026, объединив статистику Newzoo, Sensor Tower, Circana, Famitsu и Nielsen GfK.<br /><br /><a href=\"https://www.goha.ru/igrovoj-rynok-v-2026-godu-vyros-do-2169-milliarda-dollarov-itogi-gamesindustrybiz-l5Z2b3\">Читать дальше →</a>",
                 "pubDate": "Fri, 25 Dec 26 12:49:25 +0000"
-            },
-            {
-                "title": "В России в 2027 году упростят работу роутеров Wi-Fi 6E в диапазоне 6 ГГц",
-                "link": "https://www.goha.ru/v-rossii-v-2027-godu-uprostyat-rabotu-routerov-wi-fi-6e-v-diapazone-6-ggc-l9qZkp",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Mq/Bn/Y5yypLHmpq.jpg\" alt=\"В России в 2027 году упростят работу роутеров Wi-Fi 6E в диапазоне 6 ГГц\"/><br /><br />В России готовятся упростить использование беспроводного оборудования стандарта Wi-Fi 6E.<br /><br /><a href=\"https://www.goha.ru/v-rossii-v-2027-godu-uprostyat-rabotu-routerov-wi-fi-6e-v-diapazone-6-ggc-l9qZkp\">Читать дальше →</a>",
-                "pubDate": "Fri, 25 Dec 26 12:35:29 +0000"
-            },
-            {
-                "title": "Глава Capcom заявил, что компания не намерена заменять творческие задачи искусственным интеллектом",
-                "link": "https://www.goha.ru/glava-capcom-zayavil-chto-kompaniya-ne-namerena-zamenyat-tvorcheskie-zadachi-iskusstvennym-intellektom-4VepKw",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:DK/2q/hdC9J9uIJK.jpg\" alt=\"Глава Capcom заявил, что компания не намерена заменять творческие задачи искусственным интеллектом\"/><br /><br />Президент и операционный директор Capcom Харухиро Цуджимото в недавнем интервью агентству Kyodo News заявил, что «творческие задачи должны оставаться прерогативой людей»<br /><br /><a href=\"https://www.goha.ru/glava-capcom-zayavil-chto-kompaniya-ne-namerena-zamenyat-tvorcheskie-zadachi-iskusstvennym-intellektom-4VepKw\">Читать дальше →</a>",
-                "pubDate": "Fri, 25 Dec 26 11:00:00 +0000"
-            },
-            {
-                "title": "ИИ-инструменты Square Enix настолько хороши, что людям пора сменить свою роль",
-                "link": "https://www.goha.ru/ii-instrumenty-square-enix-nastolko-horoshi-chto-lyudyam-pora-smenit-svoyu-rol-lWowMJ",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Mn/Xs/1yqaXPJaZo.jpg\" alt=\"ИИ-инструменты Square Enix настолько хороши, что людям пора сменить свою роль\"/><br /><br />Ведущий программист подразделения Square Enix по разработке ИИ и игровых движков рассказал о растущем применении моделей искусственного интеллекта для контроля качества<br /><br /><a href=\"https://www.goha.ru/ii-instrumenty-square-enix-nastolko-horoshi-chto-lyudyam-pora-smenit-svoyu-rol-lWowMJ\">Читать дальше →</a>",
-                "pubDate": "Fri, 25 Dec 26 07:00:00 +0000"
             }
         ],
-        "updated": "2026-12-26T09:43:11+00:00"
+        "updated": "2026-12-26T16:14:07+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/media",
@@ -789,12 +789,18 @@
                 "pubDate": "Wed, 09 Dec 26 11:22:14 +0000"
             }
         ],
-        "updated": "2026-12-26T09:43:12+00:00"
+        "updated": "2026-12-26T16:14:08+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/mmorpg",
         "title": "MMORPG - GoHa.Ru",
         "items": [
+            {
+                "title": "Shroud of the Avatar продолжает ускоренно развиваться под чётким надзором ИИ",
+                "link": "https://www.goha.ru/shroud-of-the-avatar-prodolzhaet-uskorenno-razvivatsya-pod-chyotkim-nadzorom-ii-ljjG13",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:D5/eK/GbSyBwCxUB.jpg\" alt=\"Shroud of the Avatar продолжает ускоренно развиваться под чётким надзором ИИ\"/><br /><br />Для MMORPG Shroud of the Avatar: Forsaken Virtues вышло обновление 428, которое расширило игровые территории, добавило новые групповые испытания и внесло множество изменений в уже существующие локации.<br /><br /><a href=\"https://www.goha.ru/shroud-of-the-avatar-prodolzhaet-uskorenno-razvivatsya-pod-chyotkim-nadzorom-ii-ljjG13\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 12:02:05 +0000"
+            },
             {
                 "title": "Конец хайпа в WoW Forever: почему геймеры массово возвращаются в Retail World of Warcraft ",
                 "link": "https://www.goha.ru/konec-hajpa-v-wow-forever-pochemu-gejmery-massovo-vozvrashhayutsya-v-retail-world-of-warcraft-xRry1j",
@@ -808,9 +814,9 @@
                 "pubDate": "Sat, 26 Dec 26 06:00:00 +0000"
             },
             {
-                "title": "В Where Winds Meet вышло обновление 2.5.2 Blossoms in Bloom с картой Цзяннань",
+                "title": "В Where Winds Meet вышло обновление 2.5.2 Blossoms in Bloom с картой Цзяннань, Западным озером и новым мировым боссом",
                 "link": "https://www.goha.ru/v-where-winds-meet-vyshlo-obnovlenie-252-blossoms-in-bloom-s-kartoj-czyannan-dyYJDE",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BQ/J2/zZoNurRklf.jpg\" alt=\"В Where Winds Meet вышло обновление 2.5.2 Blossoms in Bloom с картой Цзяннань\"/><br /><br />В Where Winds Meet вышло обновление 2.5.2 Blossoms in Bloom, которое открывает для исследования регион Цзяннань и округ Уюэ.<br /><br /><a href=\"https://www.goha.ru/v-where-winds-meet-vyshlo-obnovlenie-252-blossoms-in-bloom-s-kartoj-czyannan-dyYJDE\">Читать дальше →</a>",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BQ/J2/zZoNurRklf.jpg\" alt=\"В Where Winds Meet вышло обновление 2.5.2 Blossoms in Bloom с картой Цзяннань, Западным озером и новым мировым боссом\"/><br /><br />В Where Winds Meet вышло обновление 2.5.2 Blossoms in Bloom, которое открывает для исследования регион Цзяннань и округ Уюэ.<br /><br /><a href=\"https://www.goha.ru/v-where-winds-meet-vyshlo-obnovlenie-252-blossoms-in-bloom-s-kartoj-czyannan-dyYJDE\">Читать дальше →</a>",
                 "pubDate": "Fri, 25 Dec 26 15:33:09 +0000"
             },
             {
@@ -848,15 +854,9 @@
                 "link": "https://www.goha.ru/blizzard-pobedila-inflyaciyu-v-world-of-warcraft-forever-zhestkimi-banami-l6VWgD",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:D2/wu/k1eVQuFIG0.jpg\" alt=\"Blizzard победила инфляцию в World of Warcraft: Forever жесткими банами\"/><br /><br />Спустя почти 2 месяца после запуска экономика World of Warcraft: Forever остается на удивление стабильной и доступной. На аукционе расходники, сумки и даже редкие рецепты продаются по низким ценам, поэтому их легко покупают игроки без долгого фарма золота. <br /><br /><a href=\"https://www.goha.ru/blizzard-pobedila-inflyaciyu-v-world-of-warcraft-forever-zhestkimi-banami-l6VWgD\">Читать дальше →</a>",
                 "pubDate": "Thu, 24 Dec 26 15:00:00 +0000"
-            },
-            {
-                "title": "Что известно о Project Ashlight — новой MMORPG от создателей отменённого порта New World Project Azoth",
-                "link": "https://www.goha.ru/chto-izvestno-o-project-ashlight-novoj-mmorpg-ot-sozdatelej-otmenyonnogo-porta-new-world-project-azoth-lKLpKN",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:MZ/Xk/SpmZHrpiVg.jpg\" alt=\"Что известно о Project Ashlight — новой MMORPG от создателей отменённого порта New World Project Azoth\"/><br /><br />Команда Project Ashlight, переключившаяся на разработку собственной игры после закрытия фанатского сервера New World, открыла официальный сайт и поделилась первыми деталями сеттинга. <br /><br /><a href=\"https://www.goha.ru/chto-izvestno-o-project-ashlight-novoj-mmorpg-ot-sozdatelej-otmenyonnogo-porta-new-world-project-azoth-lKLpKN\">Читать дальше →</a>",
-                "pubDate": "Thu, 24 Dec 26 13:36:23 +0000"
             }
         ],
-        "updated": "2026-12-26T09:43:12+00:00"
+        "updated": "2026-12-26T16:14:09+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/mobile-games",
@@ -923,12 +923,24 @@
                 "pubDate": "Tue, 15 Dec 26 13:16:30 +0000"
             }
         ],
-        "updated": "2026-12-26T09:43:13+00:00"
+        "updated": "2026-12-26T16:14:10+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/movies-tvshows",
         "title": "Кино и сериалы - GoHa.Ru",
         "items": [
+            {
+                "title": "Мама Ро выразила поддержку желанию «умереть дважды» небинарного чудовища в комментариях к сериалу «Гарри Поттер»",
+                "link": "https://www.goha.ru/mama-ro-vyrazila-podderzhku-zhelaniyu-umeret-dvazhdy-nebinarnogo-chudovishha-v-kommentariyah-k-serialu-garri-potter-doKrYA",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Nj/Wx/yLiWKIT6DT.jpg\" alt=\"Мама Ро выразила поддержку желанию «умереть дважды» небинарного чудовища в комментариях к сериалу «Гарри Поттер»\"/><br /><br />Премьера первых двух эпизодов нового сериала «Гарри Поттер» никого не оставила равнодушным. Создательница вселенной Джоан Роулинг поделилась впечатлениями в соцсетях после просмотра шоу вместе с семьей.<br /><br /><a href=\"https://www.goha.ru/mama-ro-vyrazila-podderzhku-zhelaniyu-umeret-dvazhdy-nebinarnogo-chudovishha-v-kommentariyah-k-serialu-garri-potter-doKrYA\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 13:39:30 +0000"
+            },
+            {
+                "title": "Критики, зрители и Роулинг оценили «Гарри Поттера»: 69/6,9 на Metacritic, а Паапа Эссьеду — актерище",
+                "link": "https://www.goha.ru/kritiki-zriteli-i-rouling-ocenili-garri-pottera-6969-na-metacritic-a-paapa-essedu-akterishhe-4808X0",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NX/YO/HQw7aW57Pr.jpg\" alt=\"Критики, зрители и Роулинг оценили «Гарри Поттера»: 69/6,9 на Metacritic, а Паапа Эссьеду — актерище\"/><br /><br />Итак, с премьеры сериала «Гарри Поттер и философский камень» прошли сутки, и пора подвести первые итоги. Оценки на агрегаторах еще будут колебаться по мере выхода оставшихся эпизодов, но пока картина такая.<br /><br /><a href=\"https://www.goha.ru/kritiki-zriteli-i-rouling-ocenili-garri-pottera-6969-na-metacritic-a-paapa-essedu-akterishhe-4808X0\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 13:07:00 +0000"
+            },
             {
                 "title": "Amazon отказалась от проката фильма «Искусственный интеллект» с Юрой Борисовым из-за сделки с OpenAI",
                 "link": "https://www.goha.ru/amazon-otkazalas-ot-prokata-filma-iskusstvennyj-intellekt-s-yuroj-borisovym-iz-za-sdelki-s-openai-l6VWqA",
@@ -976,94 +988,130 @@
                 "link": "https://www.goha.ru/ya-bolshe-ne-zhelayu-byt-garri-potterom-deniel-redkliff-ne-vernetsya-k-svoej-kultovoj-roli-dazhe-radi-brodveya-dN0pp8",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NG/LX/FDJ8VfeDKU.jpg\" alt=\"«Я больше не желаю быть Гарри Поттером»: Дэниел Рэдклифф не вернется к своей культовой роли даже ради Бродвея\"/><br /><br />Дэниел Рэдклифф прямо заявил, что не планирует возвращаться к роли Гарри Поттера в бродвейской постановке «Гарри Поттер и Проклятое дитя».<br /><br /><a href=\"https://www.goha.ru/ya-bolshe-ne-zhelayu-byt-garri-potterom-deniel-redkliff-ne-vernetsya-k-svoej-kultovoj-roli-dazhe-radi-brodveya-dN0pp8\">Читать дальше →</a>",
                 "pubDate": "Wed, 23 Dec 26 08:45:37 +0000"
-            },
-            {
-                "title": "Ушла легенда: Клинт Иствуд умер в возрасте 96 лет",
-                "link": "https://www.goha.ru/ushla-legenda-klint-istvud-ushel-v-vozraste-96-let-xgoXX6",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:MZ/Qo/r34PApP65U.jpg\" alt=\"Ушла легенда: Клинт Иствуд умер в возрасте 96 лет\"/><br /><br />Во вторник, 22 декабря 2026 года, в своем доме в калифорнийском Кармеле скончался актер, режиссер и продюсер Клинт Иствуд. <br /><br /><a href=\"https://www.goha.ru/ushla-legenda-klint-istvud-ushel-v-vozraste-96-let-xgoXX6\">Читать дальше →</a>",
-                "pubDate": "Wed, 23 Dec 26 08:20:25 +0000"
-            },
-            {
-                "title": "Первый трейлер фильма «Легенда о Зельде», в котором ожили Линк и Хайрул",
-                "link": "https://www.goha.ru/pervyj-trejler-filma-legenda-o-zelde-v-kotorom-ozhili-link-i-hajrul-ljjv06",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BC/1Z/lHVDTJkyWw.jpg\" alt=\"Первый трейлер фильма «Легенда о Зельде», в котором ожили Линк и Хайрул\"/><br /><br />40 лет фанаты культовой серии The Legend of Zelda этого ждали, и наконец по играм сняли фильм: Nintendo с Sony выпустили дебютный трейлер «Легенды о Зельде», готовясь к премьере 30 апреля 2027 года.<br /><br /><a href=\"https://www.goha.ru/pervyj-trejler-filma-legenda-o-zelde-v-kotorom-ozhili-link-i-hajrul-ljjv06\">Читать дальше →</a>",
-                "pubDate": "Tue, 22 Dec 26 14:17:09 +0000"
             }
         ],
-        "updated": "2026-12-26T09:43:14+00:00"
+        "updated": "2026-12-26T16:14:10+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/news",
         "title": "Новости - GoHa.Ru",
         "items": [
             {
-                "title": "Моддер превратил Xbox Series S в портативную консоль с AMOLED-экраном",
-                "link": "https://www.goha.ru/modder-prevratil-xbox-series-s-v-portativnuyu-konsol-s-amoled-ekranom-lMo3b5",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:CM/3Z/UnYnT9EV30.jpg\" alt=\"Моддер превратил Xbox Series S в портативную консоль с AMOLED-экраном\"/><br /><br />Энтузиаст с Reddit под ником wewillmakeitnow, ранее уже собиравший портативные версии PlayStation 4 Slim, потратил около семи месяцев на новый проект — переделку оригинальной Xbox Series S в полноценный портативный формат.<br /><br /><a href=\"https://www.goha.ru/modder-prevratil-xbox-series-s-v-portativnuyu-konsol-s-amoled-ekranom-lMo3b5\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 09:00:00 +0000"
+                "title": "Моддер снизил температуру RTX 5090 в ноутбуке Razer Blade 18 с 80°C до 50°C с помощью китайской СЖО",
+                "link": "https://www.goha.ru/modder-snizil-temperaturu-rtx-5090-v-noutbuke-razer-blade-18-s-80c-do-50c-s-pomoshhyu-kitajskoj-szho-xgoXLW",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Co/ws/7Ra7l20gvb.jpg\" alt=\"Моддер снизил температуру RTX 5090 в ноутбуке Razer Blade 18 с 80°C до 50°C с помощью китайской СЖО\"/><br /><br />Энтузиаст с Reddit под ником u/ernvm радикально решил проблему нагрева флагманского ноутбука Razer Blade 18 с видеокартой GeForce RTX 5090.<br /><br /><a href=\"https://www.goha.ru/modder-snizil-temperaturu-rtx-5090-v-noutbuke-razer-blade-18-s-80c-do-50c-s-pomoshhyu-kitajskoj-szho-xgoXLW\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 16:08:06 +0000"
             },
             {
-                "title": "Ananta в реальной жизни: свежий трейлер игры демонстрирует, как китайцы с радостью нарушают закон",
-                "link": "https://www.goha.ru/ananta-v-realnoj-zhizni-svezhij-trejler-igry-demonstriruet-kak-kitajcy-s-radostyu-narushayut-zakon-dYzp5a",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Ca/6U/oCyWDa0I8G.jpg\" alt=\"Ananta в реальной жизни: свежий трейлер игры демонстрирует, как китайцы с радостью нарушают закон\"/><br /><br />Студия Naked Rain и NetEase Games опубликовали четырехминутный ролик Ananta под названием «Всегда хотел это сделать». В нем живые сценки с актерами чередуются с геймплеем: бытовые неприятности людей герои решают в духе открытого мира.<br /><br /><a href=\"https://www.goha.ru/ananta-v-realnoj-zhizni-svezhij-trejler-igry-demonstriruet-kak-kitajcy-s-radostyu-narushayut-zakon-dYzp5a\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 08:44:38 +0000"
+                "title": "Очередная «студия одной игры» закрылась — Liquid Swords, автор Samson, всё",
+                "link": "https://www.goha.ru/ocherednaya-studiya-odnoj-igry-zakrylas-liquid-swords-avtor-samson-vsyo-lKLpVE",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:N4/kf/0gFE3Dj5LV.jpg\" alt=\"Очередная «студия одной игры» закрылась — Liquid Swords, автор Samson, всё\"/><br /><br />Шведская студия Liquid Swords, созданная сооснователем Avalanche Studios Кристофером Сундбергом, опубликовала праздничное прощание и подтвердила окончательное закрытие. <br /><br /><a href=\"https://www.goha.ru/ocherednaya-studiya-odnoj-igry-zakrylas-liquid-swords-avtor-samson-vsyo-lKLpVE\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 16:06:50 +0000"
             },
             {
-                "title": "Усталость от камер и реакции: почему Final Fantasy Resonance стала HD-2D и пошаговой классикой",
-                "link": "https://www.goha.ru/ustalost-ot-kamer-i-reakcii-pochemu-final-fantasy-resonance-stala-hd-2d-i-poshagovoj-klassikoj-dB0G2D",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Be/z1/Mw52rXJ4fu.jpg\" alt=\"Усталость от камер и реакции: почему Final Fantasy Resonance стала HD-2D и пошаговой классикой\"/><br /><br />Продюсер ролевой игры Final Fantasy Resonance Кэйсукэ Накасима объяснил, почему команда сознательно отказалась от современного тренда на полностью трехмерные экшены. <br /><br /><a href=\"https://www.goha.ru/ustalost-ot-kamer-i-reakcii-pochemu-final-fantasy-resonance-stala-hd-2d-i-poshagovoj-klassikoj-dB0G2D\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 08:27:03 +0000"
+                "title": "Коллаборация Torchlight: Infinite и Assassin’s Creed стартует 15 января 2027 года",
+                "link": "https://www.goha.ru/kollaboraciya-torchlight-infinite-i-assassins-creed-startuet-15-yanvarya-2027-goda-dXRpry",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Cr/JE/RBheQAbFZM.jpg\" alt=\"Коллаборация Torchlight: Infinite и Assassin’s Creed стартует 15 января 2027 года\"/><br /><br />Студия XD Games подтвердила точную дату запуска коллаборации Torchlight: Infinite с серией Assassin’s Creed. Совместное событие с Ubisoft стартует 14 января 2027 года одновременно с выходом сезона SS15. <br /><br /><a href=\"https://www.goha.ru/kollaboraciya-torchlight-infinite-i-assassins-creed-startuet-15-yanvarya-2027-goda-dXRpry\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 16:00:00 +0000"
             },
             {
-                "title": "Для Heroes of Might and Magic I3 выпустили рендерер HD-2D с трассировкой лучей и DLSS",
-                "link": "https://www.goha.ru/dlya-heroes-of-might-and-magic-i3-vypustili-renderer-hd-2d-s-trassirovkoj-luchej-i-dlss-l9qZzp",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Ca/VV/sLsJ2bKeXi.jpg\" alt=\"Для Heroes of Might and Magic I3 выпустили рендерер HD-2D с трассировкой лучей и DLSS\"/><br /><br />Энтузиаст flamacore выпустил бесплатный открытый рендерер Heroes III HD-2D для Heroes of Might and Magic III с дополнением Horn of the Abyss 1.8.1 и HD Mod.<br /><br /><a href=\"https://www.goha.ru/dlya-heroes-of-might-and-magic-i3-vypustili-renderer-hd-2d-s-trassirovkoj-luchej-i-dlss-l9qZzp\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 08:25:24 +0000"
+                "title": "Продажи Steam Deck в 2026 году обвалились в четыре раза — до 270 тысяч консолей",
+                "link": "https://www.goha.ru/prodazhi-steam-deck-v-2026-godu-obvalilis-v-chetyre-raza-do-270-tysyach-konsolej-xqZ250",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NJ/GA/l7ojdrPTpm.jpg\" alt=\"Продажи Steam Deck в 2026 году обвалились в четыре раза — до 270 тысяч консолей\"/><br /><br />Портал Boiling Steam опубликовал итоговый отчет о продажах Steam Deck за 2026 год, основанный на еженедельных чартах выручки Steam. <br /><br /><a href=\"https://www.goha.ru/prodazhi-steam-deck-v-2026-godu-obvalilis-v-chetyre-raza-do-270-tysyach-konsolej-xqZ250\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 15:54:42 +0000"
             },
             {
-                "title": "В Escape from Tarkov вышел новый промокод с набором снаряжения для UNTAR Control",
-                "link": "https://www.goha.ru/v-escape-from-tarkov-vyshel-novyj-promokod-s-naborom-snaryazheniya-dlya-untar-control-4Aw15W",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:DH/ER/Bu8pU32AYn.jpg\" alt=\"В Escape from Tarkov вышел новый промокод с набором снаряжения для UNTAR Control\"/><br /><br />На фоне запуска второго сезона UNTAR Control в Escape from Tarkov портал Insider Gaming опубликовал свежий промокод, который выдает бесплатный стартовый комплект снаряжения. Награду можно активировать для режимов PvE, PvP или сезонного PvP.<br /><br /><a href=\"https://www.goha.ru/v-escape-from-tarkov-vyshel-novyj-promokod-s-naborom-snaryazheniya-dlya-untar-control-4Aw15W\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 08:16:31 +0000"
+                "title": "Японские разработчики поделились планами на 2027 год",
+                "link": "https://www.goha.ru/yaponskie-razrabotchiki-podelilis-planami-na-2027-god-dDm9jV",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:D5/lF/sb3RA4cqbT.jpg\" alt=\"Японские разработчики поделились планами на 2027 год\"/><br /><br />Издание Famitsu спросило разнообразных японских разработчиков видеоигр о том, какие у них планы на 2027 год и опубликовало полученные результаты в виде большого материала<br /><br /><a href=\"https://www.goha.ru/yaponskie-razrabotchiki-podelilis-planami-na-2027-god-dDm9jV\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 15:00:00 +0000"
             },
             {
-                "title": "Успейте забрать Deathloop за 0 рублей — десятая тайная игра в Epic Games Store",
-                "link": "https://www.goha.ru/uspejte-zabrat-deathloop-za-0-rublej-desyataya-tajnaya-igra-v-epic-games-store-xLopDw",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:MZ/GL/P3QFAey0b3.jpg\" alt=\"Успейте забрать Deathloop за 0 рублей — десятая тайная игра в Epic Games Store\"/><br /><br />В Epic Games Store проходит десятая праздничная раздача 2026 года — до 19:00 сегодня можно бесплатно забрать стандартное издание шутера Deathloop от студии Arkane Lyon. <br /><br /><a href=\"https://www.goha.ru/uspejte-zabrat-deathloop-za-0-rublej-desyataya-tajnaya-igra-v-epic-games-store-xLopDw\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 08:01:40 +0000"
+                "title": "Для Star Wars: Knights of the Old Republic вышла полная русская озвучка от Mechanics VoiceOver и KotOR Russian Project ",
+                "link": "https://www.goha.ru/dlya-star-wars-knights-of-the-old-republic-vyshla-polnaya-russkaya-ozvuchka-ot-mechanics-voiceover-i-kotor-russian-project-dZ1p2v",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Bt/5V/3JaFJfB5JH.jpg\" alt=\"Для Star Wars: Knights of the Old Republic вышла полная русская озвучка от Mechanics VoiceOver и KotOR Russian Project \"/><br /><br />Культовая ролевая игра Star Wars: Knights of the Old Republic наконец получила полную русскую озвучку. Совместный релиз подготовили команды KotOR Russian Project и Mechanics VoiceOver спустя 16 лет после зарождения идеи и 3 года с момента полного перезапуска работы с нуля.<br /><br /><a href=\"https://www.goha.ru/dlya-star-wars-knights-of-the-old-republic-vyshla-polnaya-russkaya-ozvuchka-ot-mechanics-voiceover-i-kotor-russian-project-dZ1p2v\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 14:00:00 +0000"
             },
             {
-                "title": "В неофициальный ПК-порт Grand Theft Auto 6 добавили трассировку путей для максимального реализма освещения",
-                "link": "https://www.goha.ru/v-neoficialnyj-pk-port-grand-theft-auto-6-dobavili-trassirovku-putej-dlya-maksimalnogo-realizma-osveshheniya-lb2VwK",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:N4/oD/EF2RJI3A8N.jpg\" alt=\"В неофициальный ПК-порт Grand Theft Auto 6 добавили трассировку путей для максимального реализма освещения\"/><br /><br />Форк VIPT (ответвление неофициального ПК-порта Grand Theft Auto VI на базе ветки VODKA) получил экспериментальную трассировку пути. <br /><br /><a href=\"https://www.goha.ru/v-neoficialnyj-pk-port-grand-theft-auto-6-dobavili-trassirovku-putej-dlya-maksimalnogo-realizma-osveshheniya-lb2VwK\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 08:00:00 +0000"
+                "title": "Мама Ро выразила поддержку желанию «умереть дважды» небинарного чудовища в комментариях к сериалу «Гарри Поттер»",
+                "link": "https://www.goha.ru/mama-ro-vyrazila-podderzhku-zhelaniyu-umeret-dvazhdy-nebinarnogo-chudovishha-v-kommentariyah-k-serialu-garri-potter-doKrYA",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Nj/Wx/yLiWKIT6DT.jpg\" alt=\"Мама Ро выразила поддержку желанию «умереть дважды» небинарного чудовища в комментариях к сериалу «Гарри Поттер»\"/><br /><br />Премьера первых двух эпизодов нового сериала «Гарри Поттер» никого не оставила равнодушным. Создательница вселенной Джоан Роулинг поделилась впечатлениями в соцсетях после просмотра шоу вместе с семьей.<br /><br /><a href=\"https://www.goha.ru/mama-ro-vyrazila-podderzhku-zhelaniyu-umeret-dvazhdy-nebinarnogo-chudovishha-v-kommentariyah-k-serialu-garri-potter-doKrYA\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 13:39:30 +0000"
             },
             {
-                "title": "В Escape from Tarkov стартует второй сезон UNTAR Control: бункер, босс Поводырь и винтовки FAMAS и G3",
-                "link": "https://www.goha.ru/v-escape-from-tarkov-startuet-vtoroj-sezon-untar-control-bunker-boss-povodyr-i-vintovki-famas-i-g3-dJ0pZq",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NJ/2s/WmgWBdMnFX.jpg\" alt=\"В Escape from Tarkov стартует второй сезон UNTAR Control: бункер, босс Поводырь и винтовки FAMAS и G3\"/><br /><br />Battlestate Games выпускает масштабное обновление 1.4.0.0 для Escape from Tarkov, которое запускает второй сезон UNTAR Control. Вместе с основным шутером крупный патч 0.7.0 получает и Escape from Tarkov: Arena. <br /><br /><a href=\"https://www.goha.ru/v-escape-from-tarkov-startuet-vtoroj-sezon-untar-control-bunker-boss-povodyr-i-vintovki-famas-i-g3-dJ0pZq\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 07:59:38 +0000"
+                "title": "Критики, зрители и Роулинг оценили «Гарри Поттера»: 69/6,9 на Metacritic, а Паапа Эссьеду — актерище",
+                "link": "https://www.goha.ru/kritiki-zriteli-i-rouling-ocenili-garri-pottera-6969-na-metacritic-a-paapa-essedu-akterishhe-4808X0",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NX/YO/HQw7aW57Pr.jpg\" alt=\"Критики, зрители и Роулинг оценили «Гарри Поттера»: 69/6,9 на Metacritic, а Паапа Эссьеду — актерище\"/><br /><br />Итак, с премьеры сериала «Гарри Поттер и философский камень» прошли сутки, и пора подвести первые итоги. Оценки на агрегаторах еще будут колебаться по мере выхода оставшихся эпизодов, но пока картина такая.<br /><br /><a href=\"https://www.goha.ru/kritiki-zriteli-i-rouling-ocenili-garri-pottera-6969-na-metacritic-a-paapa-essedu-akterishhe-4808X0\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 13:07:00 +0000"
             },
             {
-                "title": "Конец хайпа в WoW Forever: почему геймеры массово возвращаются в Retail World of Warcraft ",
-                "link": "https://www.goha.ru/konec-hajpa-v-wow-forever-pochemu-gejmery-massovo-vozvrashhayutsya-v-retail-world-of-warcraft-xRry1j",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:D5/al/jeoVwpuXgj.jpg\" alt=\"Конец хайпа в WoW Forever: почему геймеры массово возвращаются в Retail World of Warcraft \"/><br /><br />После рекордного запуска World of Warcraft: Forever первый восторг постепенно утихает, и часть игроков возвращается в современную WoW Midnight. <br /><br /><a href=\"https://www.goha.ru/konec-hajpa-v-wow-forever-pochemu-gejmery-massovo-vozvrashhayutsya-v-retail-world-of-warcraft-xRry1j\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 07:56:24 +0000"
+                "title": "Шалость удалась: мем про «Госрасстрел» вызвал жжение у властей, а Мизулина предупредила о статье УК и сборе данных",
+                "link": "https://www.goha.ru/shalost-udalas-mem-pro-gosrasstrel-vyzval-zhzhenie-u-vlasej-a-mizulina-predupredila-o-state-uk-i-sbore-dannyh-dpP5rE",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NG/VL/9ruK0dzilX.jpg\" alt=\"Шалость удалась: мем про «Госрасстрел» вызвал жжение у властей, а Мизулина предупредила о статье УК и сборе данных\"/><br /><br />В российском сегменте сети завирусился пародийный мем о записи граждан на «расстрел» через электронный портал. <br /><br /><a href=\"https://www.goha.ru/shalost-udalas-mem-pro-gosrasstrel-vyzval-zhzhenie-u-vlasej-a-mizulina-predupredila-o-state-uk-i-sbore-dannyh-dpP5rE\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 12:50:49 +0000"
             },
             {
-                "title": "Минцифры предложило обязательную предустановку российских ИИ-помощников на смартфоны",
-                "link": "https://www.goha.ru/mincifry-predlozhilo-obyazatelnuyu-predustanovku-rossijskih-ii-pomoshhnikov-na-smartfony-4VepBa",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Ca/Nu/k0VbvAJ0SV.jpg\" alt=\"Минцифры предложило обязательную предустановку российских ИИ-помощников на смартфоны\"/><br /><br />Минцифры России подготовило проект постановления правительства о включении российских ИИ-помощников в перечень обязательного ПО для предустановки на смартфоны.<br /><br /><a href=\"https://www.goha.ru/mincifry-predlozhilo-obyazatelnuyu-predustanovku-rossijskih-ii-pomoshhnikov-na-smartfony-4VepBa\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 07:52:48 +0000"
+                "title": "The Binding of Isaac: Rebirth получила рождественское обновление с подарком для участников ежедневного испытания",
+                "link": "https://www.goha.ru/the-binding-of-isaac-rebirth-poluchila-rozhdestvenskoe-obnovlenie-s-podarkom-dlya-uchastnikov-ezhednevnogo-ispytaniya-lPvyXb",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Mn/iz/0mg06pB44S.jpg\" alt=\"The Binding of Isaac: Rebirth получила рождественское обновление с подарком для участников ежедневного испытания\"/><br /><br />Разработчики The Binding of Isaac: Rebirth выпустили праздничное обновление, которое исправляет многочисленные ошибки и вносит небольшие изменения в игровые механики. <br /><br /><a href=\"https://www.goha.ru/the-binding-of-isaac-rebirth-poluchila-rozhdestvenskoe-obnovlenie-s-podarkom-dlya-uchastnikov-ezhednevnogo-ispytaniya-lPvyXb\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 12:19:18 +0000"
             }
         ],
-        "updated": "2026-12-26T09:43:15+00:00"
+        "updated": "2026-12-26T16:14:11+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/videogames",
         "title": "Видеоигры - GoHa.Ru",
         "items": [
             {
+                "title": "Коллаборация Torchlight: Infinite и Assassin’s Creed стартует 15 января 2027 года",
+                "link": "https://www.goha.ru/kollaboraciya-torchlight-infinite-i-assassins-creed-startuet-15-yanvarya-2027-goda-dXRpry",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Cr/JE/RBheQAbFZM.jpg\" alt=\"Коллаборация Torchlight: Infinite и Assassin’s Creed стартует 15 января 2027 года\"/><br /><br />Студия XD Games подтвердила точную дату запуска коллаборации Torchlight: Infinite с серией Assassin’s Creed. Совместное событие с Ubisoft стартует 14 января 2027 года одновременно с выходом сезона SS15. <br /><br /><a href=\"https://www.goha.ru/kollaboraciya-torchlight-infinite-i-assassins-creed-startuet-15-yanvarya-2027-goda-dXRpry\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 16:00:00 +0000"
+            },
+            {
+                "title": "Для Star Wars: Knights of the Old Republic вышла полная русская озвучка от Mechanics VoiceOver и KotOR Russian Project ",
+                "link": "https://www.goha.ru/dlya-star-wars-knights-of-the-old-republic-vyshla-polnaya-russkaya-ozvuchka-ot-mechanics-voiceover-i-kotor-russian-project-dZ1p2v",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Bt/5V/3JaFJfB5JH.jpg\" alt=\"Для Star Wars: Knights of the Old Republic вышла полная русская озвучка от Mechanics VoiceOver и KotOR Russian Project \"/><br /><br />Культовая ролевая игра Star Wars: Knights of the Old Republic наконец получила полную русскую озвучку. Совместный релиз подготовили команды KotOR Russian Project и Mechanics VoiceOver спустя 16 лет после зарождения идеи и 3 года с момента полного перезапуска работы с нуля.<br /><br /><a href=\"https://www.goha.ru/dlya-star-wars-knights-of-the-old-republic-vyshla-polnaya-russkaya-ozvuchka-ot-mechanics-voiceover-i-kotor-russian-project-dZ1p2v\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 14:00:00 +0000"
+            },
+            {
+                "title": "The Binding of Isaac: Rebirth получила рождественское обновление с подарком для участников ежедневного испытания",
+                "link": "https://www.goha.ru/the-binding-of-isaac-rebirth-poluchila-rozhdestvenskoe-obnovlenie-s-podarkom-dlya-uchastnikov-ezhednevnogo-ispytaniya-lPvyXb",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Mn/iz/0mg06pB44S.jpg\" alt=\"The Binding of Isaac: Rebirth получила рождественское обновление с подарком для участников ежедневного испытания\"/><br /><br />Разработчики The Binding of Isaac: Rebirth выпустили праздничное обновление, которое исправляет многочисленные ошибки и вносит небольшие изменения в игровые механики. <br /><br /><a href=\"https://www.goha.ru/the-binding-of-isaac-rebirth-poluchila-rozhdestvenskoe-obnovlenie-s-podarkom-dlya-uchastnikov-ezhednevnogo-ispytaniya-lPvyXb\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 12:19:18 +0000"
+            },
+            {
+                "title": "Что известно о The Duskbloods от FromSoftware на данный момент",
+                "link": "https://www.goha.ru/chto-izvestno-o-the-duskbloods-ot-fromsoftware-na-dannyj-moment-la5Z8y",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NV/4H/h9u0T57P0h.jpg\" alt=\"Что известно о The Duskbloods от FromSoftware на данный момент\"/><br /><br />The Duskbloods — многопользовательский экшен, который станет эксклюзивом Nintendo Switch 2. Игра выйдет 18 марта 2027 года и предложит сражения между восемью участниками, сочетая PvP с противостоянием компьютерным противникам.<br /><br /><a href=\"https://www.goha.ru/chto-izvestno-o-the-duskbloods-ot-fromsoftware-na-dannyj-moment-la5Z8y\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 12:14:41 +0000"
+            },
+            {
+                "title": "Каникулы Кафки и Зарянки в свежем анимационном видео Zenless Zone Zero",
+                "link": "https://www.goha.ru/kanikuly-kafki-i-zaryanki-v-svezhem-animacionnom-video-zenless-zone-zero-ln7YBM",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Bh/Km/NUIraIuXM4.jpg\" alt=\"Каникулы Кафки и Зарянки в свежем анимационном видео Zenless Zone Zero\"/><br /><br />Разработчики Zenless Zone Zero опубликовали анимационное видео, которое посвящено каникулам Кафки и Зарянки в Нью-Эриду<br /><br /><a href=\"https://www.goha.ru/kanikuly-kafki-i-zaryanki-v-svezhem-animacionnom-video-zenless-zone-zero-ln7YBM\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 12:00:00 +0000"
+            },
+            {
+                "title": "В Going Medieval добавили лошадей, верховой бой и скрещивание животных",
+                "link": "https://www.goha.ru/v-going-medieval-dobavili-loshadej-verhovoj-boj-i-skreshhivanie-zhivotnyh-dQYpzp",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:CL/vt/HyrZMjhoIW.jpg\" alt=\"В Going Medieval добавили лошадей, верховой бой и скрещивание животных\"/><br /><br />Средневековая колония в Going Medieval наконец обзавелась лошадьми. Разработчики выпустили масштабное обновление 1.3.01 в экспериментальной ветке Steam, которое не только добавляет верховых животных, но и заметно расширяет механику управления поселением, строительства и боевых столкновений.<br /><br /><a href=\"https://www.goha.ru/v-going-medieval-dobavili-loshadej-verhovoj-boj-i-skreshhivanie-zhivotnyh-dQYpzp\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 11:45:03 +0000"
+            },
+            {
+                "title": "В Once Human усилят три недооценённых оружия ",
+                "link": "https://www.goha.ru/v-once-human-usilyat-tri-nedoocenyonnyh-oruzhiya-d2yYZ5",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Bt/5O/IW8GR5beho.jpg\" alt=\"В Once Human усилят три недооценённых оружия \"/><br /><br />Разработчики Once Human готовят масштабную корректировку баланса сразу трёх видов оружия. HAMR – Brahminy станет надёжнее использовать рикошеты, MPS7 – Outer Space получит более мощные электрические атаки, а ACS12 – Pyroclasm Starter превратится в более мобильный огнемётный дробовик.<br /><br /><a href=\"https://www.goha.ru/v-once-human-usilyat-tri-nedoocenyonnyh-oruzhiya-d2yYZ5\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 11:40:45 +0000"
+            },
+            {
+                "title": "Active Matter продолжает удерживать игроков и радует новым трейлером",
+                "link": "https://www.goha.ru/active-matter-prodolzhaet-uderzhivat-igrokov-i-raduet-novym-trejlerom-l5Z2R3",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Be/e3/kICOkTpgEj.jpg\" alt=\"Active Matter продолжает удерживать игроков и радует новым трейлером\"/><br /><br />Агентство опубликовало новый геймплейный трейлер Active Matter и поздравило оперативников с наступающим 2027 годом. Разработчики пожелали игрокам удачных рейдов, богатой добычи и успешного возвращения из нестабильных зон.<br /><br /><a href=\"https://www.goha.ru/active-matter-prodolzhaet-uderzhivat-igrokov-i-raduet-novym-trejlerom-l5Z2R3\">Читать дальше →</a>",
+                "pubDate": "Sat, 26 Dec 26 11:21:27 +0000"
+            },
+            {
                 "title": "Ananta в реальной жизни: свежий трейлер игры демонстрирует, как китайцы с радостью нарушают закон",
                 "link": "https://www.goha.ru/ananta-v-realnoj-zhizni-svezhij-trejler-igry-demonstriruet-kak-kitajcy-s-radostyu-narushayut-zakon-dYzp5a",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Ca/6U/oCyWDa0I8G.jpg\" alt=\"Ananta в реальной жизни: свежий трейлер игры демонстрирует, как китайцы с радостью нарушают закон\"/><br /><br />Студия Naked Rain и NetEase Games опубликовали четырехминутный ролик Ananta под названием «Всегда хотел это сделать». В нем живые сценки с актерами чередуются с геймплеем: бытовые неприятности людей герои решают в духе открытого мира.<br /><br /><a href=\"https://www.goha.ru/ananta-v-realnoj-zhizni-svezhij-trejler-igry-demonstriruet-kak-kitajcy-s-radostyu-narushayut-zakon-dYzp5a\">Читать дальше →</a>",
@@ -1074,62 +1122,32 @@
                 "link": "https://www.goha.ru/ustalost-ot-kamer-i-reakcii-pochemu-final-fantasy-resonance-stala-hd-2d-i-poshagovoj-klassikoj-dB0G2D",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Be/z1/Mw52rXJ4fu.jpg\" alt=\"Усталость от камер и реакции: почему Final Fantasy Resonance стала HD-2D и пошаговой классикой\"/><br /><br />Продюсер ролевой игры Final Fantasy Resonance Кэйсукэ Накасима объяснил, почему команда сознательно отказалась от современного тренда на полностью трехмерные экшены. <br /><br /><a href=\"https://www.goha.ru/ustalost-ot-kamer-i-reakcii-pochemu-final-fantasy-resonance-stala-hd-2d-i-poshagovoj-klassikoj-dB0G2D\">Читать дальше →</a>",
                 "pubDate": "Sat, 26 Dec 26 08:27:03 +0000"
-            },
-            {
-                "title": "Для Heroes of Might and Magic I3 выпустили рендерер HD-2D с трассировкой лучей и DLSS",
-                "link": "https://www.goha.ru/dlya-heroes-of-might-and-magic-i3-vypustili-renderer-hd-2d-s-trassirovkoj-luchej-i-dlss-l9qZzp",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Ca/VV/sLsJ2bKeXi.jpg\" alt=\"Для Heroes of Might and Magic I3 выпустили рендерер HD-2D с трассировкой лучей и DLSS\"/><br /><br />Энтузиаст flamacore выпустил бесплатный открытый рендерер Heroes III HD-2D для Heroes of Might and Magic III с дополнением Horn of the Abyss 1.8.1 и HD Mod.<br /><br /><a href=\"https://www.goha.ru/dlya-heroes-of-might-and-magic-i3-vypustili-renderer-hd-2d-s-trassirovkoj-luchej-i-dlss-l9qZzp\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 08:25:24 +0000"
-            },
-            {
-                "title": "В Escape from Tarkov вышел новый промокод с набором снаряжения для UNTAR Control",
-                "link": "https://www.goha.ru/v-escape-from-tarkov-vyshel-novyj-promokod-s-naborom-snaryazheniya-dlya-untar-control-4Aw15W",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:DH/ER/Bu8pU32AYn.jpg\" alt=\"В Escape from Tarkov вышел новый промокод с набором снаряжения для UNTAR Control\"/><br /><br />На фоне запуска второго сезона UNTAR Control в Escape from Tarkov портал Insider Gaming опубликовал свежий промокод, который выдает бесплатный стартовый комплект снаряжения. Награду можно активировать для режимов PvE, PvP или сезонного PvP.<br /><br /><a href=\"https://www.goha.ru/v-escape-from-tarkov-vyshel-novyj-promokod-s-naborom-snaryazheniya-dlya-untar-control-4Aw15W\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 08:16:31 +0000"
-            },
-            {
-                "title": "Успейте забрать Deathloop за 0 рублей — десятая тайная игра в Epic Games Store",
-                "link": "https://www.goha.ru/uspejte-zabrat-deathloop-za-0-rublej-desyataya-tajnaya-igra-v-epic-games-store-xLopDw",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:MZ/GL/P3QFAey0b3.jpg\" alt=\"Успейте забрать Deathloop за 0 рублей — десятая тайная игра в Epic Games Store\"/><br /><br />В Epic Games Store проходит десятая праздничная раздача 2026 года — до 19:00 сегодня можно бесплатно забрать стандартное издание шутера Deathloop от студии Arkane Lyon. <br /><br /><a href=\"https://www.goha.ru/uspejte-zabrat-deathloop-za-0-rublej-desyataya-tajnaya-igra-v-epic-games-store-xLopDw\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 08:01:40 +0000"
-            },
-            {
-                "title": "В неофициальный ПК-порт Grand Theft Auto 6 добавили трассировку путей для максимального реализма освещения",
-                "link": "https://www.goha.ru/v-neoficialnyj-pk-port-grand-theft-auto-6-dobavili-trassirovku-putej-dlya-maksimalnogo-realizma-osveshheniya-lb2VwK",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:N4/oD/EF2RJI3A8N.jpg\" alt=\"В неофициальный ПК-порт Grand Theft Auto 6 добавили трассировку путей для максимального реализма освещения\"/><br /><br />Форк VIPT (ответвление неофициального ПК-порта Grand Theft Auto VI на базе ветки VODKA) получил экспериментальную трассировку пути. <br /><br /><a href=\"https://www.goha.ru/v-neoficialnyj-pk-port-grand-theft-auto-6-dobavili-trassirovku-putej-dlya-maksimalnogo-realizma-osveshheniya-lb2VwK\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 08:00:00 +0000"
-            },
-            {
-                "title": "В Escape from Tarkov стартует второй сезон UNTAR Control: бункер, босс Поводырь и винтовки FAMAS и G3",
-                "link": "https://www.goha.ru/v-escape-from-tarkov-startuet-vtoroj-sezon-untar-control-bunker-boss-povodyr-i-vintovki-famas-i-g3-dJ0pZq",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NJ/2s/WmgWBdMnFX.jpg\" alt=\"В Escape from Tarkov стартует второй сезон UNTAR Control: бункер, босс Поводырь и винтовки FAMAS и G3\"/><br /><br />Battlestate Games выпускает масштабное обновление 1.4.0.0 для Escape from Tarkov, которое запускает второй сезон UNTAR Control. Вместе с основным шутером крупный патч 0.7.0 получает и Escape from Tarkov: Arena. <br /><br /><a href=\"https://www.goha.ru/v-escape-from-tarkov-startuet-vtoroj-sezon-untar-control-bunker-boss-povodyr-i-vintovki-famas-i-g3-dJ0pZq\">Читать дальше →</a>",
-                "pubDate": "Sat, 26 Dec 26 07:59:38 +0000"
-            },
-            {
-                "title": "RPG Alaloth: Champions of The Four Kingdoms готовится к выходу на консолях — Xbox уже одобрила игру",
-                "link": "https://www.goha.ru/rpg-alaloth-champions-of-the-four-kingdoms-gotovitsya-k-vyhodu-na-konsolyah-xbox-uzhe-odobrila-igru-dDm9OV",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:C7/lO/DAP4BsYfje.jpg\" alt=\"RPG Alaloth: Champions of The Four Kingdoms готовится к выходу на консолях — Xbox уже одобрила игру\"/><br /><br />Разработчики Alaloth: Champions of The Four Kingdoms подвели итоги года и поделились планами на 2027-й. Главной новостью стало продвижение консольных версий: игра успешно прошла сертификацию Xbox, а команда теперь готовит релизы для PlayStation 5 и Nintendo Switch.<br /><br /><a href=\"https://www.goha.ru/rpg-alaloth-champions-of-the-four-kingdoms-gotovitsya-k-vyhodu-na-konsolyah-xbox-uzhe-odobrila-igru-dDm9OV\">Читать дальше →</a>",
-                "pubDate": "Fri, 25 Dec 26 19:00:00 +0000"
-            },
-            {
-                "title": "Escape from Tarkov: Arena получит собственный Expansion Hub с общими TarCoins",
-                "link": "https://www.goha.ru/escape-from-tarkov-arena-poluchit-sobstvennyj-expansion-hub-s-obshhimi-tarcoins-lWowbD",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Cr/NR/Ah1DEYxA60.jpg\" alt=\"Escape from Tarkov: Arena получит собственный Expansion Hub с общими TarCoins\"/><br /><br />Студия Battlestate Games объявила, что сессионный шутер Escape from Tarkov: Arena получит собственный внутриигровой магазин Expansion Hub. <br /><br /><a href=\"https://www.goha.ru/escape-from-tarkov-arena-poluchit-sobstvennyj-expansion-hub-s-obshhimi-tarcoins-lWowbD\">Читать дальше →</a>",
-                "pubDate": "Fri, 25 Dec 26 17:00:00 +0000"
-            },
-            {
-                "title": "Wuthering Waves обвиняют в плагиате анимации из Fate/stay night",
-                "link": "https://www.goha.ru/wuthering-waves-obvinyayut-v-plagiate-animacii-iz-fatestay-night-d72nwq",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BB/xS/lkWuWLghEh.jpg\" alt=\"Wuthering Waves обвиняют в плагиате анимации из Fate/stay night\"/><br /><br />Вокруг крупного обновления Wuthering Waves 4.0 разгорелся скандал: пользователи Reddit обратили внимание на поразительное сходство одного из эффектов в новой катсцене «Onwards to the New Federation» с культовой анимацией небесного фантазма Арчера Rho Aias из Fate/stay night.<br /><br /><a href=\"https://www.goha.ru/wuthering-waves-obvinyayut-v-plagiate-animacii-iz-fatestay-night-d72nwq\">Читать дальше →</a>",
-                "pubDate": "Fri, 25 Dec 26 15:10:06 +0000"
             }
         ],
-        "updated": "2026-12-26T09:43:15+00:00"
+        "updated": "2026-12-26T16:14:12+00:00"
     },
     {
         "source": "https://www.igromania.ru/rss/news.rss",
         "title": "Kanobu.ru: пульс",
         "items": [
+            {
+                "title": "Unbeatable можно бесплатно забрать в Epic Games Store",
+                "link": "https://www.igromania.ru/news/171006/unbeatable-mozhno-besplatno-zabrat-v-epic-games-store/",
+                "description": "Музыкальное приключение Unbeatable (2025) стало новой бесплатной игрой в Epic Games Store. Забрать её можно в течение суток, в том числе из России. А завтра здесь откроется новая «тайная игра».",
+                "pubDate": "Sat, 26 Dec 2026 19:09:32 +0300"
+            },
+            {
+                "title": "Стоящая за Samson — боевиком «в духе GTA 4» соавтора Just Cause и Mad Max — студия закрыла двери",
+                "link": "https://www.igromania.ru/news/171005/stoyaschaya-za-samson-boevikom-v-duhe-gta-4-soavtora-just-cause-i-mad-max-studiya-zakryila-dveri/",
+                "description": "Соавтор игр Just Cause и Mad Max Кристофер Сандберг объявил в соцсетях, что его студия Liquid Swords официально закрыла свои двери. О том, что она обанкротилась стало известно ещё в октябре.",
+                "pubDate": "Sat, 26 Dec 2026 13:22:00 +0300"
+            },
+            {
+                "title": "Создатели Silent Hill: Townfall опубликовали скриншот с гномом и пообещали «особый подарок»",
+                "link": "https://www.igromania.ru/news/171004/sozdateli-silent-hill-townfall-opublikovali-skrinshot-s-gnomom-i-poobeschali-osobyij-podarok/",
+                "description": "Konami, Annapurna Interactive и Screen Burn, похоже, тизерят праздничный сюрприз в Silent Hill: Townfall.",
+                "pubDate": "Sat, 26 Dec 2026 12:57:17 +0300"
+            },
             {
                 "title": "Capcom усердно работает над тем, чтобы Resident Evil Veronica «понравилась каждому»",
                 "link": "https://www.igromania.ru/news/171003/capcom-userdno-rabotaet-nad-tem-chtobyi-resident-evil-veronica-ponravilas-kazhdomu/",
@@ -1171,94 +1189,76 @@
                 "link": "https://www.igromania.ru/news/170996/dlya-fatal-fury-city-of-the-wolves-predstavili-novyih-pretendentov-iz-savage-reign-i-burning-fight/",
                 "description": "SNK продолжает представлять потенциальных бойцов, которые могут пополнить ростер Fatal Fury: City of the Wolves в 2027 году. В свежем ролике показали персонажей из серий Savage Reign и Burning Fight.",
                 "pubDate": "Sat, 26 Dec 2026 10:12:00 +0300"
-            },
-            {
-                "title": "Создатели экшена Ananta в духе «аниме-GTA» показали геймплей, напоминающий Watch Dogs",
-                "link": "https://www.igromania.ru/news/170995/sozdateli-ekshena-ananta-v-duhe-anime-gta-pokazali-gejmplej-napominayuschij-watch-dogs/",
-                "description": "NetEase Games опубликовала новый промо-ролик своего амбициозного ролевого экшена Ananta. В нём показали новый игровой процесс, который демонстрирует механику хакерства.",
-                "pubDate": "Sat, 26 Dec 2026 09:46:00 +0300"
-            },
-            {
-                "title": "В Roblox раздают новогодние подарки: как забрать бесплатные награды",
-                "link": "https://www.igromania.ru/news/170999/v-roblox-razdayut-novogodnie-podarki-kak-zabrat-besplatnyie-nagradyi/",
-                "description": "До 31 декабря в Roblox проходит праздничное событие Giftsplosion, посвященное обмену подарками между пользователями платформы.",
-                "pubDate": "Sat, 26 Dec 2026 09:25:00 +0300"
-            },
-            {
-                "title": "Создатели Dark Souls и Elden Ring представили новый промо-арт The Duskbloods с музеем",
-                "link": "https://www.igromania.ru/news/170994/sozdateli-dark-souls-i-elden-ring-predstavili-novyij-promo-art-the-duskbloods-s-muzeem/",
-                "description": "FromSoftware опубликовала новый атмосферный промо-арт The Duskbloods, грядущего многопользовательского ролевого PvPvE-экшена.",
-                "pubDate": "Sat, 26 Dec 2026 09:06:00 +0300"
             }
         ],
-        "updated": "2026-12-26T09:43:17+00:00"
+        "updated": "2026-12-26T16:14:13+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/football/se/",
         "title": "Спорт-Экспресс. Футбол",
         "items": [
             {
-                "title": "AS: Винисиус готов рассмотреть предложения об уходе из «Реала» зимой",
-                "link": "https://www.sport-express.ru/football/spain/news/as-vinisius-gotov-rassmotret-predlozheniya-ob-uhode-iz-reala-zimoy-2490019/",
-                "description": "Нападающий мадридского «Реала» Винисиус Жуниор готов рассмотреть предложения о переходе в другой клуб в зимнее трансферное окно, сообщает AS.",
-                "pubDate": "Sat, 26 Dec 2026 12:31:00 +0300"
+                "title": "Бывший защитник «Волги» Годфри Биток Стефен умер в возрасте 26 лет",
+                "link": "https://www.sport-express.ru/football/foreign/news/byvshiy-zaschitnik-volgi-godfri-bitok-stefen-umer-v-vozraste-26-let-2490128/",
+                "description": "Бывший защитник ульяновской «Волги» и сборной Нигерии до 23 лет Годфри Биток Стефен умер в возрасте 26 лет.",
+                "pubDate": "Sat, 26 Dec 2026 18:52:00 +0300"
             },
             {
-                "title": "Де Дзерби — о трансферах «Тоттенхэма»: «Чтобы конкурировать в этой лиге, нужно тратить деньги»",
-                "link": "https://www.sport-express.ru/football/england/news/de-dzerbi-o-transferah-tottenhema-chtoby-konkurirovat-v-etoy-lige-nuzhno-tratit-dengi-2490015/",
-                "description": "Главный тренер «Тоттенхэма» Роберто Де Дзерби высказался о необходимости усиления состава в январе.",
-                "pubDate": "Sat, 26 Dec 2026 12:02:00 +0300"
+                "title": "В «Ботафого» назвали сумму, за которую отпустят Данило в «Динамо»",
+                "link": "https://www.sport-express.ru/football/rfpl/news/v-botafogo-nazvali-summu-za-kotoruyu-otpustyat-danilo-v-dinamo-2490126/",
+                "description": "Как сообщил «СЭ» источник в бразильском «Ботафого», клуб пока не получал официальных предложений от «Динамо» по полузащитнику Данило.",
+                "pubDate": "Sat, 26 Dec 2026 18:48:00 +0300"
             },
             {
-                "title": "Соболенко опередила Роналду и Месси в рейтинге коммерческой привлекательности спортсменов",
-                "link": "https://www.sport-express.ru/tennis/wta/news/arina-sobolenko-vozglavila-reyting-kommercheskoy-privlekatelnosti-sportsmenov-v-2026-godu-po-versii-sportspro-2490014/",
-                "description": "Третья ракетка мира Арина Соболенко заняла первое место в рейтинге самых коммерчески привлекательных спортсменов 2026 года, опубликованном изданием SportsPro 27 октября. 28-летняя белоруска набрала 80,95 балла из 100 возможных.",
-                "pubDate": "Sat, 26 Dec 2026 11:57:00 +0300"
+                "title": "Диогу Кошта: «Мы были бы очень рады возвращению Роналду в сборную Португалии»",
+                "link": "https://www.sport-express.ru/football/foreign/news/diogu-koshta-my-byli-by-ochen-rady-vozvrascheniyu-ronaldu-v-sbornuyu-portugalii-2490122/",
+                "description": "Вратарь «Порту» и сборной Португалии Диогу Кошта заявил, что игроки национальной команды были бы рады возвращению нападающего Криштиану Роналду.",
+                "pubDate": "Sat, 26 Dec 2026 18:30:01 +0300"
             },
             {
-                "title": "Александр-Арнолд останется в «Реале» в зимнее трансферное окно",
-                "link": "https://www.sport-express.ru/football/spain/news/aleksandr-arnold-ostanetsya-v-reale-v-zimnee-transfernoe-okno-2490013/",
-                "description": "Защитник «Реала» Трент Александр-Арнолд не покинет мадридский клуб в январе, сообщает инсайдер Фабрицио Романо.",
-                "pubDate": "Sat, 26 Dec 2026 11:51:00 +0300"
+                "title": "«Халл Сити» — «Ливерпуль»: во сколько начало матча чемпионата Англии",
+                "link": "https://www.sport-express.ru/football/news/hall-siti-liverpul-vo-skolko-nachalo-matcha-apl-gde-smotret-translyaciyu-26-dekabrya-2026-2490031/",
+                "description": "«Ливерпуль» сыграет на выезде с «Халлом» в матче 17-го тура чемпионата Англии 26 декабря.",
+                "pubDate": "Sat, 26 Dec 2026 18:30:00 +0300"
             },
             {
-                "title": "В «Галатасарае» сообщили о расследовании УЕФА из-за пропалестинских баннеров",
-                "link": "https://www.sport-express.ru/football/turkey/news/v-galatasarae-soobschili-o-rassledovanii-uefa-iz-za-propalestinskih-bannerov-2490011/",
-                "description": "Президент «Галатасарая» Дурсун Озбек сообщил о начале расследования Союза европейских футбольных ассоциаций (УЕФА) в отношении стамбульского клуба. Поводом для этого стали баннеры в поддержку Палестины и сектора Газа на матчах Лиги чемпионов.",
-                "pubDate": "Sat, 26 Dec 2026 11:26:00 +0300"
+                "title": "Сатпаев отметился первым результативным действием в Англии",
+                "link": "https://www.sport-express.ru/football/england/news/satpaev-otmetilsya-pervym-rezultativnym-deystviem-v-anglii-2490109/",
+                "description": "Нападающий сборной Казахстана Дастан Сатпаев отметился результативной передачей в матче 23-го тура Чемпионшипа против «Болтона» (1:2).",
+                "pubDate": "Sat, 26 Dec 2026 17:41:00 +0300"
             },
             {
-                "title": "Символическая сборная первой части сезона по версии Олега Иванова",
-                "link": "https://www.sport-express.ru/football/rfpl/news/simvolicheskaya-sbornaya-pervoy-chasti-sezona-po-versii-olega-ivanova-2489985/",
-                "description": "Экс-полузащитник сборной России, а сейчас тренер «Рубина» Олег Иванов в своей колонке для «СЭ» составил символическую сборную первой части чемпионата. За основу взял схему 4-3-3.",
-                "pubDate": "Sat, 26 Dec 2026 10:30:00 +0300"
+                "title": "ЦСКА рассказал о ходе строительства новой тренировочной базы",
+                "link": "https://www.sport-express.ru/football/rfpl/news/cska-rasskazal-o-hode-stroitelstva-novoy-trenirovochnoy-bazy-2490106/",
+                "description": "ЦСКА рассказал о ходе строительства новой тренировочной базы клуба на озере Круглом, сообщает пресс-служба армейцев.",
+                "pubDate": "Sat, 26 Dec 2026 17:26:00 +0300"
             },
             {
-                "title": "Турецкие СМИ: «Галатасарай» хочет арендовать Кисляка у ЦСКА с обязательным выкупом за 25 миллионов евро",
-                "link": "https://www.sport-express.ru/football/rfpl/news/tureckie-smi-galatasaray-hochet-arendovat-kislyaka-u-cska-s-obyazatelnym-vykupom-za-25-millionov-evro-2490004/",
-                "description": "Турецкие издания NTVSpor и Milliyet сообщили финансовые детали предложения «Галатасарая» по трансферу полузащитника ЦСКА Матвея Кисляка.",
-                "pubDate": "Sat, 26 Dec 2026 10:29:00 +0300"
+                "title": "«Астон Вилла» обыграла «Лидс» в матче АПЛ",
+                "link": "https://www.sport-express.ru/football/england/news/aston-villa-lids-2-0-schet-i-rezultat-matcha-17-tura-chempionata-anglii-26-dekabrya-2026-2490105/",
+                "description": "«Астон Вилла» обыграла «Лидс» в домашнем матче 17-го тура чемпионата Англии — 2:0.",
+                "pubDate": "Sat, 26 Dec 2026 17:21:00 +0300"
             },
             {
-                "title": "Олег Иванов: «Если Даку будут доверять, как в «Рубине», «Спартак» получит бомбардира с приставкой «супер»!",
-                "link": "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-esli-daku-budut-doveryat-kak-v-rubine-spartak-poluchit-bombardira-s-pristavkoy-super-2489981/",
-                "description": "Экс-полузащитник сборной России, а сейчас тренер «Рубина» Олег Иванов в своей колонке для «СЭ» высказал мнение об игре нападающих «Спартака» — Манфреда Угальде и Мирлинда Даку в первой части сезона.",
-                "pubDate": "Sat, 26 Dec 2026 10:00:01 +0300"
+                "title": "Игнатов назвал Малинина и Роналду лучшими спортсменами 2026 года",
+                "link": "https://www.sport-express.ru/figure-skating/news/ignatov-nazval-malinina-i-ronaldu-luchshimi-sportsmenami-2026-goda-2490103/",
+                "description": "Российский фигурист Макар Игнатов назвал американца Илью Малинина и португальского футболиста Криштиану Роналду лучшими спортсменами 2026 года.",
+                "pubDate": "Sat, 26 Dec 2026 17:12:00 +0300"
             },
             {
-                "title": "Источник: «Краснодару» интересен экс-форвард «Зенита» Кассьерра",
-                "link": "https://www.sport-express.ru/football/rfpl/news/istochnik-krasnodaru-interesen-eks-forvard-zenita-kasserra-2489984/",
-                "description": "«Краснодар» следит за ситуацией с нападающим «Атлетико Минейро» Матео Кассьеррой, сообщает журналист Хуан Камило Руис в социальной сети X.",
-                "pubDate": "Sat, 26 Dec 2026 09:50:00 +0300"
+                "title": "«Бешикташ» заинтересован в аренде Фодена у «Манчестер Сити»",
+                "link": "https://www.sport-express.ru/football/transfers/news/beshiktash-zainteresovan-v-arende-fodena-u-manchester-siti-2490101/",
+                "description": "«Бешикташ» заинтересован в переходе полузащитника «Манчестер Сити» Фила Фодена в зимнее трансферное окно, сообщает Sozcu.",
+                "pubDate": "Sat, 26 Dec 2026 17:06:00 +0300"
             },
             {
-                "title": "Олег Иванов: «Чем же Парада так нравится тренеру «Спартака»? У меня нет ответа»",
-                "link": "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-chem-zhe-parada-tak-nravitsya-treneru-spartaka-u-menya-net-otveta-2489980/",
-                "description": "Экс-полузащитник сборной России, а сейчас тренер «Рубина» Олег Иванов в своей колонке для «СЭ» оценил игру «Спартака» в первой части сезона.",
-                "pubDate": "Sat, 26 Dec 2026 09:30:01 +0300"
+                "title": "Семин: «И Чеферин, и Инфантино говорят с симпатией к нам, но я жду действий»",
+                "link": "https://www.sport-express.ru/football/rfpl/news/semin-i-cheferin-i-infantino-govoryat-s-simpatiey-k-nam-no-ya-zhdu-deystviy-2490100/",
+                "description": "Бывший главный тренер «Локомотива» Юрий Семин поделился с «СЭ» мнением о словах президента УЕФА Александра Чеферина, осудившего позицию европейских политиков, которые выступают против участия российских детей в спортивных соревнованиях.",
+                "pubDate": "Sat, 26 Dec 2026 17:05:00 +0300"
             }
         ],
-        "updated": "2026-12-26T09:46:21+00:00"
+        "updated": "2026-12-26T16:17:34+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/formula1/se/",
@@ -1301,150 +1301,162 @@
                 "pubDate": "Fri, 25 Dec 2026 04:23:00 +0300"
             }
         ],
-        "updated": "2026-12-26T09:46:22+00:00"
+        "updated": "2026-12-26T16:17:34+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/hockey/se/",
         "title": "Спорт-Экспресс. Хоккей",
         "items": [
             {
-                "title": "Инсайдер Джонстон: Кучеров хочет продолжить карьеру в городе, где хоккей пользуется особой популярностью",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/insayder-dzhonston-kucherov-hotel-by-prodolzhit-kareru-v-gorode-gde-hokkey-polzuetsya-osoboy-populyarnostyu-2490018/",
-                "description": "Нападающий «Тампы» Никита Кучеров хотел бы продолжить карьеру в городе, где хоккей пользуется особой популярностью, а сам игрок мог бы рассчитывать на особое признание болельщиков. Об этом сообщил инсайдер Крис Джонстон.",
-                "pubDate": "Sat, 26 Dec 2026 12:02:01 +0300"
-            },
-            {
-                "title": "Нападающий «Сибири» Люзенков выбыл до конца сезона из-за травмы",
-                "link": "https://www.sport-express.ru/hockey/khl/news/napadayuschiy-sibiri-lyuzenkov-vybyl-do-konca-sezona-iz-za-travmy-2490010/",
-                "description": "Нападающий «Сибири» Илья Люзенков получил травму в матче ВХЛ и пропустит остаток сезона-2026/27, сообщает пресс-служба новосибирского клуба.",
-                "pubDate": "Sat, 26 Dec 2026 11:27:00 +0300"
-            },
-            {
-                "title": "КХЛ, расписание и результаты 26 декабря: «Локомотив» — «Спартак», «Северсталь» — ЦСКА . Все матчи",
+                "title": "КХЛ, результаты 26 декабря: «Локомотив» проиграл «Спартаку», «Северсталь» победила ЦСКА. Все матчи",
                 "link": "https://www.sport-express.ru/hockey/khl/news/khl-raspisanie-rezultaty-i-video-golov-26-dekabrya-2026-lokomotiv-spartak-salavat-yulaev-avtomobilist-severstal-cska-2489988/",
                 "description": "Матчи ФОНБЕТ чемпионата КХЛ.",
-                "pubDate": "Sat, 26 Dec 2026 10:30:01 +0300"
+                "pubDate": "Sat, 26 Dec 2026 19:11:00 +0300"
             },
             {
-                "title": "Фетисов — о позиции Гретцки по недопуску России на МЧМ: «Он поддерживает Трампа, который хочет превратить Канаду в еще один американский штат»",
-                "link": "https://www.sport-express.ru/hockey/world-u20/news/vyacheslav-fetisov-svyazal-poziciyu-ueyna-gretcki-po-nedopusku-rossii-na-mchm-2027-s-podderzhkoy-donalda-trampa-2489986/",
-                "description": "Двукратный олимпийский чемпион и трехкратный обладатель Кубка Стэнли Вячеслав Фетисов в интервью ТАСС предположил, что позиция Уэйна Гретцки по недопуску российских хоккеистов на МЧМ-2027 может быть связана с критикой в адрес канадца за поддержку президента США Дональда Трампа.",
-                "pubDate": "Sat, 26 Dec 2026 09:47:00 +0300"
+                "title": "«Северсталь» выиграла у ЦСКА и одержала четвертую победу подряд",
+                "link": "https://www.sport-express.ru/hockey/khl/news/severstal-cska-3-2-schet-i-rezultat-matcha-khl-26-dekabrya-2026-2490130/",
+                "description": "«Северсталь» обыграла ЦСКА в матче FONBET чемпионата КХЛ — 3:2.",
+                "pubDate": "Sat, 26 Dec 2026 19:10:00 +0300"
             },
             {
-                "title": "Тренер «Ак Барса» Гатиятулин — о матче с «Нефтехимиком»: «Хорошая командная победа»",
-                "link": "https://www.sport-express.ru/hockey/khl/news/trener-ak-barsa-gatiyatulin-o-matche-s-neftehimikom-horoshaya-komandnaya-pobeda-2489932/",
-                "description": "Главный тренер «Ак Барса» Анвар Гатиятулин оценил победу над «Нефтехимиком» в матче FONBET Чемпионата КХЛ.",
-                "pubDate": "Fri, 25 Dec 2026 23:55:00 +0300"
+                "title": "Неучев — об отношении к россиянам в системе «Каролины»: «Здесь не любят русских»",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/neuchev-zayavil-chto-v-sisteme-karoliny-ne-lyubyat-russkih-2490120/",
+                "description": "Нападающий системы «Каролины» Виктор Неучев в эксклюзивном интервью «СЭ» рассказал об отношении к российским хоккеистам в Северной Америке и высказался о правилах закрепления прав на игроков, выбранных на драфте НХЛ.",
+                "pubDate": "Sat, 26 Dec 2026 19:00:02 +0300"
             },
             {
-                "title": "Агент Бабаев: «Надеюсь, в случае чего, ИИХФ обяжет перенести чемпионат мира из Германии в Казахстан»",
-                "link": "https://www.sport-express.ru/hockey/world/news/agent-babaev-nadeyus-v-sluchae-chego-iihf-obyazhet-perenesti-chempionat-mira-iz-germanii-v-kazahstan-2489923/",
-                "description": "Хоккейный агент Шуми Бабаев в комментарии для «СЭ» поделился мнением о ситуации с допуском российских хоккеистов до международных турниров.",
-                "pubDate": "Fri, 25 Dec 2026 22:37:00 +0300"
+                "title": "Молодежный чемпионат мира по хоккею — 2027: расписание всех матчей турнира",
+                "link": "https://www.sport-express.ru/hockey/news/mchm-po-hokkeyu-2027-polnoe-raspisanie-matchey-gruppovogo-etapa-i-pley-off-po-moskovskomu-vremeni-2490056/",
+                "description": "Молодежный чемпионат мира по хоккею пройдет в Канаде с 26 декабря 2026 года по 5 января 2027 года.",
+                "pubDate": "Sat, 26 Dec 2026 19:00:01 +0300"
             },
             {
-                "title": "Тренер «Трактора» Гордон пропустил пресс-конференцию после матча с «Барысом» по состоянию здоровья",
-                "link": "https://www.sport-express.ru/hockey/khl/news/trener-traktora-gordon-propustil-press-konferenciyu-posle-matcha-s-barysom-po-sostoyaniyu-zdorovya-2489907/",
-                "description": "Главный тренер «Трактора» Скотт Гордон по состоянию здоровья пропустил пресс-конференцию после победы над «Барысом» (5:2) в выездном матче FONBET Чемпионата КХЛ, сообщает ТАСС.",
-                "pubDate": "Fri, 25 Dec 2026 21:51:00 +0300"
+                "title": "«Спартак» на выезде победил «Локомотив»",
+                "link": "https://www.sport-express.ru/hockey/khl/news/lokomotiv-spartak-rezultat-matcha-khl-26-dekabrya-2026-2490125/",
+                "description": "«Спартак» обыграл «Локомотив» в матче FONBET Чемпионата КХЛ — 4:0.",
+                "pubDate": "Sat, 26 Dec 2026 18:49:00 +0300"
             },
             {
-                "title": "КХЛ, результаты и видео голов 25 декабря: «Металлург» проиграл «Авангарду», «Ак Барс» победил «Нефтехимик». Все матчи",
-                "link": "https://www.sport-express.ru/hockey/khl/news/khl-raspisanie-rezultaty-i-video-golov-25-dekabrya-2026-metallurg-avangard-barys-traktor-neftehimik-ak-bars-2489755/",
-                "description": "Матчи ФОНБЕТ чемпионата КХЛ.",
-                "pubDate": "Fri, 25 Dec 2026 21:24:00 +0300"
+                "title": "Панин стал самым возрастным автором гола в истории «Салавата Юлаева» в КХЛ",
+                "link": "https://www.sport-express.ru/hockey/khl/news/panin-stal-samym-vozrastnym-avtorom-gola-v-istorii-salavata-yulaeva-v-khl-2490124/",
+                "description": "Капитан «Салавата Юлаева» Григорий Панин забросил шайбу в матче FONBET Чемпионата КХЛ против «Автомобилиста» и установил возрастной рекорд клуба.",
+                "pubDate": "Sat, 26 Dec 2026 18:42:00 +0300"
             },
             {
-                "title": "«Ак Барс» выиграл у «Нефтехимика», Миллер набрал три очка, у Дадонова две передачи",
-                "link": "https://www.sport-express.ru/hockey/khl/news/neftehimik-ak-bars-schet-i-rezultat-matcha-khl-25-dekabrya-2026-2489903/",
-                "description": "«Ак Барс» победил «Нефтехимик» с крупным счетом в выездном матче FONBET Чемпионата КХЛ — 6:2.",
-                "pubDate": "Fri, 25 Dec 2026 21:22:00 +0300"
+                "title": "Неучев заявил, что жалеет об отъезде в Америку: «Был вариант с «Северсталью»",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/igrok-sistemy-karoliny-neuchev-zayavil-chto-zhaleet-ob-otezde-v-ameriku-2490116/",
+                "description": "Нападающий системы «Каролины» Виктор Неучев в эксклюзивном интервью «СЭ» признался, что сейчас не стал бы уезжать из КХЛ в Северную Америку, и рассказал, почему ему не удалось дебютировать в НХЛ.",
+                "pubDate": "Sat, 26 Dec 2026 18:40:00 +0300"
             },
             {
-                "title": "Буше — о победе «Авангарда» над «Металлургом»: «В КХЛ за каждый выигрыш приходится сражаться»",
-                "link": "https://www.sport-express.ru/hockey/khl/news/bushe-o-pobede-avangarda-nad-metallurgom-v-khl-za-kazhdyy-vyigrysh-prihoditsya-srazhatsya-2489902/",
-                "description": "Главный тренер «Авангарда» Ги Буше прокомментировал победу над «Металлургом» (4:1) в выездном матче FONBET Чемпионата КХЛ.",
-                "pubDate": "Fri, 25 Dec 2026 21:13:00 +0300"
+                "title": "Игрок системы «Каролины» Неучев: «Просил «Автомобилист» меня обменять, но мне отказали»",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/igrok-sistemy-karoliny-neuchev-rasskazal-chto-avtomobilist-otkazal-emu-v-obmene-2490113/",
+                "description": "Нападающий системы «Харрикейнз» Виктор Неучев в эксклюзивном интервью «СЭ» объяснил, почему не вернулся в «Автомобилист» летом 2026 года, и рассказал о разногласиях с руководством екатеринбургского клуба.",
+                "pubDate": "Sat, 26 Dec 2026 18:20:00 +0300"
+            },
+            {
+                "title": "«Лада» обыграла «Торпедо» и прервала серию из девяти поражений в КХЛ",
+                "link": "https://www.sport-express.ru/hockey/khl/news/lada-torpedo-3-2-schet-i-rezultat-matcha-khl-26-dekabrya-2026-2490119/",
+                "description": "«Лада» обыграла «Торпедо» в домашнем матче FONBET чемпионата КХЛ — 3:2.",
+                "pubDate": "Sat, 26 Dec 2026 18:15:00 +0300"
+            },
+            {
+                "title": "Игрок системы «Харрикейнз» Неучев: «Я им не сильно нужен»",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-sistemy-karoliny-neuchev-dopustil-vozvraschenie-v-khl-po-hodu-sezona-2490111/",
+                "description": "Нападающий системы «Каролины» Виктор Неучев в эксклюзивном интервью «СЭ» рассказал о своем положении в североамериканском клубе и допустил возвращение в КХЛ по ходу сезона.",
+                "pubDate": "Sat, 26 Dec 2026 18:00:01 +0300"
             }
         ],
-        "updated": "2026-12-26T09:46:22+00:00"
+        "updated": "2026-12-26T16:17:34+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/se/",
         "title": "Спорт-Экспресс. Все новости",
         "items": [
             {
-                "title": "«Пятый канал»: акробат получил переломы таза и голени при падении на шоу Навки",
-                "link": "https://www.sport-express.ru/figure-skating/news/pyatyy-kanal-akrobat-poluchil-perelomy-taza-i-goleni-pri-padenii-na-shou-navki-2490024/",
-                "description": "22-летний акробат получил переломы таза и голени при падении с высоты во время ледового шоу Татьяны Навки «Щелкунчик» в Москве, сообщает «Пятый канал» со ссылкой на источник.",
-                "pubDate": "Sat, 26 Dec 2026 12:37:00 +0300"
+                "title": "КХЛ, результаты 26 декабря: «Локомотив» проиграл «Спартаку», «Северсталь» победила ЦСКА. Все матчи",
+                "link": "https://www.sport-express.ru/hockey/khl/news/khl-raspisanie-rezultaty-i-video-golov-26-dekabrya-2026-lokomotiv-spartak-salavat-yulaev-avtomobilist-severstal-cska-2489988/",
+                "description": "Матчи ФОНБЕТ чемпионата КХЛ.",
+                "pubDate": "Sat, 26 Dec 2026 19:11:00 +0300"
             },
             {
-                "title": "La Gazzetta dello Sport: Хорнер хочет получить почти полную автономию в случае назначения главой «Феррари»",
-                "link": "https://www.sport-express.ru/autosport/formula1/news/la-gazzetta-dello-sport-horner-hochet-poluchit-pochti-polnuyu-avtonomiyu-v-sluchae-naznacheniya-glavoy-ferrari-2490021/",
-                "description": "Бывший руководитель «Ред Булл» Кристиан Хорнер обозначил условия возможного перехода в «Феррари», сообщает La Gazzetta dello Sport.",
-                "pubDate": "Sat, 26 Dec 2026 12:36:00 +0300"
+                "title": "«Северсталь» выиграла у ЦСКА и одержала четвертую победу подряд",
+                "link": "https://www.sport-express.ru/hockey/khl/news/severstal-cska-3-2-schet-i-rezultat-matcha-khl-26-dekabrya-2026-2490130/",
+                "description": "«Северсталь» обыграла ЦСКА в матче FONBET чемпионата КХЛ — 3:2.",
+                "pubDate": "Sat, 26 Dec 2026 19:10:00 +0300"
             },
             {
-                "title": "AS: Винисиус готов рассмотреть предложения об уходе из «Реала» зимой",
-                "link": "https://www.sport-express.ru/football/spain/news/as-vinisius-gotov-rassmotret-predlozheniya-ob-uhode-iz-reala-zimoy-2490019/",
-                "description": "Нападающий мадридского «Реала» Винисиус Жуниор готов рассмотреть предложения о переходе в другой клуб в зимнее трансферное окно, сообщает AS.",
-                "pubDate": "Sat, 26 Dec 2026 12:31:00 +0300"
+                "title": "Губерниев ждет от российских лыжников борьбы за самые высокие места на «Тур де Ски»",
+                "link": "https://www.sport-express.ru/skiing/kubok-mira/news/guberniev-zhdet-ot-rossiyskih-lyzhnikov-borby-za-samye-vysokie-mesta-na-tur-de-ski-2490131/",
+                "description": "Известный комментатор Дмитрий Губерниев в разговоре с «СЭ» поделился ожиданиями от выступления российских лыжников на многодневке «Тур де Ски».",
+                "pubDate": "Sat, 26 Dec 2026 19:05:00 +0300"
             },
             {
-                "title": "Рублев победил Чжичжэня на выставочном турнире в Китае",
-                "link": "https://www.sport-express.ru/tennis/atp/news/andrey-rublev-chzhan-chzhichzhen-rezultat-matcha-vystavochnogo-turnira-26-dekabrya-2026-2490022/",
-                "description": "Российский теннисист Андрей Рублев обыграл китайца Чжан Чжичжэня в матче выставочного турнира World Continental Clash-2026 в Шэньчжэне (Китай) — 4:3 (7:4), 4:3 (7:2), 4:3 (7:2).",
-                "pubDate": "Sat, 26 Dec 2026 12:30:00 +0300"
+                "title": "Неучев — об отношении к россиянам в системе «Каролины»: «Здесь не любят русских»",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/neuchev-zayavil-chto-v-sisteme-karoliny-ne-lyubyat-russkih-2490120/",
+                "description": "Нападающий системы «Каролины» Виктор Неучев в эксклюзивном интервью «СЭ» рассказал об отношении к российским хоккеистам в Северной Америке и высказался о правилах закрепления прав на игроков, выбранных на драфте НХЛ.",
+                "pubDate": "Sat, 26 Dec 2026 19:00:02 +0300"
             },
             {
-                "title": "Инсайдер Джонстон: Кучеров хочет продолжить карьеру в городе, где хоккей пользуется особой популярностью",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/insayder-dzhonston-kucherov-hotel-by-prodolzhit-kareru-v-gorode-gde-hokkey-polzuetsya-osoboy-populyarnostyu-2490018/",
-                "description": "Нападающий «Тампы» Никита Кучеров хотел бы продолжить карьеру в городе, где хоккей пользуется особой популярностью, а сам игрок мог бы рассчитывать на особое признание болельщиков. Об этом сообщил инсайдер Крис Джонстон.",
-                "pubDate": "Sat, 26 Dec 2026 12:02:01 +0300"
+                "title": "Молодежный чемпионат мира по хоккею — 2027: расписание всех матчей турнира",
+                "link": "https://www.sport-express.ru/hockey/news/mchm-po-hokkeyu-2027-polnoe-raspisanie-matchey-gruppovogo-etapa-i-pley-off-po-moskovskomu-vremeni-2490056/",
+                "description": "Молодежный чемпионат мира по хоккею пройдет в Канаде с 26 декабря 2026 года по 5 января 2027 года.",
+                "pubDate": "Sat, 26 Dec 2026 19:00:01 +0300"
             },
             {
-                "title": "Де Дзерби — о трансферах «Тоттенхэма»: «Чтобы конкурировать в этой лиге, нужно тратить деньги»",
-                "link": "https://www.sport-express.ru/football/england/news/de-dzerbi-o-transferah-tottenhema-chtoby-konkurirovat-v-etoy-lige-nuzhno-tratit-dengi-2490015/",
-                "description": "Главный тренер «Тоттенхэма» Роберто Де Дзерби высказался о необходимости усиления состава в январе.",
-                "pubDate": "Sat, 26 Dec 2026 12:02:00 +0300"
+                "title": "Бывший защитник «Волги» Годфри Биток Стефен умер в возрасте 26 лет",
+                "link": "https://www.sport-express.ru/football/foreign/news/byvshiy-zaschitnik-volgi-godfri-bitok-stefen-umer-v-vozraste-26-let-2490128/",
+                "description": "Бывший защитник ульяновской «Волги» и сборной Нигерии до 23 лет Годфри Биток Стефен умер в возрасте 26 лет.",
+                "pubDate": "Sat, 26 Dec 2026 18:52:00 +0300"
             },
             {
-                "title": "На Лансароте в 2027 году проведут триатлон на средней дистанции",
-                "link": "https://www.sport-express.ru/trops/calendar/news/volcano-triathlon-half-2027-data-distancii-i-stoimost-uchastiya-na-lansarote-2489916/",
-                "description": "Новый старт серии Volcano состоится 26 июня. Участникам предстоит преодолеть 113 км.",
-                "pubDate": "Sat, 26 Dec 2026 12:00:01 +0300"
+                "title": "«Спартак» на выезде победил «Локомотив»",
+                "link": "https://www.sport-express.ru/hockey/khl/news/lokomotiv-spartak-rezultat-matcha-khl-26-dekabrya-2026-2490125/",
+                "description": "«Спартак» обыграл «Локомотив» в матче FONBET Чемпионата КХЛ — 4:0.",
+                "pubDate": "Sat, 26 Dec 2026 18:49:00 +0300"
             },
             {
-                "title": "Соболенко опередила Роналду и Месси в рейтинге коммерческой привлекательности спортсменов",
-                "link": "https://www.sport-express.ru/tennis/wta/news/arina-sobolenko-vozglavila-reyting-kommercheskoy-privlekatelnosti-sportsmenov-v-2026-godu-po-versii-sportspro-2490014/",
-                "description": "Третья ракетка мира Арина Соболенко заняла первое место в рейтинге самых коммерчески привлекательных спортсменов 2026 года, опубликованном изданием SportsPro 27 октября. 28-летняя белоруска набрала 80,95 балла из 100 возможных.",
-                "pubDate": "Sat, 26 Dec 2026 11:57:00 +0300"
+                "title": "В «Ботафого» назвали сумму, за которую отпустят Данило в «Динамо»",
+                "link": "https://www.sport-express.ru/football/rfpl/news/v-botafogo-nazvali-summu-za-kotoruyu-otpustyat-danilo-v-dinamo-2490126/",
+                "description": "Как сообщил «СЭ» источник в бразильском «Ботафого», клуб пока не получал официальных предложений от «Динамо» по полузащитнику Данило.",
+                "pubDate": "Sat, 26 Dec 2026 18:48:00 +0300"
             },
             {
-                "title": "Александр-Арнолд останется в «Реале» в зимнее трансферное окно",
-                "link": "https://www.sport-express.ru/football/spain/news/aleksandr-arnold-ostanetsya-v-reale-v-zimnee-transfernoe-okno-2490013/",
-                "description": "Защитник «Реала» Трент Александр-Арнолд не покинет мадридский клуб в январе, сообщает инсайдер Фабрицио Романо.",
-                "pubDate": "Sat, 26 Dec 2026 11:51:00 +0300"
+                "title": "Панин стал самым возрастным автором гола в истории «Салавата Юлаева» в КХЛ",
+                "link": "https://www.sport-express.ru/hockey/khl/news/panin-stal-samym-vozrastnym-avtorom-gola-v-istorii-salavata-yulaeva-v-khl-2490124/",
+                "description": "Капитан «Салавата Юлаева» Григорий Панин забросил шайбу в матче FONBET Чемпионата КХЛ против «Автомобилиста» и установил возрастной рекорд клуба.",
+                "pubDate": "Sat, 26 Dec 2026 18:42:00 +0300"
             },
             {
-                "title": "Съедин чаще других российских гимнастов проходил допинг-тестирование РУСАДА в 2026 году",
-                "link": "https://www.sport-express.ru/artistic-gymnastics/news/sedin-chasche-drugih-rossiyskih-gimnastov-prohodil-doping-testirovanie-rusada-v-2026-godu-2490012/",
-                "description": "Серебряный призер чемпионата мира в командном многоборье Савелий Съедин чаще других российских гимнастов проходил тестирование Российского антидопингового агентства (РУСАДА) с января по ноябрь 2026 года, сообщает ТАСС со ссылкой на имеющиеся в распоряжении агентства документы.",
-                "pubDate": "Sat, 26 Dec 2026 11:48:00 +0300"
+                "title": "«Зенит-Казань» обыграл «Белогорье» и вышел в финал Суперкубка России",
+                "link": "https://www.sport-express.ru/volleyball/russia/news/zenit-kazan-belogore-3-2-schet-i-rezultat-polufinala-superkubka-rossii-po-voleybolu-26-dekabrya-2026-2490123/",
+                "description": "«Зенит-Казань» победил «Белогорье» в полуфинале мужского Суперкубка России по волейболу — 3:2.",
+                "pubDate": "Sat, 26 Dec 2026 18:41:00 +0300"
             }
         ],
-        "updated": "2026-12-26T09:46:28+00:00"
+        "updated": "2026-12-26T16:17:35+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/press/yandex-zen_zozh/",
         "title": "Спорт-Экспресс - ПУБЛИКАЦИИ",
         "items": [
             {
+                "title": "Минус 30 секунд на километр: как контрольная тренировка покажет реальный прогресс в конце года",
+                "link": "https://www.sport-express.ru/trops/training/reviews/kontrolnaya-trenirovka-dlya-begunov-testy-i-ocenka-progressa-za-god-kak-provesti-2489894/",
+                "description": "Какую дистанцию выбрать, как провести тест зимой и по каким метрикам оценивать прогресс.",
+                "pubDate": "Sat, 26 Dec 2026 19:00:00 +0300"
+            },
+            {
+                "title": "Фильмы, действие которых происходит в новогоднюю ночь: 15 историй для праздников",
+                "link": "https://www.sport-express.ru/zozh/movies/filmi/reviews/luchshie-filmy-pro-novogodnyuyu-noch-top-15-sovetskih-rossiyskih-i-zarubezhnyh-filmov-2489373/",
+                "description": "Неожиданные знакомства, признания в любви и невероятные приключения.",
+                "pubDate": "Sat, 26 Dec 2026 15:00:00 +0300"
+            },
+            {
                 "title": "Не поправиться за каникулы: 10 низкокалорийных белковых блюд для новогоднего стола от диетолога",
                 "link": "https://www.sport-express.ru/trops/nutrition/reviews/nizkokaloriynye-belkovye-blyuda-na-novogodniy-stol-recepty-salatov-goryachego-i-desertov-ot-dietologa-2489520/",
-                "description": "От заливной рыбы за 45 ккал до творожного десерта без урона талии.",
+                "description": "От заливной рыбы за 45 ккал до творожного десерта без урона для талии.",
                 "pubDate": "Sat, 26 Dec 2026 09:00:00 +0300"
             },
             {
@@ -1488,20 +1500,8 @@
                 "link": "https://www.sport-express.ru/trops/calendar/reviews/mezhdunarodnye-marafony-2027-kalendar-meydzhorov-registraciya-ceny-i-sposoby-popast-na-start-2489289/",
                 "description": "И какие европейские забеги открыты для регистрации.",
                 "pubDate": "Thu, 24 Dec 2026 19:00:00 +0300"
-            },
-            {
-                "title": "Что посмотреть в ожидании нового сезона «СМЕРШ. 1945»",
-                "link": "https://www.sport-express.ru/zozh/movies/filmi/reviews/filmy-i-serialy-pohozhie-na-smersh-chto-posmotret-v-ozhidanii-novogo-sezona-2489484/",
-                "description": "От классики советского кинематографа до современных военных детективов.",
-                "pubDate": "Thu, 24 Dec 2026 11:00:00 +0300"
-            },
-            {
-                "title": "Где кататься на коньках на природе: самые красивые природные катки России",
-                "link": "https://www.sport-express.ru/trops/travels/reviews/gde-pokatatsya-na-konkah-na-prirode-v-rossii-krasivye-ozera-i-ledovye-marshruty-2488913/",
-                "description": "Байкал, Алтай, Карелия и другие места, где зимний пейзаж становится частью коньковой прогулки.",
-                "pubDate": "Thu, 24 Dec 2026 06:00:00 +0300"
             }
         ],
-        "updated": "2026-12-26T09:46:28+00:00"
+        "updated": "2026-12-26T16:17:36+00:00"
     }
 ]
