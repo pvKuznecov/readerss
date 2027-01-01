@@ -64,7 +64,7 @@
                 "pubDate": "Thu, 18 Dec 2025 07:51:33 +0000"
             }
         ],
-        "updated": "2027-01-01T17:15:39+00:00"
+        "updated": "2027-01-01T23:27:29+00:00"
     },
     {
         "source": "https://cubiq.ru/news/feed/",
@@ -131,7 +131,7 @@
                 "pubDate": "Wed, 23 Dec 2026 09:30:37 +0000"
             }
         ],
-        "updated": "2027-01-01T17:15:41+00:00"
+        "updated": "2027-01-01T23:27:30+00:00"
     },
     {
         "source": "https://cubiq.ru/obzory/feed/",
@@ -198,7 +198,7 @@
                 "pubDate": "Thu, 03 Dec 2026 14:26:35 +0000"
             }
         ],
-        "updated": "2027-01-01T17:15:42+00:00"
+        "updated": "2027-01-01T23:27:31+00:00"
     },
     {
         "source": "https://github.blog/feed/",
@@ -265,79 +265,127 @@
                 "pubDate": "Tue, 15 Dec 2026 16:00:00 +0000"
             }
         ],
-        "updated": "2027-01-01T17:15:42+00:00"
+        "updated": "2027-01-01T23:27:31+00:00"
     },
     {
         "source": "https://lenta.ru/rss/news",
         "title": "Lenta.ru : Новости",
         "items": [
             {
-                "title": "«Эрик» лишил света сотни тысяч домов в Европе",
-                "link": "https://lenta.ru/news/2027/01/01/erik-lishil-sveta-sotni-tysyach-domov-v-evrope/",
+                "title": "США и Израиль попытались убить верховного лидера Ирана",
+                "link": "https://lenta.ru/news/2027/01/02/ssha-i-izrail-popytalis-ubit-verhovnogo-lidera-irana/",
                 "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 20:12:13 +0300"
+                "pubDate": "Sat, 02 Jan 2027 02:17:00 +0300"
             },
             {
-                "title": "Токаев анонсировал «великий поход»",
-                "link": "https://lenta.ru/news/2027/01/01/tokaev-anonsiroval-velikiy-pohod/",
+                "title": "В Израиле объявили воздушную тревогу",
+                "link": "https://lenta.ru/news/2027/01/02/v-izraile-ob-yavili-vozdushnuyu-trevogu/",
                 "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 19:54:59 +0300"
+                "pubDate": "Sat, 02 Jan 2027 02:15:00 +0300"
             },
             {
-                "title": "ЕС призвали обновиться",
-                "link": "https://lenta.ru/news/2027/01/01/es-prizvali-obnovitsya/",
+                "title": "Иран запланировал ответную атаку после ударов США",
+                "link": "https://lenta.ru/news/2027/01/02/iran-zaplaniroval-otvetnuyu-ataku/",
                 "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 19:36:51 +0300"
+                "pubDate": "Sat, 02 Jan 2027 02:15:00 +0300"
             },
             {
-                "title": "Трамп заявил о максимально сильном финансовом положении США",
-                "link": "https://lenta.ru/news/2027/01/01/tramp-zayavil-o-maksimalno-silnom-finansovom-polozhenii-ssha/",
+                "title": "Названы самые востребованные профессии в 2027 году",
+                "link": "https://lenta.ru/news/2027/01/02/nazvany-samye-vostrebovannye-professii-v-2027-godu/",
                 "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 19:24:50 +0300"
+                "pubDate": "Sat, 02 Jan 2027 02:12:00 +0300"
             },
             {
-                "title": "Залужный сделал первое заявление после отставки",
-                "link": "https://lenta.ru/news/2027/01/01/zaluzhnyy-sdelal-pervoe-zayavlenie-posle-otstavki/",
+                "title": "США нанесли новые удары по Ирану",
+                "link": "https://lenta.ru/news/2027/01/02/ssha-nanesli-novye-udary-po-iranu/",
                 "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 19:23:34 +0300"
+                "pubDate": "Sat, 02 Jan 2027 01:52:00 +0300"
             },
             {
-                "title": "Новогоднее обращение Зеленского раскритиковали",
-                "link": "https://lenta.ru/news/2027/01/01/novogodnee-obraschenie-zelenskogo-raskritikovali/",
+                "title": "Временное перемирие на Украине закончилось. Менее чем за сутки ВСУ нарушили его несколько тысяч раз",
+                "link": "https://lenta.ru/news/2027/01/02/long-peremirie/",
                 "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 19:16:58 +0300"
+                "pubDate": "Sat, 02 Jan 2027 01:51:56 +0300"
             },
             {
-                "title": "Собаки массово сбежали от россиян",
-                "link": "https://lenta.ru/news/2027/01/01/sobaki-massovo-sbezhali-ot-rossiyan/",
+                "title": "Назван покровитель Залужного в борьбе против Зеленского",
+                "link": "https://lenta.ru/news/2027/01/02/nazvan-pokrovitel-zaluzhnogo-v-borbe-protiv-zelenskogo/",
                 "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 19:10:25 +0300"
+                "pubDate": "Sat, 02 Jan 2027 01:49:00 +0300"
             },
             {
-                "title": "Правящей коалиции Германии предрекли скорый развал",
-                "link": "https://lenta.ru/news/2027/01/01/pravyaschey-koalitsii-germanii-predrekli-skoryy-razval/",
+                "title": "Путин в первый день года подписал более 20 документов",
+                "link": "https://lenta.ru/news/2027/01/02/putin-v-pervyy-den-goda-podpisal-bolee-20-dokumentov/",
                 "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 19:06:44 +0300"
+                "pubDate": "Sat, 02 Jan 2027 01:32:00 +0300"
             },
             {
-                "title": "Россияне ринулись ремонтировать iPhone на фоне роста цен на технику из-за рубежа",
-                "link": "https://lenta.ru/news/2027/01/01/rossiyane-rinulis-remontirovat-iphone-na-fone-rosta-tsen-na-tehniku-iz-za-rubezha/",
+                "title": "В Иране прогремели взрывы",
+                "link": "https://lenta.ru/news/2027/01/02/v-irane-progremeli-vzryvy/",
                 "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 18:53:05 +0300"
+                "pubDate": "Sat, 02 Jan 2027 01:30:11 +0300"
             },
             {
-                "title": "Дети в России отравились коктейлем из жидкости для вейпа и сока",
-                "link": "https://lenta.ru/news/2027/01/01/deti-v-rossii-otravilis-kokteylem-iz-zhidkosti-dlya-veypa-i-soka/",
+                "title": "Планы Нетаньяху по свержению правительства Израиля раскрыли",
+                "link": "https://lenta.ru/news/2027/01/02/plany-netanyahu-po-sverzheniyu-pravitelstva-izrailya-raskryli/",
                 "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 18:52:45 +0300"
+                "pubDate": "Sat, 02 Jan 2027 01:19:11 +0300"
             }
         ],
-        "updated": "2027-01-01T17:15:43+00:00"
+        "updated": "2027-01-01T23:27:33+00:00"
     },
     {
         "source": "https://lenta.ru/rss/news/russia",
         "title": "Lenta.ru : Новости : Россия",
         "items": [
+            {
+                "title": "Названы самые востребованные профессии в 2027 году",
+                "link": "https://lenta.ru/news/2027/01/02/nazvany-samye-vostrebovannye-professii-v-2027-godu/",
+                "description": "\n    \n  ",
+                "pubDate": "Sat, 02 Jan 2027 02:12:00 +0300"
+            },
+            {
+                "title": "Путин в первый день года подписал более 20 документов",
+                "link": "https://lenta.ru/news/2027/01/02/putin-v-pervyy-den-goda-podpisal-bolee-20-dokumentov/",
+                "description": "\n    \n  ",
+                "pubDate": "Sat, 02 Jan 2027 01:32:00 +0300"
+            },
+            {
+                "title": "Перемирие на СВО завершилось",
+                "link": "https://lenta.ru/news/2027/01/02/peremirie-na-svo-zavershilos/",
+                "description": "\n    \n  ",
+                "pubDate": "Sat, 02 Jan 2027 00:26:32 +0300"
+            },
+            {
+                "title": "2 января: какой праздник отмечают в России и мире",
+                "link": "https://lenta.ru/news/2027/01/02/2-yanvarya-kakoy-prazdnik-otmechayut-v-rossii-i-mire/",
+                "description": "\n    2 января в России отмечают День оливье, а в мире — День научной фантастики. Православные вспоминают праведного Иоанна Кронштадтского. Свой день рождения отмечает продюсер и телеведущая Яна Рудковская. Подробнее о торжествах, приметы и знаменитых именинниках 2 января — в материале «Ленты.ру».\n  ",
+                "pubDate": "Sat, 02 Jan 2027 00:05:12 +0300"
+            },
+            {
+                "title": "Путин уточнил порядок выплат компенсаций добровольцам и их семьям",
+                "link": "https://lenta.ru/news/2027/01/01/putin-utochnil-poryadok-vyplat-kompensatsiy-dobrovoltsam-i-ih-semyam/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 01 Jan 2027 23:11:44 +0300"
+            },
+            {
+                "title": "В российском регионе двое детей оказались в больнице из-за петард",
+                "link": "https://lenta.ru/news/2027/01/01/v-rossiyskom-regione-dvoe-detey-okazalis-v-bolnitse-iz-za-petard/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 01 Jan 2027 23:02:00 +0300"
+            },
+            {
+                "title": "Необходимая для завершения ремонта техника прибыла в Дудинку",
+                "link": "https://lenta.ru/news/2027/01/01/neobhodimaya-dlya-zaversheniya-remonta-tehnika-pribyla-v-dudinku/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 01 Jan 2027 21:47:00 +0300"
+            },
+            {
+                "title": "Названо число остающихся без тепла в Дудинке домов",
+                "link": "https://lenta.ru/news/2027/01/01/nazvano-chislo-ostayuschihsya-bez-tepla-v-dudinke-domov/",
+                "description": "\n    \n  ",
+                "pubDate": "Fri, 01 Jan 2027 20:30:26 +0300"
+            },
             {
                 "title": "Дети в России отравились коктейлем из жидкости для вейпа и сока",
                 "link": "https://lenta.ru/news/2027/01/01/deti-v-rossii-otravilis-kokteylem-iz-zhidkosti-dlya-veypa-i-soka/",
@@ -349,57 +397,9 @@
                 "link": "https://lenta.ru/news/2027/01/01/putin-podpisal-pervye-v-novom-godu-ukazy/",
                 "description": "\n    \n  ",
                 "pubDate": "Fri, 01 Jan 2027 18:08:00 +0300"
-            },
-            {
-                "title": "В российском городе десятки улиц оказались лишены электроснабжения",
-                "link": "https://lenta.ru/news/2027/01/01/v-rossiyskom-gorode-desyatki-ulits-okazalis-lisheny-elektrosnabzheniya/",
-                "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 16:50:57 +0300"
-            },
-            {
-                "title": "Во Льгове простились с жертвами атаки ВСУ",
-                "link": "https://lenta.ru/news/2027/01/01/vo-lgove-prostilis-s-zhertvami-ataki-vsu/",
-                "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 15:36:45 +0300"
-            },
-            {
-                "title": "В России дали оценку резким заявлениям Зеленского в сторону США",
-                "link": "https://lenta.ru/news/2027/01/01/v-rossii-dali-otsenku-rezkim-zayavleniyam-zelenskogo-v-storonu-ssha/",
-                "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 13:50:49 +0300"
-            },
-            {
-                "title": "Теплоснабжение восстановили в 121 жилом доме в Дудинке",
-                "link": "https://lenta.ru/news/2027/01/01/teplosnabzhenie-vosstanovili-v-121-zhilom-dome-v-dudinke/",
-                "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 13:18:15 +0300"
-            },
-            {
-                "title": "ВС России нанесли по Украине массированный и девять групповых ударов",
-                "link": "https://lenta.ru/news/2027/01/01/vs-rossii-nanesli-po-ukraine-massirovannyy-i-devyat-gruppovyh-udarov/",
-                "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 12:47:43 +0300"
-            },
-            {
-                "title": "Минобороны заявило об адекватном ответе на все нарушения режима прекращения огня",
-                "link": "https://lenta.ru/news/2027/01/01/minoborony-zayavilo-ob-adekvatnom-otvete-na-vse-narusheniya-rezhima-prekrascheniya-ognya/",
-                "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 12:32:17 +0300"
-            },
-            {
-                "title": "Украина больше 4 тысяч раз нарушила режим прекращения огня",
-                "link": "https://lenta.ru/news/2027/01/01/ukraina-bolshe-4-tysyach-raz-narushila-rezhim-prekrascheniya-ognya/",
-                "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 12:24:29 +0300"
-            },
-            {
-                "title": "Михаил Романов пожелал россиянам счастья в 2027 году",
-                "link": "https://lenta.ru/news/2027/01/01/mihail-romanov-pozhelal-rossiyanam-schastya-v-2027-godu/",
-                "description": "\n    \n  ",
-                "pubDate": "Fri, 01 Jan 2027 12:03:26 +0300"
             }
         ],
-        "updated": "2027-01-01T17:15:45+00:00"
+        "updated": "2027-01-01T23:27:34+00:00"
     },
     {
         "source": "https://lenta.ru/rss/photo",
@@ -466,7 +466,7 @@
                 "pubDate": ""
             }
         ],
-        "updated": "2027-01-01T17:15:47+00:00"
+        "updated": "2027-01-01T23:27:36+00:00"
     },
     {
         "source": "https://stopgame.ru/rss/rss_news.xml",
@@ -533,12 +533,18 @@
                 "pubDate": "Tue, 29 Dec 2026 23:18:26 +0300"
             }
         ],
-        "updated": "2027-01-01T17:15:48+00:00"
+        "updated": "2027-01-01T23:27:37+00:00"
     },
     {
         "source": "https://www.drom.ru/export/xml/news.rss",
         "title": "Drom.ru: Новости",
         "items": [
+            {
+                "title": "Перечень оснований для аннулирования прав расширят с марта",
+                "link": "https://news.drom.ru/104575.html",
+                "description": "В России с 1 марта 2027 года изменятся правила медосвидетельствования водителей, сообщает ТАСС со ссылкой на пресс-центр МВД.",
+                "pubDate": "Sat, 02 Jan 2027 04:17:52 +1100"
+            },
             {
                 "title": "В России планово вырос утилизационный сбор на автомобили",
                 "link": "https://news.drom.ru/104574.html",
@@ -549,7 +555,7 @@
                 "title": "В США начал действовать запрет на автомобили из Китая, России и других «недружественных» стран",
                 "link": "https://news.drom.ru/104573.html",
                 "description": "В США с 1 января 2027 года начал действовать запрет на импорт автомобилей из Китая, России, Ирана и КНДР. Соответствующий закон подписал президент Соединенных Штатов Дональд Трамп.",
-                "pubDate": "Fri, 01 Jan 2027 19:50:41 +1100"
+                "pubDate": "Sat, 02 Jan 2027 04:06:04 +1100"
             },
             {
                 "title": "Недостроенный автозавод по выпуску Лады в Казахстане превратят в деревообрабатывающий цех",
@@ -580,15 +586,9 @@
                 "link": "https://news.drom.ru/104561.html",
                 "description": "Год был непростым, но интересным. То есть — как всегда. Названия классических автомобильных марок, пусть и не ушли еще в предания, но встречаются в основном на вторичном рынке и в вариантах «привезем, как другу». После «Москвича» возрожден (или все же рожден?) бренд Volga, но все понимают, что к отечественному автопрому это имеет весьма условное отношение. Долгожданный Атом рискует превратиться в очередной ё-мобиль. Официально в стране продаются почти исключительно лишь «китайцы» да «Жигули». Но и здесь есть события: старт продаж первого российского кроссовера со звучным названием Azimut, который Дром сразу же взял на длительный ресурсный тест.",
                 "pubDate": "Wed, 30 Dec 2026 16:02:29 +1100"
-            },
-            {
-                "title": "«Соллерс» начал выпускать «скорые помощи» с «автоматом»",
-                "link": "https://news.drom.ru/104567.html",
-                "description": "В регионы РФ начали поступать автомобили скорой медицинской помощи с автоматической коробкой передач. Единственным производителем таких машин в РФ является группа Sollers.",
-                "pubDate": "Wed, 30 Dec 2026 02:40:30 +1100"
             }
         ],
-        "updated": "2027-01-01T17:15:50+00:00"
+        "updated": "2027-01-01T23:27:38+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/all-about",
@@ -655,7 +655,7 @@
                 "pubDate": "Mon, 28 Dec 26 05:41:20 +0000"
             }
         ],
-        "updated": "2027-01-01T17:15:52+00:00"
+        "updated": "2027-01-01T23:27:39+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/anime",
@@ -722,7 +722,7 @@
                 "pubDate": "Thu, 24 Dec 26 06:00:00 +0000"
             }
         ],
-        "updated": "2027-01-01T17:15:53+00:00"
+        "updated": "2027-01-01T23:27:40+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/articles",
@@ -789,12 +789,18 @@
                 "pubDate": "Wed, 23 Dec 26 06:00:00 +0000"
             }
         ],
-        "updated": "2027-01-01T17:15:55+00:00"
+        "updated": "2027-01-01T23:27:41+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/hardware",
         "title": "Железная кухня - GoHa.Ru",
         "items": [
+            {
+                "title": "Смартфоны Pixel 11 подорожали на сумму до 350 долларов",
+                "link": "https://www.goha.ru/smartfony-pixel-11-podorozhali-na-summu-do-350-dollarov-dXRpo6",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NJ/2u/D6vAjV4XMy.jpg\" alt=\"Смартфоны Pixel 11 подорожали на сумму до 350 долларов\"/><br /><br />Сильнее всего подорожали некоторые модели с накопителем на 1 ТБ. Рост цен происходит на фоне высокого спроса на память и накопители для систем ИИ.<br /><br /><a href=\"https://www.goha.ru/smartfony-pixel-11-podorozhali-na-summu-do-350-dollarov-dXRpo6\">Читать дальше →</a>",
+                "pubDate": "Fri, 01 Jan 27 20:25:00 +0000"
+            },
             {
                 "title": "Обвал на рынке Хуацянбэй в Шэньчжэне: модули DDR4 резко упали в цене",
                 "link": "https://www.goha.ru/obval-na-rynke-huacyanbej-v-shenchzhene-moduli-ddr4-rezko-upali-v-cene-dZ1pKX",
@@ -848,20 +854,20 @@
                 "link": "https://www.goha.ru/eksperimentalnyj-kompilyator-gpucc-uskoril-sborku-linux-v-49-raz-blagodarya-videokarte-dm7Bz5",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Cd/5H/1oqcjgZNYf.jpg\" alt=\"Экспериментальный компилятор gpucc ускорил сборку Linux в 49 раз благодаря видеокарте\"/><br /><br />Разработчик Кристиан Клемон представил экспериментальный компилятор gpucc, который переносит большую часть процесса сборки программ с центрального процессора на видеокарту.<br /><br /><a href=\"https://www.goha.ru/eksperimentalnyj-kompilyator-gpucc-uskoril-sborku-linux-v-49-raz-blagodarya-videokarte-dm7Bz5\">Читать дальше →</a>",
                 "pubDate": "Fri, 01 Jan 27 11:42:11 +0000"
-            },
-            {
-                "title": "26-летняя видеокарта 3dfx Voodoo 5 запустила Painkiller на 44 FPS — помог новый кастомный драйвер ReinventFX",
-                "link": "https://www.goha.ru/26-letnyaya-videokarta-3dfx-voodoo-5-zapustila-painkiller-na-44-fps-pomog-novyj-kastomnyj-drajver-reinventfx-4w3DJm",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Be/l6/HsGnGM3sm6.jpg\" alt=\"26-летняя видеокарта 3dfx Voodoo 5 запустила Painkiller на 44 FPS — помог новый кастомный драйвер ReinventFX\"/><br /><br />Двухчиповый ускоритель 3dfx Voodoo 5 5500, вышедший еще в 2000 году, неожиданно получил вторую жизнь. <br /><br /><a href=\"https://www.goha.ru/26-letnyaya-videokarta-3dfx-voodoo-5-zapustila-painkiller-na-44-fps-pomog-novyj-kastomnyj-drajver-reinventfx-4w3DJm\">Читать дальше →</a>",
-                "pubDate": "Fri, 01 Jan 27 11:00:00 +0000"
             }
         ],
-        "updated": "2027-01-01T17:15:56+00:00"
+        "updated": "2027-01-01T23:27:42+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/industry",
         "title": "Индустрия - GoHa.Ru",
         "items": [
+            {
+                "title": "Grand Theft Auto 6 возглавила рейтинг упоминаний в прессе за 2026 год — 87 178 статей",
+                "link": "https://www.goha.ru/grand-theft-auto-6-vozglavila-rejting-upominanij-v-presse-za-2026-god-87-178-statej-dDm98B",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:DH/Vs/75Y1tHpuMq.jpg\" alt=\"Grand Theft Auto 6 возглавила рейтинг упоминаний в прессе за 2026 год — 87 178 статей\"/><br /><br />Аналитическое агентство ICO Partners подвело итоги медийной активности за 2026 год: безусловным лидером среди мировых профильных изданий стала Grand Theft Auto 6. <br /><br /><a href=\"https://www.goha.ru/grand-theft-auto-6-vozglavila-rejting-upominanij-v-presse-za-2026-god-87-178-statej-dDm98B\">Читать дальше →</a>",
+                "pubDate": "Fri, 01 Jan 27 18:00:00 +0000"
+            },
             {
                 "title": "Разработчики Marbles on Stream не собираются отказываться от ИИ из-за бойкота стримеров",
                 "link": "https://www.goha.ru/razrabotchiki-marbles-on-stream-ne-sobirayutsya-otkazyvatsya-ot-ii-iz-za-bojkota-strimerov-dN0pGq",
@@ -889,7 +895,7 @@
             {
                 "title": "Хидэо Кодзима раскрыл планы на 2027 год: OD, PHYSINT и три экранизации Death Stranding",
                 "link": "https://www.goha.ru/hideo-kodzima-raskryl-plany-na-2027-god-od-physint-i-tri-ekranizacii-death-stranding-xzBLPe",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Co/mM/HOhNlmzdpM.jpg\" alt=\"Хидэо Кодзима раскрыл планы на 2027 год: OD, PHYSINT и три экранизации Death Stranding\"/><br /><br />Гейм-дизайнер Хидэо Кодзима поздравил фанатов с Новым 2027 годом (годом Овцы) и поделился графиком работы Kojima Productions. Хоррор OD выходит на ключевой этап: после оставшихся сессий записи команда приступит к сборке игры на реальном железе. <br /><br /><a href=\"https://www.goha.ru/hideo-kodzima-raskryl-plany-na-2027-god-od-physint-i-tri-ekranizacii-death-stranding-xzBLPe\">Читать дальше →</a>",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Co/mM/HOhNlmzdpM.jpg\" alt=\"Хидэо Кодзима раскрыл планы на 2027 год: OD, PHYSINT и три экранизации Death Stranding\"/><br /><br />Геймдизайнер Хидэо Кодзима поздравил фанатов с Новым 2027 годом (годом Овцы) и поделился графиком работы Kojima Productions. Хоррор OD выходит на ключевой этап: после оставшихся сессий записи команда приступит к сборке игры на реальном железе. <br /><br /><a href=\"https://www.goha.ru/hideo-kodzima-raskryl-plany-na-2027-god-od-physint-i-tri-ekranizacii-death-stranding-xzBLPe\">Читать дальше →</a>",
                 "pubDate": "Fri, 01 Jan 27 09:56:57 +0000"
             },
             {
@@ -915,15 +921,9 @@
                 "link": "https://www.goha.ru/gejmdirektor-control-resonant-obyasnil-rol-sema-lejka-i-nameknul-na-novye-chasti-alan-wake-deoJLj",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NX/br/k7nTNwMgF8.jpg\" alt=\"Геймдиректор Control Resonant объяснил роль Сэма Лейка и намекнул на новые части Alan Wake\"/><br /><br />Геймдиректор Control Resonant Микаэль Касуринен в интервью RPG Site раскрыл распределение ролей внутри Remedy Entertainment.<br /><br /><a href=\"https://www.goha.ru/gejmdirektor-control-resonant-obyasnil-rol-sema-lejka-i-nameknul-na-novye-chasti-alan-wake-deoJLj\">Читать дальше →</a>",
                 "pubDate": "Thu, 31 Dec 26 16:00:00 +0000"
-            },
-            {
-                "title": "Друзья, читатели GoHa.Ru, поздравляем вас с Новым годом!",
-                "link": "https://www.goha.ru/druzya-chitateli-goharu-pozdravlyaem-vas-s-novym-godom-4Aw16O",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NU/fw/qxfHN85HJh.jpg\" alt=\"Друзья, читатели GoHa.Ru, поздравляем вас с Новым годом!\"/><br /><br />Желаем вам побольше хороших игр, интересных событий, крепкого здоровья и поводов для радости. <br /><br /><a href=\"https://www.goha.ru/druzya-chitateli-goharu-pozdravlyaem-vas-s-novym-godom-4Aw16O\">Читать дальше →</a>",
-                "pubDate": "Thu, 31 Dec 26 12:00:00 +0000"
             }
         ],
-        "updated": "2027-01-01T17:15:57+00:00"
+        "updated": "2027-01-01T23:27:43+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/media",
@@ -990,12 +990,18 @@
                 "pubDate": "Fri, 18 Dec 26 10:07:27 +0000"
             }
         ],
-        "updated": "2027-01-01T17:15:59+00:00"
+        "updated": "2027-01-01T23:27:44+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/mmorpg",
         "title": "MMORPG - GoHa.Ru",
         "items": [
+            {
+                "title": "Final Fantasy 11: на 2027 год запланированы новые сражения с боссами по мотивам сюжетных историй",
+                "link": "https://www.goha.ru/final-fantasy-11-na-2027-god-zaplanirovany-novye-srazheniya-s-bossami-po-motivam-syuzhetnyh-istorij-xRryQB",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:D3/0V/V2QkIObvkz.jpg\" alt=\"Final Fantasy 11: на 2027 год запланированы новые сражения с боссами по мотивам сюжетных историй\"/><br /><br />Разработчики также готовят повторное прохождение миссий, объединение систем перемещения и изменения с расчетом на 30-летие игры.<br /><br /><a href=\"https://www.goha.ru/final-fantasy-11-na-2027-god-zaplanirovany-novye-srazheniya-s-bossami-po-motivam-syuzhetnyh-istorij-xRryQB\">Читать дальше →</a>",
+                "pubDate": "Fri, 01 Jan 27 20:35:00 +0000"
+            },
             {
                 "title": "Mad World: Age of Darkness после перезапуска станет платной и откажется от продажи игровых преимуществ",
                 "link": "https://www.goha.ru/mad-world-age-of-darkness-posle-perezapuska-stanet-platnoj-i-otkazhetsya-ot-prodazhi-igrovyh-preimushhestv-l6VWjp",
@@ -1049,15 +1055,9 @@
                 "link": "https://www.goha.ru/misa-online-otkrytoe-beta-testirovanie-mmorpg-nachnetsya-8-yanvarya-lOmpeE",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Mq/Pl/psoZNbtgTb.jpg\" alt=\"Misa Online: открытое бета-тестирование MMORPG начнется 8 января\"/><br /><br />В трейлере показали поселение на воде, бой на круглой арене и большую огненную птицу. В Steam дата выхода игры пока не объявлена.<br /><br /><a href=\"https://www.goha.ru/misa-online-otkrytoe-beta-testirovanie-mmorpg-nachnetsya-8-yanvarya-lOmpeE\">Читать дальше →</a>",
                 "pubDate": "Thu, 31 Dec 26 21:24:19 +0000"
-            },
-            {
-                "title": "Последний патч BitCraft Online выйдет 21 января: что ждет MMORPG после ухода команды",
-                "link": "https://www.goha.ru/poslednij-patch-bitcraft-online-vyjdet-21-yanvarya-chto-zhdet-mmorpg-posle-uhoda-komandy-lrVW8R",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NJ/2B/TNXsDRy18M.jpg\" alt=\"Последний патч BitCraft Online выйдет 21 января: что ждет MMORPG после ухода команды\"/><br /><br />После девяти лет создания Clockwork Labs 31 января 2027 года остановит активную разработку MMORPG BitCraft Online. <br /><br /><a href=\"https://www.goha.ru/poslednij-patch-bitcraft-online-vyjdet-21-yanvarya-chto-zhdet-mmorpg-posle-uhoda-komandy-lrVW8R\">Читать дальше →</a>",
-                "pubDate": "Thu, 31 Dec 26 14:51:15 +0000"
             }
         ],
-        "updated": "2027-01-01T17:16:00+00:00"
+        "updated": "2027-01-01T23:27:45+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/mobile-games",
@@ -1124,7 +1124,7 @@
                 "pubDate": "Tue, 29 Dec 26 16:19:50 +0000"
             }
         ],
-        "updated": "2027-01-01T17:16:00+00:00"
+        "updated": "2027-01-01T23:27:45+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/movies-tvshows",
@@ -1191,12 +1191,42 @@
                 "pubDate": "Wed, 30 Dec 26 05:00:00 +0000"
             }
         ],
-        "updated": "2027-01-01T17:16:01+00:00"
+        "updated": "2027-01-01T23:27:46+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/news",
         "title": "Новости - GoHa.Ru",
         "items": [
+            {
+                "title": "Final Fantasy 11: на 2027 год запланированы новые сражения с боссами по мотивам сюжетных историй",
+                "link": "https://www.goha.ru/final-fantasy-11-na-2027-god-zaplanirovany-novye-srazheniya-s-bossami-po-motivam-syuzhetnyh-istorij-xRryQB",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:D3/0V/V2QkIObvkz.jpg\" alt=\"Final Fantasy 11: на 2027 год запланированы новые сражения с боссами по мотивам сюжетных историй\"/><br /><br />Разработчики также готовят повторное прохождение миссий, объединение систем перемещения и изменения с расчетом на 30-летие игры.<br /><br /><a href=\"https://www.goha.ru/final-fantasy-11-na-2027-god-zaplanirovany-novye-srazheniya-s-bossami-po-motivam-syuzhetnyh-istorij-xRryQB\">Читать дальше →</a>",
+                "pubDate": "Fri, 01 Jan 27 20:35:00 +0000"
+            },
+            {
+                "title": "Смартфоны Pixel 11 подорожали на сумму до 350 долларов",
+                "link": "https://www.goha.ru/smartfony-pixel-11-podorozhali-na-summu-do-350-dollarov-dXRpo6",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NJ/2u/D6vAjV4XMy.jpg\" alt=\"Смартфоны Pixel 11 подорожали на сумму до 350 долларов\"/><br /><br />Сильнее всего подорожали некоторые модели с накопителем на 1 ТБ. Рост цен происходит на фоне высокого спроса на память и накопители для систем ИИ.<br /><br /><a href=\"https://www.goha.ru/smartfony-pixel-11-podorozhali-na-summu-do-350-dollarov-dXRpo6\">Читать дальше →</a>",
+                "pubDate": "Fri, 01 Jan 27 20:25:00 +0000"
+            },
+            {
+                "title": "Ovates of the Wheel: анонсировано приключение в духе классических игр 1990-х",
+                "link": "https://www.goha.ru/ovates-of-the-wheel-anonsirovano-priklyuchenie-v-duhe-klassicheskih-igr-1990-h-xLop9N",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NG/EX/OD5C8w45q6.jpg\" alt=\"Ovates of the Wheel: анонсировано приключение в духе классических игр 1990-х\"/><br /><br />Игра выйдет на ПК в Steam. Разработчики сосредоточатся на исследовании отдельных регионов и подземелий, а не огромного открытого мира.<br /><br /><a href=\"https://www.goha.ru/ovates-of-the-wheel-anonsirovano-priklyuchenie-v-duhe-klassicheskih-igr-1990-h-xLop9N\">Читать дальше →</a>",
+                "pubDate": "Fri, 01 Jan 27 20:09:55 +0000"
+            },
+            {
+                "title": "Бейсбольная бита, авиаудары и зачистка зон: анонсирован одиночный экшен Every Last Zombie от очередного «соло-разработчика»",
+                "link": "https://www.goha.ru/bejsbolnaya-bita-aviaudary-i-zachistka-zon-anonsirovan-odinochnyj-ekshen-every-last-zombie-ot-ocherednogo-solo-razrabotchika-dXRpa6",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BE/bK/ttdJkdAmc9.jpg\" alt=\"Бейсбольная бита, авиаудары и зачистка зон: анонсирован одиночный экшен Every Last Zombie от очередного «соло-разработчика»\"/><br /><br />Разработчик-одиночка из студии Xoraxer Games представил дебютный трейлер одиночного экшена с видом сверху Every Last Zombie. Релиз игры в Steam намечен на 26 февраля 2027 года.<br /><br /><a href=\"https://www.goha.ru/bejsbolnaya-bita-aviaudary-i-zachistka-zon-anonsirovan-odinochnyj-ekshen-every-last-zombie-ot-ocherednogo-solo-razrabotchika-dXRpa6\">Читать дальше →</a>",
+                "pubDate": "Fri, 01 Jan 27 19:00:00 +0000"
+            },
+            {
+                "title": "Grand Theft Auto 6 возглавила рейтинг упоминаний в прессе за 2026 год — 87 178 статей",
+                "link": "https://www.goha.ru/grand-theft-auto-6-vozglavila-rejting-upominanij-v-presse-za-2026-god-87-178-statej-dDm98B",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:DH/Vs/75Y1tHpuMq.jpg\" alt=\"Grand Theft Auto 6 возглавила рейтинг упоминаний в прессе за 2026 год — 87 178 статей\"/><br /><br />Аналитическое агентство ICO Partners подвело итоги медийной активности за 2026 год: безусловным лидером среди мировых профильных изданий стала Grand Theft Auto 6. <br /><br /><a href=\"https://www.goha.ru/grand-theft-auto-6-vozglavila-rejting-upominanij-v-presse-za-2026-god-87-178-statej-dDm98B\">Читать дальше →</a>",
+                "pubDate": "Fri, 01 Jan 27 18:00:00 +0000"
+            },
             {
                 "title": "Игроки Assassin’s Creed Black Flag Resynced погладили 15 миллионов котиков и потопили 381 миллион кораблей",
                 "link": "https://www.goha.ru/igroki-assassins-creed-black-flag-resynced-pogladili-15-millionov-kotikov-i-potopili-381-million-korablej-l6VWep",
@@ -1226,44 +1256,26 @@
                 "link": "https://www.goha.ru/it-takes-another-two-predstavlen-tizer-prodolzheniya-kooperativnogo-priklyucheniya-dDm9RB",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Nj/FW/NHXGYpIhlx.jpg\" alt=\"It Takes Another Two: представлен тизер продолжения кооперативного приключения\"/><br /><br />Новую игру Hazelight выпустит Electronic Arts. В тизере показали кукольных персонажей и серого слона в короне.<br /><br /><a href=\"https://www.goha.ru/it-takes-another-two-predstavlen-tizer-prodolzheniya-kooperativnogo-priklyucheniya-dDm9RB\">Читать дальше →</a>",
                 "pubDate": "Fri, 01 Jan 27 15:45:10 +0000"
-            },
-            {
-                "title": "Первые четыре минуты аниме «ЛОНА» про будущее, восстание мертвецов, мозги, нейроны и память",
-                "link": "https://www.goha.ru/pervye-chetyre-minuty-anime-lona-pro-budushhee-vosstanie-mertvecov-mozgi-nejrony-i-pamyat-xLopzN",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BQ/57/NawXi7n97g.jpg\" alt=\"Первые четыре минуты аниме «ЛОНА» про будущее, восстание мертвецов, мозги, нейроны и память\"/><br /><br />До весеннего сезона еще далеко, но Wit Studio решила показать, с чего начнется аниме «ЛОНА», и залила первые четыре минуты на YouTube. Оригинальный сюжет перенесет зрителей в недалекое будущее.<br /><br /><a href=\"https://www.goha.ru/pervye-chetyre-minuty-anime-lona-pro-budushhee-vosstanie-mertvecov-mozgi-nejrony-i-pamyat-xLopzN\">Читать дальше →</a>",
-                "pubDate": "Fri, 01 Jan 27 15:07:00 +0000"
-            },
-            {
-                "title": "Bloodborne на ПК запустили с частотой 467 FPS без генерации кадров",
-                "link": "https://www.goha.ru/bloodborne-na-pk-zapustili-s-chastotoj-467-fps-bez-generacii-kadrov-4VepOn",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:N2/Dr/uxIy2nHng9.jpg\" alt=\"Bloodborne на ПК запустили с частотой 467 FPS без генерации кадров\"/><br /><br />Обновление также исправляет ошибки при высокой частоте кадров, улучшает стабильность сетевой игры и добавляет свободную камеру.<br /><br /><a href=\"https://www.goha.ru/bloodborne-na-pk-zapustili-s-chastotoj-467-fps-bez-generacii-kadrov-4VepOn\">Читать дальше →</a>",
-                "pubDate": "Fri, 01 Jan 27 15:04:37 +0000"
-            },
-            {
-                "title": "Обвал на рынке Хуацянбэй в Шэньчжэне: модули DDR4 резко упали в цене",
-                "link": "https://www.goha.ru/obval-na-rynke-huacyanbej-v-shenchzhene-moduli-ddr4-rezko-upali-v-cene-dZ1pKX",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Be/nu/D1FnAC9IiO.jpg\" alt=\"Обвал на рынке Хуацянбэй в Шэньчжэне: модули DDR4 резко упали в цене\"/><br /><br />На торговой площадке Хуацянбэй (Huaqiangbei) в китайском Шэньчжэне зафиксировано резкое падение цен на оперативную память DDR4. <br /><br /><a href=\"https://www.goha.ru/obval-na-rynke-huacyanbej-v-shenchzhene-moduli-ddr4-rezko-upali-v-cene-dZ1pKX\">Читать дальше →</a>",
-                "pubDate": "Fri, 01 Jan 27 14:08:45 +0000"
-            },
-            {
-                "title": "Почему раньше до этого не додумались? Рендер Tamnora для Blender ускоряет трассировку лучей в десятки раз за счет принципов обсчета для игр",
-                "link": "https://www.goha.ru/pochemu-ranshe-do-etogo-ne-dodumalis-render-tamnora-dlya-blender-uskoryaet-trassirovku-luchej-v-desyatki-raz-za-schet-principov-obscheta-dlya-igr-d72neQ",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:N1/wP/TZUrEFkFqH.jpg\" alt=\"Почему раньше до этого не додумались? Рендер Tamnora для Blender ускоряет трассировку лучей в десятки раз за счет принципов обсчета для игр\"/><br /><br />В мире 3D-графики появился любопытный открытый проект Tambora (лицензия GNU GPL 3.0), созданный разработчиком под ником ZDisket. <br /><br /><a href=\"https://www.goha.ru/pochemu-ranshe-do-etogo-ne-dodumalis-render-tamnora-dlya-blender-uskoryaet-trassirovku-luchej-v-desyatki-raz-za-schet-principov-obscheta-dlya-igr-d72neQ\">Читать дальше →</a>",
-                "pubDate": "Fri, 01 Jan 27 14:00:00 +0000"
-            },
-            {
-                "title": "World of Warcraft в 2027 году: патч 12.2 Eclipse, анонс The Last Titan и планы для Forever",
-                "link": "https://www.goha.ru/world-of-warcraft-v-2027-godu-patch-122-eclipse-anons-the-last-titan-i-plany-dlya-forever-4808KY",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:N2/AH/qsO2h5H4sr.jpg\" alt=\"World of Warcraft в 2027 году: патч 12.2 Eclipse, анонс The Last Titan и планы для Forever\"/><br /><br />После насыщенного 2026 года Blizzard откажется от BlizzCon 2027, но оставит плотный график для World of Warcraft. <br /><br /><a href=\"https://www.goha.ru/world-of-warcraft-v-2027-godu-patch-122-eclipse-anons-the-last-titan-i-plany-dlya-forever-4808KY\">Читать дальше →</a>",
-                "pubDate": "Fri, 01 Jan 27 13:52:21 +0000"
             }
         ],
-        "updated": "2027-01-01T17:16:02+00:00"
+        "updated": "2027-01-01T23:27:47+00:00"
     },
     {
         "source": "https://www.goha.ru/rss/videogames",
         "title": "Видеоигры - GoHa.Ru",
         "items": [
+            {
+                "title": "Ovates of the Wheel: анонсировано приключение в духе классических игр 1990-х",
+                "link": "https://www.goha.ru/ovates-of-the-wheel-anonsirovano-priklyuchenie-v-duhe-klassicheskih-igr-1990-h-xLop9N",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:NG/EX/OD5C8w45q6.jpg\" alt=\"Ovates of the Wheel: анонсировано приключение в духе классических игр 1990-х\"/><br /><br />Игра выйдет на ПК в Steam. Разработчики сосредоточатся на исследовании отдельных регионов и подземелий, а не огромного открытого мира.<br /><br /><a href=\"https://www.goha.ru/ovates-of-the-wheel-anonsirovano-priklyuchenie-v-duhe-klassicheskih-igr-1990-h-xLop9N\">Читать дальше →</a>",
+                "pubDate": "Fri, 01 Jan 27 20:09:55 +0000"
+            },
+            {
+                "title": "Бейсбольная бита, авиаудары и зачистка зон: анонсирован одиночный экшен Every Last Zombie от очередного «соло-разработчика»",
+                "link": "https://www.goha.ru/bejsbolnaya-bita-aviaudary-i-zachistka-zon-anonsirovan-odinochnyj-ekshen-every-last-zombie-ot-ocherednogo-solo-razrabotchika-dXRpa6",
+                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:BE/bK/ttdJkdAmc9.jpg\" alt=\"Бейсбольная бита, авиаудары и зачистка зон: анонсирован одиночный экшен Every Last Zombie от очередного «соло-разработчика»\"/><br /><br />Разработчик-одиночка из студии Xoraxer Games представил дебютный трейлер одиночного экшена с видом сверху Every Last Zombie. Релиз игры в Steam намечен на 26 февраля 2027 года.<br /><br /><a href=\"https://www.goha.ru/bejsbolnaya-bita-aviaudary-i-zachistka-zon-anonsirovan-odinochnyj-ekshen-every-last-zombie-ot-ocherednogo-solo-razrabotchika-dXRpa6\">Читать дальше →</a>",
+                "pubDate": "Fri, 01 Jan 27 19:00:00 +0000"
+            },
             {
                 "title": "Игроки Assassin’s Creed Black Flag Resynced погладили 15 миллионов котиков и потопили 381 миллион кораблей",
                 "link": "https://www.goha.ru/igroki-assassins-creed-black-flag-resynced-pogladili-15-millionov-kotikov-i-potopili-381-million-korablej-l6VWep",
@@ -1311,21 +1323,9 @@
                 "link": "https://www.goha.ru/igrokam-the-first-descendant-razdadut-bolee-20-millionov-zolota-v-chest-novogo-goda-d72naQ",
                 "description": "<img align=\"left\" src=\"https://images.goha.ru/E:DK/2r/ZPFobAL65c.jpg\" alt=\"Игрокам The First Descendant раздадут более 20 миллионов золота в честь Нового года\"/><br /><br />Разработчики The First Descendant поздравили игроков с окончанием 2026 года и подготовили праздничный подарок. Каждый потомок, который заглянет в игру во время акции, сможет забрать внушительную порцию ресурсов и несколько полезных предметов.<br /><br /><a href=\"https://www.goha.ru/igrokam-the-first-descendant-razdadut-bolee-20-millionov-zolota-v-chest-novogo-goda-d72naQ\">Читать дальше →</a>",
                 "pubDate": "Fri, 01 Jan 27 12:02:45 +0000"
-            },
-            {
-                "title": "Неофициальный ПК-порт The Order: 1886 получил трассировку лучей, DLSS 5 и генерацию кадров до 4х",
-                "link": "https://www.goha.ru/neoficialnyj-pk-port-the-order-1886-poluchil-trassirovku-luchej-dlss-5-i-generaciyu-kadrov-do-4h-dm7Bg5",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Co/c0/jHs8QmJ4hY.jpg\" alt=\"Неофициальный ПК-порт The Order: 1886 получил трассировку лучей, DLSS 5 и генерацию кадров до 4х\"/><br /><br />Разработчик под ником Seecto выпустил The Order 1886 RTX Enhanced — новый форк неофициального нативного ПК-порта эксклюзива PlayStation 4. <br /><br /><a href=\"https://www.goha.ru/neoficialnyj-pk-port-the-order-1886-poluchil-trassirovku-luchej-dlss-5-i-generaciyu-kadrov-do-4h-dm7Bg5\">Читать дальше →</a>",
-                "pubDate": "Fri, 01 Jan 27 12:00:00 +0000"
-            },
-            {
-                "title": "Forza Horizon 6 получила свой Marathon и внедорожный Subaru Outback Wilderness",
-                "link": "https://www.goha.ru/forza-horizon-6-poluchila-svoj-marathon-i-vnedorozhnyj-subaru-outback-wilderness-lEDBZJ",
-                "description": "<img align=\"left\" src=\"https://images.goha.ru/E:Mn/UO/hqRCjc8Ixg.jpg\" alt=\"Forza Horizon 6 получила свой Marathon и внедорожный Subaru Outback Wilderness\"/><br /><br />Разработчики Forza Horizon 6 начали новый год с пополнения автомобильного парка и свежих развлечений на острове Legend Island. Игрокам стала доступна Subaru Outback Wilderness 2024 года — полноприводный универсал, подготовленный для поездок по бездорожью.<br /><br /><a href=\"https://www.goha.ru/forza-horizon-6-poluchila-svoj-marathon-i-vnedorozhnyj-subaru-outback-wilderness-lEDBZJ\">Читать дальше →</a>",
-                "pubDate": "Fri, 01 Jan 27 11:25:39 +0000"
             }
         ],
-        "updated": "2027-01-01T17:16:04+00:00"
+        "updated": "2027-01-01T23:27:48+00:00"
     },
     {
         "source": "https://www.igromania.ru/rss/news.rss",
@@ -1392,12 +1392,18 @@
                 "pubDate": "Wed, 30 Dec 2026 18:11:00 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:06+00:00"
+        "updated": "2027-01-01T23:27:50+00:00"
     },
     {
         "source": "https://www.mk.ru/rss/culture/index.xml",
         "title": "Все Культура - Московский Комсомолец",
         "items": [
+            {
+                "title": "«Исполнения желаний и мира»: Цискаридзе рассказал, за что благодарит 2026 и что ждет от 2027",
+                "link": "https://www.mk.ru/culture/2027/01/01/ispolneniya-zhelaniy-i-mira-ciskaridze-rasskazal-za-chto-blagodarit-2026-i-chto-zhdet-ot-2027.html",
+                "description": "С наступившим 2027 годом читателей «МК» поздравляет Николай Цискаридзе",
+                "pubDate": "Fri, 01 Jan 2027 20:32:49 +0300"
+            },
             {
                 "title": "Писатели – предсказатели будущего: может ли литература приоткрывать завесу завтрашнего дня",
                 "link": "https://www.mk.ru/culture/2027/01/01/pisateli-predskazateli-budushhego-mozhet-li-literatura-priotkryvat-zavesu-zavtrashnego-dnya.html",
@@ -1451,15 +1457,9 @@
                 "link": "https://www.mk.ru/culture/2027/01/01/v-evropeyskoy-strane-ne-stali-otmenyat-translyaciyu-koncerta-s-rossiyskim-dirizherom.html",
                 "description": "Нидерландская телерадиокорпорация NOS проведёт трансляцию традиционного новогоднего концерта Венской филармонии, за дирижёрским пультом которого встанет россиянин Туган Сохиев",
                 "pubDate": "Fri, 01 Jan 2027 11:04:02 +0300"
-            },
-            {
-                "title": "Сценаристка культовых фильмов Тима Бертона умерла от неизлечимой болезни",
-                "link": "https://www.mk.ru/culture/2027/01/01/scenaristka-kultovykh-filmov-tima-bertona-umerla-ot-neizlechimoy-bolezni.html",
-                "description": "Американская сценаристка Кэролайн Томпсон, работавшая над фильмами «Эдвард Руки-ножницы» и «Кошмар перед Рождеством», умерла в возрасте 70 лет",
-                "pubDate": "Fri, 01 Jan 2027 00:47:11 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:07+00:00"
+        "updated": "2027-01-01T23:27:52+00:00"
     },
     {
         "source": "https://www.mk.ru/rss/economics/index.xml",
@@ -1526,146 +1526,158 @@
                 "pubDate": "Thu, 31 Dec 2026 14:07:47 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:08+00:00"
+        "updated": "2027-01-01T23:27:53+00:00"
     },
     {
         "source": "https://www.mk.ru/rss/incident/index.xml",
         "title": "Все Проишествия - Московский Комсомолец",
         "items": [
             {
-                "title": "Два жителя российского региона пострадали 1 января в ходе удара ВСУ",
-                "link": "https://www.mk.ru/incident/2027/01/01/dva-zhitelya-rossiyskogo-regiona-postradali-1-yanvarya-v-khode-udara-vsu.html",
-                "description": "Так, в городе Шебекино в результате атаки дрона на автомобиль пострадал мужчина. У него диагностировали акубаротравму.",
-                "pubDate": "Fri, 01 Jan 2027 19:57:05 +0300"
+                "title": "Больницы Ирана привели в повышенную готовность из-за атак США",
+                "link": "https://www.mk.ru/incident/2027/01/02/bolnicy-irana-priveli-v-povyshennuyu-gotovnost-iz-za-atak-ssha.html",
+                "description": "Все больницы, медицинские центры и базы скорой помощи в Иране приведены в состояние повышенной готовности. Об этом сообщает иранское агентство Mehr.",
+                "pubDate": "Sat, 02 Jan 2027 02:05:18 +0300"
             },
             {
-                "title": "Хакеры обрушили сайт налоговой службы европейской страны",
-                "link": "https://www.mk.ru/incident/2027/01/01/khakery-obrushili-sayt-nalogovoy-sluzhby-evropeyskoy-strany.html",
-                "description": "Налоговое ведомство Франции приняло решение временно отключить собственный интернет-ресурс",
-                "pubDate": "Fri, 01 Jan 2027 19:41:28 +0300"
+                "title": "Проезд закрывали на Камчатке из-за серьезного шторма",
+                "link": "https://www.mk.ru/incident/2027/01/02/proezd-zakryvali-na-kamchatke-iz-za-sereznogo-shtorma.html",
+                "description": "Движение для всех видов транспорта на участке автодороги между селом Усть-Большерецк и поселком Октябрьский на Камчатке полностью восстановлено. Об этом сообщает ГУ МЧС России по региону.",
+                "pubDate": "Sat, 02 Jan 2027 01:52:49 +0300"
             },
             {
-                "title": "Школьник лишился четырёх пальцев из‑за петарды в новогоднюю ночь",
-                "link": "https://www.mk.ru/incident/2027/01/01/shkolnik-lishilsya-chetyryokh-palcev-iz-za-petardy-v-novogodnyuyu-noch.html",
-                "description": "Новогодняя ночь в Нижегородской области обернулась для девяти человек травмами",
-                "pubDate": "Fri, 01 Jan 2027 19:25:21 +0300"
+                "title": "Президент заявил о почти трех десятках погибших в результате атаки",
+                "link": "https://www.mk.ru/incident/2027/01/02/prezident-zayavil-o-pochti-trekh-desyatkakh-pogibshikh-v-rezultate-ataki.html",
+                "description": "В северном департаменте Ла-Гуахира в результате авиаудара колумбийских военных погибли по меньшей мере 29 членов группировки «Конкистадоры Сьерра-Невады». Об этом сообщает Reuters со ссылкой на президента Абелардо де ла Эсприэлью.",
+                "pubDate": "Sat, 02 Jan 2027 00:54:51 +0300"
             },
             {
-                "title": "Сотрудники атакованного колледжа в Старобельске получили благодарность от президента",
-                "link": "https://www.mk.ru/incident/2027/01/01/sotrudniki-atakovannogo-kolledzha-v-starobelske-poluchili-blagodarnost-ot-prezidenta.html",
-                "description": "Благодарность от президента Российской Федерации была объявлена трем работникам филиала Луганского государственного педагогического университета, расположенного в Старобельске",
-                "pubDate": "Fri, 01 Jan 2027 19:20:21 +0300"
+                "title": "В российском регионе объявлен траур по погибшим",
+                "link": "https://www.mk.ru/incident/2027/01/02/v-rossiyskom-regione-obyavlen-traur-po-pogibshim.html",
+                "description": "Второе января объявлено в Курской области днем траура в память о 23 погибших в результате атаки ВСУ на город Льгов. Об этом сообщает оперативный штаб региона в своих соцсетях.",
+                "pubDate": "Sat, 02 Jan 2027 00:44:24 +0300"
             },
             {
-                "title": "Свыше тысячи человек забрали в полицию в новогоднюю ночь в российском городе",
-                "link": "https://www.mk.ru/incident/2027/01/01/svyshe-tysyachi-chelovek-zabrali-v-policiyu-v-novogodnyuyu-noch-v-rossiyskom-gorode.html",
-                "description": "В новогоднюю ночь полиция Санкт‑Петербурга провела масштабный рейд в историческом центре города",
-                "pubDate": "Fri, 01 Jan 2027 19:13:34 +0300"
+                "title": "Пожар в Туле: пострадали два пенсионера",
+                "link": "https://www.mk.ru/incident/2027/01/01/pozhar-v-tule-postradali-dva-pensionera.html",
+                "description": "В Туле при пожаре в частном жилом доме пострадали два пожилых человека. Об этом сообщает пресс-служба ГУ МЧС по Тульской области.",
+                "pubDate": "Fri, 01 Jan 2027 23:54:07 +0300"
             },
             {
-                "title": "Бастрыкин потребовал доклад о ранении двух подростков петардами в новогоднюю ночь",
-                "link": "https://www.mk.ru/incident/2027/01/01/bastrykin-potreboval-doklad-o-ranenii-dvukh-podrostkov-petardami-v-novogodnyuyu-noch.html",
-                "description": "В Тульской области двое подростков 16 и 17 лет получили телесные повреждения при использовании пиротехнического изделия",
-                "pubDate": "Fri, 01 Jan 2027 18:55:57 +0300"
+                "title": "В Молдавии зафиксировали нарушение воздушной границы мотодельтапланом, прибывшим с Украины",
+                "link": "https://www.mk.ru/incident/2027/01/01/v-moldavii-zafiksirovali-narushenie-vozdushnoy-granicy-motodeltaplanom-pribyvshim-s-ukrainy.html",
+                "description": "По информации министерства обороны Молдавии, местные средства контроля воздушного пространства зафиксировали факт нелегального пересечения государственной границы мотодельтапланом",
+                "pubDate": "Fri, 01 Jan 2027 23:50:18 +0300"
             },
             {
-                "title": "Пожар под бой курантов случился в отеле с россиянами",
-                "link": "https://www.mk.ru/incident/2027/01/01/pozhar-pod-boy-kurantov-sluchilsya-v-otele-s-rossiyanami.html",
-                "description": "Возгорание оперативно ликвидировали. А вот гости уже успели разбежаться.",
-                "pubDate": "Fri, 01 Jan 2027 18:46:02 +0300"
+                "title": "Российские ученые сообщили о землетрясении на Камчатке",
+                "link": "https://www.mk.ru/incident/2027/01/01/rossiyskie-uchenye-soobshhili-o-zemletryasenii-na-kamchatke.html",
+                "description": "На Камчатке сейсмологи зафиксировали землетрясение магнитудой 5,4",
+                "pubDate": "Fri, 01 Jan 2027 23:44:46 +0300"
             },
             {
-                "title": "Известно, когда в Курске установят выбитые при атаке ВСУ окна в многоквартирном доме",
-                "link": "https://www.mk.ru/incident/2027/01/01/izvestno-kogda-v-kurske-ustanovyat-vybitye-pri-atake-vsu-okna-v-mnogokvartirnom-dome.html",
-                "description": "Напомним, удар по областному центру был нанесен 30 декабря. К сожалению, без повреждений не обошлось.",
-                "pubDate": "Fri, 01 Jan 2027 18:37:42 +0300"
+                "title": "Фигуранта резонансного дела об избиении военнообязанных вновь заметили на службе",
+                "link": "https://www.mk.ru/incident/2027/01/01/figuranta-rezonansnogo-dela-ob-izbienii-voennoobyazannykh-vnov-zametili-na-sluzhbe.html",
+                "description": "Ранее осужденный по делу об избиении военнообязанных Андрей Яцкив продолжает работать в территориальном центре комплектования (ТЦК, аналог военкомата) в Тернополе на западе Украины",
+                "pubDate": "Fri, 01 Jan 2027 23:36:55 +0300"
             },
             {
-                "title": "Двое детей оказались в больнице после игр с петардами в Новый год",
-                "link": "https://www.mk.ru/incident/2027/01/01/dvoe-detey-okazalis-v-bolnice-posle-igr-s-petardami-v-novyy-god.html",
-                "description": "Новогодние праздники омрачились двумя случаями травмирования детей петардами",
-                "pubDate": "Fri, 01 Jan 2027 18:33:51 +0300"
+                "title": "В российском регионе 2 ребенка были доставлены в медицинские учреждения после инцидентов с петардами",
+                "link": "https://www.mk.ru/incident/2027/01/01/v-rossiyskom-regione-2-rebenka-byli-dostavleny-v-medicinskie-uchrezhdeniya-posle-incidentov-s-petardami.html",
+                "description": "В Калининградской области 2 ребенка были доставлены в медицинские учреждения после инцидентов с петардами",
+                "pubDate": "Fri, 01 Jan 2027 23:35:23 +0300"
             },
             {
-                "title": "В российском городе в первый день 2027 года под окнами дома нашли тело девушки",
-                "link": "https://www.mk.ru/incident/2027/01/01/v-rossiyskom-gorode-v-pervyy-den-2027-goda-pod-oknami-doma-nashli-telo-devushki.html",
-                "description": "В Тюмени в районе Дударева ночью 1 января обнаружили тело под окнами многоэтажки, сообщается в социальных сетях",
-                "pubDate": "Fri, 01 Jan 2027 18:25:29 +0300"
+                "title": "Житель Подмосковья убил супругу топором во время застолья",
+                "link": "https://www.mk.ru/incident/2027/01/01/zhitel-podmoskovya-ubil-suprugu-toporom-vo-vremya-zastolya.html",
+                "description": "В подмосковных Химках мужчина убил свою супругу, после чего покончил с собой",
+                "pubDate": "Fri, 01 Jan 2027 23:24:38 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:10+00:00"
+        "updated": "2027-01-01T23:27:54+00:00"
     },
     {
         "source": "https://www.mk.ru/rss/politics/index.xml",
         "title": "Вся Политика - Московский Комсомолец",
         "items": [
             {
-                "title": "Бойцы ВС РФ с передовой поздравили россиян с праздником",
-                "link": "https://www.mk.ru/politics/2027/01/01/boycy-vs-rf-s-peredovoy-pozdravili-rossiyan-s-prazdnikom.html",
-                "description": "С передовой линии фронта военнослужащие 3-го армейского корпуса и 78-го мотострелкового полка, входящего в состав 42-й дивизии «Север-Ахмат» Южной группировки войск, направили поздравления гражданам России по случаю наступления Нового года",
-                "pubDate": "Fri, 01 Jan 2027 20:12:54 +0300"
+                "title": "Израильское издание сообщило о попытке ликвидации высокопоставленного иранского чиновника",
+                "link": "https://www.mk.ru/politics/2027/01/02/izrailskoe-izdanie-soobshhilo-o-popytke-likvidacii-vysokopostavlennogo-iranskogo-chinovnika.html",
+                "description": "Атака на иранский город Мешхед была осуществлена Израилем с целью ликвидации одного из высокопоставленных иранских деятелей, утверждает корреспондент издания Axios Барак Равид со ссылкой на информированные источники",
+                "pubDate": "Sat, 02 Jan 2027 02:22:27 +0300"
             },
             {
-                "title": "В недружественной стране отменили льготный проезд российским пенсионерам",
-                "link": "https://www.mk.ru/politics/2027/01/01/v-nedruzhestvennoy-strane-otmenili-lgotnyy-proezd-rossiyskim-pensioneram.html",
-                "description": "Власти Риги лишили пенсионеров с гражданством России и Беларуси права на бесплатный проезд в общественном транспорте столицы",
-                "pubDate": "Fri, 01 Jan 2027 19:59:31 +0300"
+                "title": "Стало известно о планах Ирана после новых ударов США",
+                "link": "https://www.mk.ru/politics/2027/01/02/stalo-izvestno-o-planakh-irana-posle-novykh-udarov-ssha.html",
+                "description": "Иран в ближайшее время намерен нанести ответные удары после новой атаки на территорию Исламской Республики",
+                "pubDate": "Sat, 02 Jan 2027 02:17:32 +0300"
             },
             {
-                "title": "Под новый год в Одесской области сотрудники ТЦК силой затолкали мужчину в автомобиль",
-                "link": "https://www.mk.ru/politics/2027/01/01/pod-novyy-god-v-odesskoy-oblasti-sotrudniki-tck-siloy-zatolkali-muzhchinu-v-avtomobil.html",
-                "description": "Под Новый год в городе Саврань, расположенном в Одесской области, произошел инцидент, связанный с мобилизацией",
-                "pubDate": "Fri, 01 Jan 2027 19:50:18 +0300"
+                "title": "США и Израиль нанесли новые удары по территории Ирана",
+                "link": "https://www.mk.ru/politics/2027/01/02/ssha-i-izrail-nanesli-novye-udary-po-territorii-irana.html",
+                "description": "Вооруженные силы США и Израиля нанесли удары по нескольким объектам на территории Ирана",
+                "pubDate": "Sat, 02 Jan 2027 02:13:21 +0300"
             },
             {
-                "title": "Туск назвал три своих новогодних обещания",
-                "link": "https://www.mk.ru/politics/2027/01/01/tusk-nazval-tri-svoikh-novogodnikh-obeshhaniya.html",
-                "description": "Премьер-министр Польши Дональд Туск поделился тремя обещаниями на 2027 год, поставив на первое место победу на осенних парламентских выборах",
-                "pubDate": "Fri, 01 Jan 2027 19:49:43 +0300"
+                "title": "Cepия мощных взрывов потрясла еще четыре иранских города",
+                "link": "https://www.mk.ru/politics/2027/01/02/cepiya-moshhnykh-vzryvov-potryasla-eshhe-chetyre-iranskikh-goroda.html",
+                "description": "Госудapcтвeнная тeлepaдиοкoмпания Иpaнa пepeдaлa экcтренное сообщение о том, чтo cepия взpывов одновременно прoизошлa в 4 нaceлeнных пунктax cтраны,⁫ среди кoтоpыx οкaзaлиcь Казвин, Эйлам, Μapиван и Исфахан",
+                "pubDate": "Sat, 02 Jan 2027 01:59:39 +0300"
             },
             {
-                "title": "Трамп заявил о сильном финансовом положении США",
-                "link": "https://www.mk.ru/politics/2027/01/01/tramp-zayavil-o-silnom-finansovom-polozhenii-ssha.html",
-                "description": "Американский лидер заявил, что для него честь быть президентом в «такой важный период истории».",
-                "pubDate": "Fri, 01 Jan 2027 19:34:27 +0300"
+                "title": "На Украине заявили о планах Лондона по замене Зеленского",
+                "link": "https://www.mk.ru/politics/2027/01/02/na-ukraine-zayavili-o-planakh-londona-po-zamene-zelenskogo.html",
+                "description": "Британская разведывательная служба МИ-6 может оказать содействие бывшему послу Украины в Лондоне Валерию Залужному в его приходе к власти",
+                "pubDate": "Sat, 02 Jan 2027 01:59:17 +0300"
             },
             {
-                "title": "Граждане страны НАТО назвали главную проблему страны",
-                "link": "https://www.mk.ru/politics/2027/01/01/grazhdane-strany-nato-nazvali-glavnuyu-problemu-strany.html",
-                "description": "Согласно декабрьскому исследованию общественного мнения, проведенному центром ASAL Araştırma, свыше 61% жителей Турции видят ключевую проблему страны в экономических трудностях, инфляции и высоком уровне цен",
-                "pubDate": "Fri, 01 Jan 2027 19:26:49 +0300"
+                "title": "Трамп потребовал от Кубы масштабных реформ на фоне атак",
+                "link": "https://www.mk.ru/politics/2027/01/02/tramp-potreboval-ot-kuby-masshtabnykh-reform-na-fone-atak.html",
+                "description": "Власти США требуют от кубинского руководства согласия на масштабные политические и экономические реформы. Об этом сообщает газета The Wall Street Journal со ссылкой на информированные источники.",
+                "pubDate": "Sat, 02 Jan 2027 01:41:56 +0300"
             },
             {
-                "title": "В Финляндии указали на ошибку Стубба в оценке России",
-                "link": "https://www.mk.ru/politics/2027/01/01/v-finlyandii-ukazali-na-oshibku-stubba-v-ocenke-rossii.html",
-                "description": "Член национально-консервативной партии Финляндии &#34;Альянс свободы&#34; Армандо Мема считает ошибочным заявление президента страны Александера Стубба",
-                "pubDate": "Fri, 01 Jan 2027 19:17:55 +0300"
+                "title": "Британский премьер созвал экстренное совещание по Ирану на фоне эвакуации дипломатов",
+                "link": "https://www.mk.ru/politics/2027/01/02/britanskiy-premer-sozval-ekstrennoe-soveshhanie-po-iranu-na-fone-evakuacii-diplomatov.html",
+                "description": "Глава правительства Великобритании Энди Бернем организовал внеочередное совещание, посвященное ситуации вокруг Ирана, на фоне вывода из страны британских дипломатов",
+                "pubDate": "Sat, 02 Jan 2027 01:36:35 +0300"
             },
             {
-                "title": "ВС РФ задержали разработку баллистических ракет и беспилотников на Украине",
-                "link": "https://www.mk.ru/politics/2027/01/01/vs-rf-zaderzhali-razrabotku-ballisticheskikh-raket-i-bespilotnikov-na-ukraine.html",
-                "description": "Глава украинской компании Fire Point, занимающейся производством ракет и дронов, Ирина Терех сообщила о задержке в разработке баллистических ракет",
-                "pubDate": "Fri, 01 Jan 2027 19:15:15 +0300"
+                "title": "В Иране сообщили о серии взрывов",
+                "link": "https://www.mk.ru/politics/2027/01/02/v-irane-soobshhili-o-serii-vzryvov.html",
+                "description": "В городе Мешхед, расположенном на северо-востоке Ирана, были слышны звуки трех взрывов",
+                "pubDate": "Sat, 02 Jan 2027 01:29:38 +0300"
             },
             {
-                "title": "В Армении считают, что экс-президента Роберта Кочаряна пытаются убить",
-                "link": "https://www.mk.ru/politics/2027/01/01/v-armenii-schitayut-chto-eks-prezidenta-roberta-kocharyana-pytayutsya-ubit.html",
-                "description": "Вечером 30 декабря 2-го президента Армении Роберта Кочаряна экстренно вернули из больницы, куда он попал из-за гипертонического криза, обратно в СИЗО",
-                "pubDate": "Fri, 01 Jan 2027 19:06:16 +0300"
+                "title": "СМИ: Трамп принял решение о нанесении новых ударов по Ирану",
+                "link": "https://www.mk.ru/politics/2027/01/02/smi-tramp-prinyal-reshenie-o-nanesenii-novykh-udarov-po-iranu.html",
+                "description": "Президент США Дональд Трамп якобы намерен одобрить нанесение новых авиаударов по территории Ирана",
+                "pubDate": "Sat, 02 Jan 2027 01:24:23 +0300"
             },
             {
-                "title": "Стубб объяснил, зачем Финляндия держит «патроны в стволе»",
-                "link": "https://www.mk.ru/politics/2027/01/01/stubb-obyasnil-zachem-finlyandiya-derzhit-patrony-v-stvole.html",
-                "description": "Президент Финляндии Александр Стубб выступил с новогодним обращением и изложил подход к дипломатии. По его словам, мягкая речь при наличии &#34;патронов в стволе&#34; предпочтительнее обратной ситуации. Он подчеркнул, что без обороны сдерживание теряет убедительность.",
-                "pubDate": "Fri, 01 Jan 2027 19:04:17 +0300"
+                "title": "Немецкая пресса раскрыла скандальные подробности об отношениях Шольца и Байдена",
+                "link": "https://www.mk.ru/politics/2027/01/02/nemeckaya-pressa-raskryla-skandalnye-podrobnosti-ob-otnosheniyakh-sholca-i-baydena.html",
+                "description": "Бывший глава правительства Германии Олаф Шольц утаивал сведения о плачевном физическом состоянии экс-президента Америки Джо Байдена и до самого конца верил в его победу на очередных выборах",
+                "pubDate": "Sat, 02 Jan 2027 01:18:31 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:11+00:00"
+        "updated": "2027-01-01T23:27:55+00:00"
     },
     {
         "source": "https://www.mk.ru/rss/science/index.xml",
         "title": "Все Наука - Московский Комсомолец",
         "items": [
+            {
+                "title": "Власти испытали экспериментальный дрон",
+                "link": "https://www.mk.ru/science/2027/01/02/vlasti-ispytali-eksperimentalnyy-dron.html",
+                "description": "Шведская компания AirForestry сообщила об успешном испытании дрона для лесозаготовок. Об этом сообщают шведские СМИ.",
+                "pubDate": "Sat, 02 Jan 2027 02:01:46 +0300"
+            },
+            {
+                "title": "Учёные нашли способ заранее вычислить любителей гипноза",
+                "link": "https://www.mk.ru/science/2027/01/01/uchyonye-nashli-sposob-zaranee-vychislit-lyubiteley-gipnoza.html",
+                "description": "Профессор психологии Римского университета Ла Сапиенца Вильфредо Де Паскуалис изучил более 10 работ с электроэнцефалограммой людей, которым гипноз помогал приглушить боль. Статья вышла в Frontiers in Psychology. ",
+                "pubDate": "Fri, 01 Jan 2027 20:34:55 +0300"
+            },
             {
                 "title": "Чёрные дыры ранней Вселенной росли по чужому расписанию",
                 "link": "https://www.mk.ru/science/2027/01/01/chyornye-dyry-ranney-vselennoy-rosli-po-chuzhomu-raspisaniyu.html",
@@ -1713,26 +1725,38 @@
                 "link": "https://www.mk.ru/science/2027/01/01/uchyonye-sdelali-neozhidannyy-vyvod-o-zemletryaseniyakh.html",
                 "description": "Медленные землетрясения всё чаще становятся объектом изучения сейсмологов",
                 "pubDate": "Fri, 01 Jan 2027 12:15:07 +0300"
-            },
-            {
-                "title": "На территории Великобритании впервые за столетие родились необычные животные",
-                "link": "https://www.mk.ru/science/2026/12/31/na-territorii-velikobritanii-vpervye-za-stoletie-rodilis-neobychnye-zhivotnye.html",
-                "description": "На территории Великобритании впервые за столетие появились на свет потомки диких лесных кошек",
-                "pubDate": "Thu, 31 Dec 2026 22:44:43 +0300"
-            },
-            {
-                "title": "Физик предложил объяснение необычному сигналу подземного детектора",
-                "link": "https://www.mk.ru/science/2026/12/31/fizik-predlozhil-obyasnenie-neobychnomu-signalu-podzemnogo-detektora.html",
-                "description": "Итальянский физик Маттиа Ди Мауро предложил модель, которая может объяснить необычное событие, зарегистрированное детектором темной материи LUX-ZEPLIN в США",
-                "pubDate": "Thu, 31 Dec 2026 15:12:23 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:12+00:00"
+        "updated": "2027-01-01T23:27:57+00:00"
     },
     {
         "source": "https://www.mk.ru/rss/social/index.xml",
         "title": "Все Общество - Московский Комсомолец",
         "items": [
+            {
+                "title": "В Москве временно приостановят движение на двух участках метро",
+                "link": "https://www.mk.ru/social/2027/01/02/v-moskve-vremenno-priostanovyat-dvizhenie-na-dvukh-uchastkakh-metro.html",
+                "description": "Движение поездов на отрезке Люблинско-Дмитровской ветки московской подземки, включающем станции «Кожуховская», «Печатники» и «Волжская», будет приостановлено с субботы вплоть до 18 января",
+                "pubDate": "Sat, 02 Jan 2027 01:05:05 +0300"
+            },
+            {
+                "title": "В подмосковном МЧС срочно обратились к жителям региона из-за погоды",
+                "link": "https://www.mk.ru/social/2027/01/02/v-podmoskovnom-mchs-srochno-obratilis-k-zhitelyam-regiona-iz-za-pogody.html",
+                "description": "Сотрудники экстренных служб предупредили жителей Подмосковья о неблагоприятных погодных условиях в субботу",
+                "pubDate": "Sat, 02 Jan 2027 00:12:13 +0300"
+            },
+            {
+                "title": "Учёные узнали, как вещество из зеленого чая влияет на аппетит и вес",
+                "link": "https://www.mk.ru/social/2027/01/01/uchyonye-uznali-kak-veshhestvo-iz-zelenogo-chaya-vliyaet-na-appetit-i-ves.html",
+                "description": "Исследование, проведенное японскими учеными, пролило свет на потенциальное воздействие эпигаллокатехин-галлата (EGCG) — ключевого компонента зеленого чая — на человеческий организм",
+                "pubDate": "Fri, 01 Jan 2027 22:21:55 +0300"
+            },
+            {
+                "title": "Умер известный тренер по тяжелой атлетике",
+                "link": "https://www.mk.ru/social/2027/01/01/umer-izvestnyy-trener-po-tyazheloy-atletike.html",
+                "description": "Спортивная федерация страны объявила о смерти известного специалиста, однако не раскрыла подробностей произошедшего",
+                "pubDate": "Fri, 01 Jan 2027 21:29:39 +0300"
+            },
             {
                 "title": "2027 – «суперпростой» год после череды «непростых»: математика объясняет, почему его так называют",
                 "link": "https://www.mk.ru/social/2027/01/01/2027-superprostoy-god-posle-cheredy-neprostykh-matematika-obyasnyaet-pochemu-ego-tak-nazyvayut.html",
@@ -1768,38 +1792,44 @@
                 "link": "https://www.mk.ru/social/2027/01/01/v-rossii-soobshhili-kogda-vse-tverdye-kommunalnye-otkhody-v-strane-budut-pererabatyvatsya.html",
                 "description": "Согласно Стратегии сохранения и устойчивого использования биологического разнообразия до 2036 года, утвержденной правительством РФ, к 2030 году общая доля перерабатываемых твердых коммунальных отходов должна составить 100%",
                 "pubDate": "Fri, 01 Jan 2027 18:29:04 +0300"
-            },
-            {
-                "title": "Гимн, станции метро, дешевые часы: какие новогодние подарки дарили власти своим гражданам 1 января",
-                "link": "https://www.mk.ru/social/2027/01/01/gimn-stancii-metro-deshevye-chasy-kakie-novogodnie-podarki-darili-vlasti-svoim-grazhdanam-1-yanvarya.html",
-                "description": "Новогодний праздник это самый ощутимый календарный рубеж",
-                "pubDate": "Fri, 01 Jan 2027 18:25:34 +0300"
-            },
-            {
-                "title": "Государство возьмёт под контроль цены на 24 продукта",
-                "link": "https://www.mk.ru/social/2027/01/01/gosudarstvo-vozmyot-pod-kontrol-ceny-na-24-produkta.html",
-                "description": "С 1 января в России действует закон, который позволяет государству получать информацию о том, как формируются цены на 24 основные группы продовольствия. Правом собирать эти сведения наделили Минсельхоз, Минпромторг, Минэкономразвития, ФАС и Росстат.",
-                "pubDate": "Fri, 01 Jan 2027 18:22:26 +0300"
-            },
-            {
-                "title": "Полине Дибровой и Роману Товстику пригрозили проклятием",
-                "link": "https://www.mk.ru/social/2027/01/01/poline-dibrovoy-i-romanu-tovstiku-prigrozili-proklyatiem.html",
-                "description": "Блогер и коуч Инна Тлиашинова публично выступила против Полины Дибровой и предпринимателя Романа Товстика",
-                "pubDate": "Fri, 01 Jan 2027 18:07:21 +0300"
-            },
-            {
-                "title": "Умер Луи Перес, сооснователь группы Los Lobos, исполнившей La Bamba",
-                "link": "https://www.mk.ru/social/2027/01/01/umer-lui-peres-soosnovatel-gruppy-los-lobos-ispolnivshey-la-bamba.html",
-                "description": "Американский музыкант Луи Перес, один из основателей рок-группы Los Lobos, скончался в возрасте 73 лет",
-                "pubDate": "Fri, 01 Jan 2027 18:07:09 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:13+00:00"
+        "updated": "2027-01-01T23:27:58+00:00"
     },
     {
         "source": "https://www.mk.ru/rss/sport/index.xml",
         "title": "Все Спорт - Московский Комсомолец",
         "items": [
+            {
+                "title": "Российского хоккеиста не допустили к матчу НХЛ из-за нарушения командных правил",
+                "link": "https://www.mk.ru/sport/2027/01/02/rossiyskogo-khokkeista-ne-dopustili-k-matchu-nkhl-iz-za-narusheniya-komandnykh-pravil.html",
+                "description": "Российский форвард «Питтсбурга» Евгений Малкин пропустит матч регулярного чемпионата Национальной хоккейной лиги (НХЛ) против «Миннесоты» из-за нарушения внутреннего регламента клуба",
+                "pubDate": "Sat, 02 Jan 2027 00:01:48 +0300"
+            },
+            {
+                "title": "Глава МОК высказалась об ограничениях для спортсменов",
+                "link": "https://www.mk.ru/sport/2027/01/01/glava-mok-vyskazalas-ob-ogranicheniyakh-dlya-sportsmenov.html",
+                "description": "Президент Международного олимпийского комитета (МОК) Кирсти Ковентри призвала обеспечить спортсменам равный и безопасный доступ к международным соревнованиям и Олимпийским играм независимо от их гражданства",
+                "pubDate": "Fri, 01 Jan 2027 23:02:22 +0300"
+            },
+            {
+                "title": "В ФРГ заявили, что 11 стран отказались играть с Россией на ЧМ по хоккею",
+                "link": "https://www.mk.ru/sport/2027/01/01/v-frg-zayavili-chto-11-stran-otkazalis-igrat-s-rossiey-na-chm-po-khokkeyu.html",
+                "description": "Представители 11 из 16 национальных хоккейных федераций заявили о намерении отказаться от матчей со сборной России на чемпионате мира 2027 года в Германии",
+                "pubDate": "Fri, 01 Jan 2027 22:58:22 +0300"
+            },
+            {
+                "title": "Бывший чемпион по смешанным единоборствам Розальский умер в 48 лет",
+                "link": "https://www.mk.ru/sport/2027/01/01/byvshiy-chempion-po-smeshannym-edinoborstvam-rozalskiy-umer-v-48-let.html",
+                "description": "Марцин Розальский, ранее занимавший пост чемпиона KSW в тяжелой весовой категории, скончался в возрасте 48 лет",
+                "pubDate": "Fri, 01 Jan 2027 22:44:52 +0300"
+            },
+            {
+                "title": " Открыт прием заявок на учебно-тренировочные сборы в «Росинке» и «Белых камнях»",
+                "link": "https://cheb.mk.ru/sport/2027/01/01/otkryt-priem-zayavok-na-uchebno-trenirovochnye-sbory-v-rosinke-i-belykh-kamnyakh.html",
+                "description": "Центр спортивной подготовки сборных команд Чувашской Республики имени А",
+                "pubDate": "Fri, 01 Jan 2027 21:23:31 +0300"
+            },
             {
                 "title": "С семикилометровой пробежки начали 2027 год 65 липчан",
                 "link": "https://www.mk-lipetsk.ru/sport/2027/01/01/s-semikilometrovoy-probezhki-nachali-2027-god-65-lipchan.html",
@@ -1829,44 +1859,26 @@
                 "link": "https://kuban.mk.ru/sport/2027/01/01/v-novorossiyske-1-yanvarya-proveli-sportivnyy-zabeg.html",
                 "description": "Новороссийцы начали новый год с активного спортивного забега",
                 "pubDate": "Fri, 01 Jan 2027 19:14:12 +0300"
-            },
-            {
-                "title": "Красивые тосты в Лозанне и визовые замки в Европе: бессилие МОК",
-                "link": "https://www.mk.ru/sport/2027/01/01/krasivye-tosty-v-lozanne-i-vizovye-zamki-v-evrope-bessilie-mok.html",
-                "description": "Мнение шеф-редактора отдела «МК-Спорт» Сергея Алексеева о том, почему новогоднее обращение президента Международного олимпийского комитета Кирсти Ковентри с призывом обеспечить спортсменам с любым паспортом справедливый доступ к соревнованиям выглядит как набор красивых деклараций, за которыми по-прежнему скрывается полное бессилие Лозанны перед санкционной машиной Евросоюза.",
-                "pubDate": "Fri, 01 Jan 2027 18:51:21 +0300"
-            },
-            {
-                "title": "Тайная операция в Риме и охота на Роналду: возвращение тренера в дерби",
-                "link": "https://www.mk.ru/sport/2027/01/01/taynaya-operaciya-v-rime-i-okhota-na-ronaldu-vozvrashhenie-trenera-v-derbi.html",
-                "description": "Главный тренер лидирующего в чемпионате Саудовской Аравии «Аль-Хиляля» Симоне Индзаги совершил стремительное возвращение в строй после экстренной операции за считаные часы до главного матча зимы — дерби Эр-Рияда против «Аль-Насра». Итальянский специалист прибыл в расположение команды, чтобы в пятницу вечером остановить Криштиану Роналду в его погоне за золотом и историческим рекордом.",
-                "pubDate": "Fri, 01 Jan 2027 18:36:52 +0300"
-            },
-            {
-                "title": "Многократная чемпионка мира годами добивалась взаимности от любимого",
-                "link": "https://www.mk.ru/sport/2027/01/01/mnogokratnaya-chempionka-mira-godami-dobivalas-vzaimnosti-ot-lyubimogo.html",
-                "description": "Четырехкратная чемпионка мира по фигурному катанию Каори Сакамото поделилась трогательными подробностями своей личной жизни и рассказала, как изменились ее будни после завершения любительской карьеры. Прославленная японская фигуристка откровенно призналась, что на протяжении двух с половиной лет была безответно влюблена в будущего мужа и первой решилась признаться ему в чувствах.",
-                "pubDate": "Fri, 01 Jan 2027 18:21:14 +0300"
-            },
-            {
-                "title": "Главная звезда «Барселоны» вернулась в строй перед жарким дерби",
-                "link": "https://www.mk.ru/sport/2027/01/01/glavnaya-zvezda-barselony-vernulas-v-stroy-pered-zharkim-derbi.html",
-                "description": "Каталонская «Барселона» получила роскошное кадровое усиление перед принципиальным выездным дерби против «Эспаньола» в восемнадцатом туре чемпионата Испании. Главный тренер сине-гранатовых Ханс-Дитер Флик официально подтвердил, что девятнадцатилетний нападающий Ламин Ямаль полностью восстановился после травмы правого подколенного сухожилия, из-за которой пропустил целый месяц.",
-                "pubDate": "Fri, 01 Jan 2027 18:10:57 +0300"
-            },
-            {
-                "title": "Известный чемпион UFC ушел от тренера",
-                "link": "https://www.mk.ru/sport/2027/01/01/izvestnyy-chempion-ufc-ushel-ot-trenera.html",
-                "description": "Александр Волкановски, занимающий позицию чемпиона UFC в полулегком весе, завершил свое сотрудничество с многолетним наставником Джо Лопесом и покинул зал Freestyle MMA",
-                "pubDate": "Fri, 01 Jan 2027 17:56:04 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:14+00:00"
+        "updated": "2027-01-01T23:27:59+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/football/se/",
         "title": "Спорт-Экспресс. Футбол",
         "items": [
+            {
+                "title": "«Лидс» нанес поражение «Эвертону»",
+                "link": "https://www.sport-express.ru/football/england/news/lids-everton-schet-3-1-rezultat-matcha-chempionata-anglii-1-yanvarya-2027-2491868/",
+                "description": "«Лидс» победил «Эвертон» в домашнем матче 19-го тура чемпионата Англии — 3:1.",
+                "pubDate": "Sat, 02 Jan 2027 02:03:00 +0300"
+            },
+            {
+                "title": "«Аль-Наср» с Роналду в составе проиграл «Аль-Хилялю»",
+                "link": "https://www.sport-express.ru/football/saudovskaya-araviya/news/al-nasr-al-hilyal-schet-i-rezultat-matcha-17-tura-chempionata-saudovskoy-aravii-1-yanvarya-2027-2491847/",
+                "description": "«Аль-Наср» уступил «Аль-Хилялю» в домашнем матче 17-го тура чемпионата Саудовской Аравии — 0:1.",
+                "pubDate": "Fri, 01 Jan 2027 21:27:00 +0300"
+            },
             {
                 "title": "Сафонов: «Многое в этот Новый год было непривычно. Время идет, меняются и традиции»",
                 "link": "https://www.sport-express.ru/football/france/news/safonov-mnogoe-v-etot-novyy-god-bylo-neprivychno-vremya-idet-menyayutsya-i-tradicii-2491838/",
@@ -1914,21 +1926,9 @@
                 "link": "https://www.sport-express.ru/football/spain/news/flik-zayavil-chto-zhoan-garsiya-i-lamin-yamal-gotovy-k-matchu-s-espanolom-2491800/",
                 "description": "Главный тренер «Барселоны» Ханси Флик сообщил, что Ламин Ямаль, Эрик Гарсия и Жоан Гарсия могут принять участие в матче 18-го тура чемпионата Испании с «Эспаньолом».",
                 "pubDate": "Fri, 01 Jan 2027 16:54:00 +0300"
-            },
-            {
-                "title": "«Аль-Наср» — «Аль-Хиляль»: во сколько начало матча чемпионата Саудовской Аравии, где смотреть трансляцию",
-                "link": "https://www.sport-express.ru/football/saudovskaya-araviya/news/al-nasr-al-hilyal-vo-skolko-nachalo-matcha-chempionata-saudovskoy-aravii-s-ronaldu-gde-smotret-translyaciyu-1-yanvarya-2027-2489157/",
-                "description": "Встреча пройдет на стадионе «Аль-Авваль Парк» в Эр-Рияде (Саудовская Аравия).",
-                "pubDate": "Fri, 01 Jan 2027 16:30:00 +0300"
-            },
-            {
-                "title": "Силкин: «По РПЛ не скучаю, есть чем заняться»",
-                "link": "https://www.sport-express.ru/football/rfpl/news/silkin-po-rpl-ne-skuchayu-est-chem-zanyatsya-2491796/",
-                "description": "Бывший главный тренер «Динамо» Сергей Силкин в разговоре с «СЭ» заявил, что не скучает по российскому футболу.",
-                "pubDate": "Fri, 01 Jan 2027 16:05:00 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:16+00:00"
+        "updated": "2027-01-01T23:28:00+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/formula1/se/",
@@ -1953,141 +1953,141 @@
                 "pubDate": "Thu, 31 Dec 2026 16:04:00 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:17+00:00"
+        "updated": "2027-01-01T23:28:01+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/hockey/se/",
         "title": "Спорт-Экспресс. Хоккей",
         "items": [
             {
-                "title": "Капитан «Тампы» Хедман — о Кучерове после отстранения: «Он игрок поколения»",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/kapitan-tampy-hedman-o-kucherove-posle-otstraneniya-on-igrok-pokoleniya-2491798/",
-                "description": "Капитан «Тампы» Виктор Хедман прокомментировал отстранение от состава нападающего Никиты Кучерова. Шведский защитник назвал россиянина игроком поколения.",
-                "pubDate": "Fri, 01 Jan 2027 16:36:00 +0300"
+                "title": "Тренер «Питтсбурга» Мьюз: «Малкин пропустил встречу с «Миннесотой». Он принес глубокие извинения»",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/trener-pittsburga-den-myuz-evgeniy-malkin-propustil-vstrechu-s-minnesotoy-on-prines-glubokie-izvineniya-2491869/",
+                "description": "Главный тренер «Питтсбурга» Дэн Мьюз прокомментировал решение об отстранении российского нападающего Евгения Малкина на игру регулярного чемпионата НХЛ с «Миннесотой».",
+                "pubDate": "Sat, 02 Jan 2027 02:10:00 +0300"
             },
             {
-                "title": "«Сибирь» подписала контракт с Мальцевым",
-                "link": "https://www.sport-express.ru/hockey/khl/news/sibir-podpisala-kontrakt-s-malcevym-2491797/",
-                "description": "«Сибирь» объявила о подписании контракта с нападающим Максимом Мальцевым.",
-                "pubDate": "Fri, 01 Jan 2027 16:20:00 +0300"
+                "title": "«Чикаго» обыграл «Бостон», Хуснутдинов забил гол",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/chikago-boston-schet-3-2-rezultat-matcha-nhl-1-yanvarya-2027-2491867/",
+                "description": "«Чикаго» победил «Бостон» в домашнем матче регулярного чемпионата НХЛ — 3:2.",
+                "pubDate": "Sat, 02 Jan 2027 01:51:00 +0300"
             },
             {
-                "title": "НХЛ, расписание и результаты 1-2 января: «Сан-Хосе» — «Филадельфия», «Питтсбург» — «Миннесота». Все матчи",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/nhl-raspisanie-rezultaty-i-video-golov-1-2-yanvarya-2027-neshvill-florida-san-hose-filadelfiya-pittsburg-minnesota-2491789/",
-                "description": "Матчи регулярного чемпионата НХЛ.",
-                "pubDate": "Fri, 01 Jan 2027 15:00:00 +0300"
+                "title": "«Нэшвилл» переиграл «Флориду» в овертайме",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/neshvill-florida-schet-4-3-b-rezultat-matcha-nhl-1-yanvarya-2026-2491866/",
+                "description": "«Нэшвилл» победил «Флориду» в домашнем матче регулярного чемпионата НХЛ — 4:3 Б.",
+                "pubDate": "Sat, 02 Jan 2027 01:43:00 +0300"
             },
             {
-                "title": "Выбранный «Питтсбургом» на драфте Плант стал лучшим бомбардиром Кубка Шпенглера",
-                "link": "https://www.sport-express.ru/hockey/europe/news/vybrannyy-pittsburgom-na-drafte-nhl-napadayuschiy-zem-plant-stal-luchshim-bombardirom-kubka-shpenglera-2026-2491787/",
-                "description": "Нападающий сборной игроков студенческих команд США Зэм Плант стал лучшим бомбардиром Кубка Шпенглера в Давосе.",
-                "pubDate": "Fri, 01 Jan 2027 14:13:00 +0300"
+                "title": "Малкин не сыграет с «Миннесотой» из-за пропуска командного собрания",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/malkin-ne-sygraet-s-minnesotoy-iz-za-propuska-komandnogo-sobraniya-2491865/",
+                "description": "Нападающий «Питтсбурга» Евгений Малкин не выйдет на лед в матче регулярного чемпионата НХЛ против «Миннесоты», сообщает пресс-служба «Пингвинз».",
+                "pubDate": "Fri, 01 Jan 2027 23:54:00 +0300"
             },
             {
-                "title": "Генменеджер клуба Бобровского взял на себя ответственность за неудачи команды",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/genmenedzher-kluba-bobrovskogo-vzyal-na-sebya-otvetstvennost-za-neudachi-komandy-2491751/",
-                "description": "Генеральный менеджер «Торонто» Джон Чайка обратился к владельцам сезонных абонементов клуба на фоне неудачного выступления команды в регулярном чемпионате НХЛ.",
-                "pubDate": "Fri, 01 Jan 2027 13:44:00 +0300"
+                "title": "Форвард «Тампы» Хагель — об отстранении Кучерова: «Без него паршиво, но такова реальность»",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/forvard-tampy-hagel-ob-otstranenii-kucherova-bez-nego-parshivo-no-takova-realnost-2491863/",
+                "description": "Форвард «Тампы» Брэндон Хагель прокомментировал ситуацию с отстранением от состава россиянина Никиты Кучерова.",
+                "pubDate": "Fri, 01 Jan 2027 23:25:00 +0300"
             },
             {
-                "title": "Кули первым в истории НХЛ поучаствовал в трех знаковых голах одного клуба",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-yuty-logan-kuli-pervym-v-istorii-nhl-pouchastvoval-v-treh-znakovyh-golah-odnogo-kluba-1-yanvarya-2027-2491783/",
-                "description": "Нападающий «Юты» Логан Кули отметился результативной передачей в матче регулярного чемпионата НХЛ с «Колорадо» (2:1).",
-                "pubDate": "Fri, 01 Jan 2027 12:10:00 +0300"
+                "title": "«Питтсбург» — «Миннесота»: во сколько начало матча НХЛ, где смотреть трансляцию",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/pittsburg-minnesota-vo-skolko-nachalo-matcha-nhl-gde-smotret-translyaciyu-2-yanvarya-2027-2489158/",
+                "description": "Встреча состоится на арене «Пи-Пи-Джи Пэйнтс» в Питтсбурге (США).",
+                "pubDate": "Fri, 01 Jan 2027 23:00:00 +0300"
             },
             {
-                "title": "Малкин вышел на третье место по количеству матчей в регулярных чемпионатах НХЛ среди россиян",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/malkin-vyshel-na-trete-mesto-po-kolichestvu-matchey-v-regulyarnyh-chempionatah-nhl-sredi-rossiyan-2491745/",
-                "description": "Нападающий «Питтсбурга» Евгений Малкин поднялся на третью строчку в списке российских хоккеистов по количеству матчей в регулярных чемпионатах НХЛ.",
-                "pubDate": "Fri, 01 Jan 2027 11:55:00 +0300"
+                "title": "Макдэвид признан лучшим игроком месяца в НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/makdevid-priznan-luchshim-igrokom-mesyaca-v-nhl-2491860/",
+                "description": "Нападающий «Эдмонтона» Коннор Макдэвид стал лучшим игроком декабря в НХЛ, сообщает пресс-служба лиги.",
+                "pubDate": "Fri, 01 Jan 2027 22:50:00 +0300"
             },
             {
-                "title": "16-летний канадский хоккеист приблизился к рекорду Гретцки и Бедарда на МЧМ",
-                "link": "https://www.sport-express.ru/hockey/news/16-letniy-kanadskiy-hokkeist-priblizilsya-k-rekordu-gretcki-i-bedarda-na-mchm-2491750/",
-                "description": "Нападающий сборной Канады Мэддокс Шульц возглавил список лучших снайперов молодежного чемпионата мира по хоккею 2027 года по итогам группового этапа.",
-                "pubDate": "Fri, 01 Jan 2027 11:54:01 +0300"
+                "title": "В Канаде после гола российского хоккеиста Овчарова на арене включили «Матушку»",
+                "link": "https://www.sport-express.ru/hockey/juniors/news/v-kanade-posle-gola-rossiyskogo-hokkeista-ovcharova-na-arene-vklyuchili-matushku-2491857/",
+                "description": "Песню Татьяны Куртуковой «Матушка» включили на канадской арене «Сентр Видеотрон» во время матча регулярного чемпионата Главной юниорской хоккейной лиги Квебека, сообщает РИА Новости.",
+                "pubDate": "Fri, 01 Jan 2027 22:10:00 +0300"
             },
             {
-                "title": "КХЛ назвала лучших игроков декабря",
-                "link": "https://www.sport-express.ru/hockey/khl/news/khl-nazvala-luchshih-igrokov-dekabrya-2026-2491743/",
-                "description": "Континентальная хоккейная лига определила лауреатов декабря в четырех номинациях FONBET чемпионата КХЛ. Награды получили представители четырех клубов.",
-                "pubDate": "Fri, 01 Jan 2027 11:30:01 +0300"
+                "title": "Хедман и Карлсон установили уникальное достижение в НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/zaschitniki-tampy-viktor-hedman-i-dzhon-karlson-ustanovili-unikalnoe-dostizhenie-v-nhl-proveli-1200-match-v-odnoy-igre-2491854/",
+                "description": "Защитники «Тампы» Виктор Хедман и Джон Карлсон одновременно провели свои 1200-е матчи в регулярных чемпионатах НХЛ.",
+                "pubDate": "Fri, 01 Jan 2027 22:09:00 +0300"
             },
             {
-                "title": "Кочетков первым среди вратарей НХЛ одержал 21 победу в сезоне",
-                "link": "https://www.sport-express.ru/hockey/nhl/news/golkiper-karoliny-petr-kochetkov-pervym-sredi-vratarey-nhl-oderzhal-21-pobedu-v-sezone-2026-27-2491782/",
-                "description": "Вратарь «Каролины» Петр Кочетков стал первым голкипером НХЛ, одержавшим 21 победу в сезоне-2026/27.",
-                "pubDate": "Fri, 01 Jan 2027 11:29:00 +0300"
+                "title": "Шарангович побил рекорд Грабовского по голам в НХЛ среди белорусов",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/egor-sharangovich-pobil-rekord-mihaila-grabovskogo-po-golam-v-nhl-sredi-belorusov-statistika-31-dekabrya-2026-2491853/",
+                "description": "Нападающий «Калгари» Егор Шарангович стал лучшим снайпером среди уроженцев Белоруссии в истории регулярных чемпионатов НХЛ.",
+                "pubDate": "Fri, 01 Jan 2027 21:55:00 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:18+00:00"
+        "updated": "2027-01-01T23:28:03+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/news/se/",
         "title": "Спорт-Экспресс. Все новости",
         "items": [
             {
-                "title": "Косторная вспомнила проблемы со здоровьем и успехи сына, подводя итоги 2026 года",
-                "link": "https://www.sport-express.ru/figure-skating/news/kostornaya-vspomnila-problemy-so-zdorovem-i-uspehi-syna-podvodya-itogi-2026-goda-2491820/",
-                "description": "Чемпионка Европы по фигурному катанию Алена Косторная подвела итоги прошедшего года и поблагодарила болельщиков за поддержку в непростые периоды своей жизни.",
-                "pubDate": "Fri, 01 Jan 2027 20:10:00 +0300"
+                "title": "Тренер «Питтсбурга» Мьюз: «Малкин пропустил встречу с «Миннесотой». Он принес глубокие извинения»",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/trener-pittsburga-den-myuz-evgeniy-malkin-propustil-vstrechu-s-minnesotoy-on-prines-glubokie-izvineniya-2491869/",
+                "description": "Главный тренер «Питтсбурга» Дэн Мьюз прокомментировал решение об отстранении российского нападающего Евгения Малкина на игру регулярного чемпионата НХЛ с «Миннесотой».",
+                "pubDate": "Sat, 02 Jan 2027 02:10:00 +0300"
             },
             {
-                "title": "Сафонов: «Многое в этот Новый год было непривычно. Время идет, меняются и традиции»",
-                "link": "https://www.sport-express.ru/football/france/news/safonov-mnogoe-v-etot-novyy-god-bylo-neprivychno-vremya-idet-menyayutsya-i-tradicii-2491838/",
-                "description": "Российский вратарь «ПСЖ» Матвей Сафонов рассказал, как изменились его традиции в новогодние праздники.",
-                "pubDate": "Fri, 01 Jan 2027 20:05:02 +0300"
+                "title": "«Лидс» нанес поражение «Эвертону»",
+                "link": "https://www.sport-express.ru/football/england/news/lids-everton-schet-3-1-rezultat-matcha-chempionata-anglii-1-yanvarya-2027-2491868/",
+                "description": "«Лидс» победил «Эвертон» в домашнем матче 19-го тура чемпионата Англии — 3:1.",
+                "pubDate": "Sat, 02 Jan 2027 02:03:00 +0300"
             },
             {
-                "title": "Кодзима переведет OD на реальное железо в 2027 году — разработчик рассказал о будущем PHYSINT",
-                "link": "https://www.sport-express.ru/cybersport/videogames/news/hideo-kodzima-rasskazal-o-planah-na-od-i-physint-v-2027-godu-2491811/",
-                "description": "Хоррор OD войдет в решающую стадию разработки, а команда начнет собирать игру на реальном оборудовании. Параллельно Kojima Productions продолжит работу над PHYSINT.",
-                "pubDate": "Fri, 01 Jan 2027 20:05:00 +0300"
+                "title": "«Чикаго» обыграл «Бостон», Хуснутдинов забил гол",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/chikago-boston-schet-3-2-rezultat-matcha-nhl-1-yanvarya-2027-2491867/",
+                "description": "«Чикаго» победил «Бостон» в домашнем матче регулярного чемпионата НХЛ — 3:2.",
+                "pubDate": "Sat, 02 Jan 2027 01:51:00 +0300"
             },
             {
-                "title": "Физиотерапевт назвала силовые упражнения, которые полезны триатлетам",
-                "link": "https://www.sport-express.ru/trops/training/news/fizioterapevt-nazvala-silovye-uprazhneniya-kotorye-polezny-triatletam-2491053/",
-                "description": "Одних универсальных приседаний недостаточно: упражнения следует подбирать под слабые места и особенности каждой дисциплины.",
-                "pubDate": "Fri, 01 Jan 2027 20:00:01 +0300"
+                "title": "«Нэшвилл» переиграл «Флориду» в овертайме",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/neshvill-florida-schet-4-3-b-rezultat-matcha-nhl-1-yanvarya-2026-2491866/",
+                "description": "«Нэшвилл» победил «Флориду» в домашнем матче регулярного чемпионата НХЛ — 4:3 Б.",
+                "pubDate": "Sat, 02 Jan 2027 01:43:00 +0300"
             },
             {
-                "title": "Бразильский футболист Артур Салес умер в 24 года после травмы головы на тренировке",
-                "link": "https://www.sport-express.ru/football/braziliya/news/brazilskiy-futbolist-artur-sales-umer-v-24-goda-posle-travmy-golovy-na-trenirovke-2491836/",
-                "description": "Бразильский нападающий южноафриканской команды «Мамелоди Сандаунз» Артур Салес скончался в возрасте 24 лет, сообщает пресс-служба клуба.",
-                "pubDate": "Fri, 01 Jan 2027 19:54:00 +0300"
+                "title": "Малкин не сыграет с «Миннесотой» из-за пропуска командного собрания",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/malkin-ne-sygraet-s-minnesotoy-iz-za-propuska-komandnogo-sobraniya-2491865/",
+                "description": "Нападающий «Питтсбурга» Евгений Малкин не выйдет на лед в матче регулярного чемпионата НХЛ против «Миннесоты», сообщает пресс-служба «Пингвинз».",
+                "pubDate": "Fri, 01 Jan 2027 23:54:00 +0300"
             },
             {
-                "title": "Щербакова вышла на лед 1 января: «Уже трудимся»",
-                "link": "https://www.sport-express.ru/figure-skating/news/scherbakova-vyshla-na-led-1-yanvarya-uzhe-trudimsya-2491832/",
-                "description": "Олимпийская чемпионка по фигурному катанию Анна Щербакова 1 января вышла на лед, чтобы репетировать новогоднее шоу.",
-                "pubDate": "Fri, 01 Jan 2027 19:50:00 +0300"
+                "title": "Российский пловец Минаков оценил свои результаты в 2026 году",
+                "link": "https://www.sport-express.ru/swimming/news/rossiyskiy-plovec-minakov-ocenil-svoi-rezultaty-v-2026-godu-2491864/",
+                "description": "Российский пловец Андрей Минаков заявил, что его результаты в 2026 году подтверждают, что он движется в верном направлении.",
+                "pubDate": "Fri, 01 Jan 2027 23:40:00 +0300"
             },
             {
-                "title": "Грикспор рассказал о тяжелом расставании с Потаповой: «У нас не получилось»",
-                "link": "https://www.sport-express.ru/tennis/atp/news/grikspor-rasskazal-o-tyazhelom-rasstavanii-s-potapovoy-u-nas-ne-poluchilos-2491835/",
-                "description": "Нидерландский теннисист Таллон Грикспор подтвердил, что расстался с россиянкой Анастасией Потаповой и объяснил, что помешало их отношениям.",
-                "pubDate": "Fri, 01 Jan 2027 19:46:00 +0300"
+                "title": "Форвард «Тампы» Хагель — об отстранении Кучерова: «Без него паршиво, но такова реальность»",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/forvard-tampy-hagel-ob-otstranenii-kucherova-bez-nego-parshivo-no-takova-realnost-2491863/",
+                "description": "Форвард «Тампы» Брэндон Хагель прокомментировал ситуацию с отстранением от состава россиянина Никиты Кучерова.",
+                "pubDate": "Fri, 01 Jan 2027 23:25:00 +0300"
             },
             {
-                "title": "Рудковская рассказала, как проходит новогодний марафон шоу Плющенко: «91 день без выходных»",
-                "link": "https://www.sport-express.ru/figure-skating/news/rudkovskaya-rasskazala-kak-prohodit-novogodniy-marafon-shou-plyuschenko-91-den-bez-vyhodnyh-2491819/",
-                "description": "Продюсер Яна Рудковская рассказала о напряженном рабочем графике в период новогодних праздников и подготовке нескольких ледовых спектаклей.",
-                "pubDate": "Fri, 01 Jan 2027 19:40:00 +0300"
+                "title": "Горячкина поднялась на четвертое место в рейтинге ФИДЕ",
+                "link": "https://www.sport-express.ru/chess/news/goryachkina-podnyalas-na-chetvertoe-mesto-v-reytinge-fide-2491861/",
+                "description": "Российская шахматистка Александра Горячкина переместилась с пятого на четвертое место в обновленном рейтинге ФИДЕ.",
+                "pubDate": "Fri, 01 Jan 2027 23:05:00 +0300"
             },
             {
-                "title": "В VRChat одновременно находились более 200 тысяч человек — платформа установила новый рекорд",
-                "link": "https://www.sport-express.ru/cybersport/videogames/news/vrchat-ustanovila-rekord-odnovremennogo-onlayna-bolee-200-tysyach-polzovateley-v-2027-godu-2491810/",
-                "description": "Новый показатель был зафиксирован во время празднования Нового года. Примерно половина аудитории подключилась через Steam и ПК, еще около 100 тысяч пользователей — через Meta Quest.",
-                "pubDate": "Fri, 01 Jan 2027 19:35:00 +0300"
+                "title": "«Питтсбург» — «Миннесота»: во сколько начало матча НХЛ, где смотреть трансляцию",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/pittsburg-minnesota-vo-skolko-nachalo-matcha-nhl-gde-smotret-translyaciyu-2-yanvarya-2027-2489158/",
+                "description": "Встреча состоится на арене «Пи-Пи-Джи Пэйнтс» в Питтсбурге (США).",
+                "pubDate": "Fri, 01 Jan 2027 23:00:00 +0300"
             },
             {
-                "title": "Спортивный врач объяснил, почему на каникулах нужно чередовать нагрузки и отдых",
-                "link": "https://www.sport-express.ru/trops/training/news/sportivnyy-vrach-obyasnil-pochemu-na-kanikulah-nuzhno-cheredovat-nagruzki-i-otdyh-2491055/",
-                "description": "Перед катанием на коньках или лыжах специалист рекомендует уделять разминке 10-15 минут.",
-                "pubDate": "Fri, 01 Jan 2027 19:30:00 +0300"
+                "title": "Макдэвид признан лучшим игроком месяца в НХЛ",
+                "link": "https://www.sport-express.ru/hockey/nhl/news/makdevid-priznan-luchshim-igrokom-mesyaca-v-nhl-2491860/",
+                "description": "Нападающий «Эдмонтона» Коннор Макдэвид стал лучшим игроком декабря в НХЛ, сообщает пресс-служба лиги.",
+                "pubDate": "Fri, 01 Jan 2027 22:50:00 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:20+00:00"
+        "updated": "2027-01-01T23:28:04+00:00"
     },
     {
         "source": "https://www.sport-express.ru/services/materials/press/yandex-zen_zozh/",
@@ -2154,6 +2154,6 @@
                 "pubDate": "Thu, 31 Dec 2026 09:00:00 +0300"
             }
         ],
-        "updated": "2027-01-01T17:16:21+00:00"
+        "updated": "2027-01-01T23:28:06+00:00"
     }
 ]
